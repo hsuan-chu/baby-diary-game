@@ -1,10 +1,10 @@
 {
   "_units": "時間：*Ms＝毫秒、*Sec＝秒；年齡：months（月）；金額：元；心情值：0–100 點；速度：px/sec（960×540 邏輯座標）",
   "time": {
-    "msPerGameMonth": 15000,
+    "msPerGameMonth": 3750,
     "startAgeMonths": 3,
     "endAgeMonths": 240,
-    "_note": "全程約 59 分鐘（活動中時間暫停，不計入）"
+    "_note": "2026-11-28 開發者要求時間軸 4 倍速：每 3.75 秒 1 個月，全程約 15 分鐘（原本 15 秒、約 59 分鐘；活動中時間暫停，不計入）"
   },
   "stages": {
     "babyUntilMonths": 60,
@@ -101,8 +101,8 @@
     "walkSpeedPxPerSec": 200
   },
   "weather": {
-    "_note": "2026-11-28 開發者追加：主畫面窗外時晴、時陰、時雨（純畫面效果，不影響數值）",
-    "changeEveryMonths": 3,
+    "_note": "主畫面窗外時晴、時陰、時雨（純畫面效果）；4 倍速後改為每 12 個月換一次，現實時間仍約 45 秒",
+    "changeEveryMonths": 12,
     "weights": {
       "sunny": 0.5,
       "cloudy": 0.3,

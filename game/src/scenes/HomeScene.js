@@ -26,6 +26,7 @@ export class HomeScene extends Phaser.Scene {
     this.saveAcc = 0;
     this.sampleAcc = 0;
     syncUnlocks(s);
+    s.monthMs = Math.min(s.monthMs, BAL.msPerMonth - 1); // 舊存檔（15 秒 1 個月）的月內進度不超過新的一個月
     fadeIn(this);
     playMusic('home'); // 背景音樂
 
@@ -92,8 +93,8 @@ export class HomeScene extends Phaser.Scene {
         title: '歡迎來到寶寶成長日記！',
         rows: [
           ['ic_heart', `${s.name} 現在 3 個月大，就交給你照顧了`],
-          ['ic_star', '現實每 15 秒，寶寶就長大 1 個月'],
-          ['ic_check', '大約 1 小時會長到 20 歲，一起陪伴寶寶長大吧'],
+          ['ic_star', '現實每 3.75 秒，寶寶就長大 1 個月'],
+          ['ic_check', '大約 15 分鐘會長到 20 歲，一起陪伴寶寶長大吧'],
         ],
       },
       {
