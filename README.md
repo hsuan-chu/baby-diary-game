@@ -1,6 +1,8 @@
 # 寶寶成長日記
 
 > 📖 **遊戲介紹（玩法與特色）請看 [GAME_INTRO.md](GAME_INTRO.md)**；本文件是開發與技術說明。
+>
+> 🎮 **線上遊玩：https://hsuan-chu.github.io/baby-diary-game/**（每次 push 到 main 會由 `.github/workflows/deploy.yml` 自動打包發佈）
 
 一款可愛像素風的成長養成遊戲。從 3 個月大的寶寶開始，陪主角依真實時間一路長大到 20 歲：照顧日常需求、幫他換衣服、存零用錢，10 歲後一起去野餐、逛街，15 歲參加舞會。沒有失敗，只有不同的回憶結算。
 
