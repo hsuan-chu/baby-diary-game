@@ -1,4 +1,5 @@
 {
+  "_format": "本專案自訂的素材清單（非任何 Skill 官方格式），由 art/specs/pack_assets.py 產生。assets：id、category 分類、path 實際檔案（皆存在）、sourceSize 原始尺寸、displayScale 顯示倍率、displaySize 遊戲內尺寸、frameWidth/frameHeight/frameCount 動畫格、load 載入方式（image／spritesheet／atlas）、scenes 使用場景、status 狀態。runtimeEffects：程式即時產生、沒有圖片檔的特效。",
   "generated": "2026-11-28",
   "pixelScale": 3,
   "sampling": "nearest",
@@ -2511,61 +2512,73 @@
       "id": "fx_hearts_float",
       "category": "vfx",
       "load": "runtime (Phaser particles / tween)",
-      "status": "pending（STEP 12 實作）"
+      "status": "done（已整合）"
     },
     {
       "id": "fx_tears",
       "category": "vfx",
       "load": "runtime (Phaser particles / tween)",
-      "status": "pending（STEP 12 實作）"
+      "status": "done（已整合）"
     },
     {
       "id": "fx_cloud_pop",
       "category": "vfx",
       "load": "runtime (Phaser particles / tween)",
-      "status": "pending（STEP 12 實作）"
+      "status": "done（已整合）"
     },
     {
       "id": "fx_allowance",
       "category": "vfx",
       "load": "runtime (Phaser particles / tween)",
-      "status": "pending（STEP 12 實作）"
+      "status": "done（已整合）"
     },
     {
       "id": "fx_grow",
       "category": "vfx",
       "load": "runtime (Phaser particles / tween)",
-      "status": "pending（STEP 12 實作）"
+      "status": "done（已整合）"
     },
     {
       "id": "fx_locked_shake",
       "category": "vfx",
       "load": "runtime (Phaser particles / tween)",
-      "status": "pending（STEP 12 實作）"
+      "status": "done（已整合）"
     },
     {
       "id": "fx_wrong",
       "category": "vfx",
       "load": "runtime (Phaser particles / tween)",
-      "status": "pending（STEP 12 實作）"
+      "status": "done（已整合）"
     },
     {
       "id": "fx_dance_judge",
       "category": "vfx",
       "load": "runtime (Phaser particles / tween)",
-      "status": "pending（STEP 12 實作）"
+      "status": "done（已整合）"
     },
     {
       "id": "fx_outfit_poof",
       "category": "vfx",
       "load": "runtime (Phaser particles / tween)",
-      "status": "pending（STEP 12 實作）"
+      "status": "done（已整合）"
     },
     {
       "id": "fx_scene_fade",
       "category": "vfx",
       "load": "runtime (Phaser particles / tween)",
-      "status": "pending（STEP 12 實作）"
+      "status": "done（已整合）"
+    },
+    {
+      "id": "fx_weather_fade",
+      "category": "vfx",
+      "load": "runtime (Phaser tween)",
+      "status": "done（已整合）"
+    },
+    {
+      "id": "fx_rain",
+      "category": "vfx",
+      "load": "runtime (Phaser tween)",
+      "status": "done（已整合）"
     }
   ],
   "pendingAssets": {},

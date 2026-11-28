@@ -2,7 +2,7 @@
   "gameType": "自訂：可愛像素畫風成長養成模擬",
   "initialScope": "方案 B：全部功能（主畫面成長、餵食、換尿布、哭鬧、衣櫃、零用錢，以及野餐、舞會、逛街三個活動），開發者已知悉超過 120 分鐘",
   "currentStep": "完成",
-  "currentQuestion": "（無）是否上傳 GitHub 由開發者決定",
+  "currentQuestion": "（無）已上傳 GitHub 並開啟 GitHub Pages：https://hsuan-chu.github.io/baby-diary-game/",
   "completedSteps": [
     "STEP 00",
     "STEP 01",
@@ -69,7 +69,8 @@
     "STEP13.afterAcceptance6": "整體音量調大（音樂增益×2、音效×1.6、總輸出×1.5）；修正標題名字輸入框蓋住音量面板",
     "STEP13.gameIntro": "開發者要求：交作業用的精簡遊戲介紹（只有玩法與特色）→ GAME_INTRO.md＋docs/images/ 8 張目前版本截圖；README 開頭加連結",
     "STEP13.rename": "遊戲名稱改為「寶寶成長日記」（遊戲標題、網頁標題、主畫面介紹、所有文件）；存檔鍵名等內部識別碼不變以保留存檔",
-    "STEP13.speed4x": "時間軸 4 倍速：3.75 秒 = 1 個月，全程約 15 分鐘；天氣每 12 個月換一次"
+    "STEP13.speed4x": "時間軸 4 倍速：3.75 秒 = 1 個月，全程約 15 分鐘；天氣每 12 個月換一次",
+    "STEP13.complianceCheck": "2026-11-28 依 AGENTS.md 逐項核對：補正 IMAGE_GENERATION／VFX_DESIGN 狀態與內容、JSON 欄位說明、ART_BIBLE 色盤規則、README 碰撞方式說明、PROGRESS 狀態"
   },
   "pendingApprovals": [],
   "approvedDocuments": [
@@ -133,9 +134,13 @@
   ],
   "blockers": [],
   "deferredTasks": [
-    "已知限制：商店配件走路時沿用正面疊圖"
+    "已知限制：JS 約 1.5 MB",
+    "已知限制：不支援觸控、單一存檔",
+    "已知限制：商店配件走路時沿用正面疊圖",
+    "已知限制：背景音樂只有 4 首程式合成小曲",
+    "已知限制：離線不成長"
   ],
-  "status": "completed",
+  "status": "completed_with_limitations",
   "lastUpdated": "2026-11-28",
   "prototype": {
     "path": "game/",
@@ -195,8 +200,11 @@
       "JS 約 1.5 MB",
       "背景音樂只有 4 首程式合成小曲"
     ],
-    "status": "開發者最終驗收完成（2026-11-28）",
+    "status": "開發者最終驗收完成；依 AGENTS.md §11.8 標記為 completed_with_limitations（見 knownLimits）",
     "acceptance": "開發者：驗收完成",
     "finalCheck": "2026-11-28 最終總檢查：建置、素材檔案、回歸測試 39/39、正式版伺服器、程式碼掃描皆通過"
-  }
+  },
+  "techNotes": [
+    "未啟用 Arcade Physics：玩法只有慢速走路、靠近判定、拖曳，以距離判定與範圍限制實作（AGENTS.md 12.1「必要時依玩法調整」）"
+  ]
 }

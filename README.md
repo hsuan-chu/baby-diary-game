@@ -56,7 +56,8 @@ npm run preview
 
 ## 使用技術
 
-- Phaser 3.90（Arcade 風格的 2D 遊戲框架，`pixelArt: true` 最近鄰縮放）
+- Phaser 3.90（2D 遊戲框架，`pixelArt: true` 最近鄰縮放）
+- 碰撞與互動：本遊戲只有慢速走路、靠近 NPC／店門、拖曳食物，沒有需要物理的動作，因此未啟用 Arcade Physics，改用距離判定與移動範圍限制（依 AGENTS.md「必要時依玩法調整」）
 - JavaScript（ES Modules）、HTML、CSS
 - Vite 6（開發伺服器與建置）
 - 存檔：瀏覽器 localStorage（鍵名 `pixel-baby-save-v1`）

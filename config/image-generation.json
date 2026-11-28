@@ -1,4 +1,5 @@
 {
+  "_format": "本專案自訂的素材生成工作清單（非任何 Skill 官方格式）。每項 assets：id 素材識別、category 分類、description 用途、generator 生成工具、prompt 在本專案代表 PixelSpec 規格與繪製說明（不是圖片模型提示詞）、references 參考圖、sourceWidth/Height 原始像素尺寸、displayWidth/Height 遊戲內顯示尺寸、transparent 是否透明、direction 朝向、output 輸出位置、priority 優先順序、status 狀態、animations 動畫。由 AI 讀取後執行 art/specs/*.py 與 codeart2d 渲染；遊戲程式不讀取此檔。",
   "project": "寶寶成長日記",
   "artSource": "code-drawn, no image model",
   "renderer": ".claude/skills/codeart2d/scripts/render_pixelspec.py --strict-qc",
@@ -39,9 +40,9 @@
     {
       "id": "player_boy_walk",
       "category": "player",
-      "description": "男主角少年、成人走路（舞會、逛街；活動 15 歲才解鎖，嬰幼兒不需要）",
+      "description": "男主角兒童、少年、成人走路（逛街 10 歲、舞會 15 歲；嬰幼兒不需要）",
       "generator": "codeart2d render_pixelspec（程式繪製，無圖片模型）",
-      "prompt": "同上 spec；boy 少年、成人；上下左右各 4 格，左＝右 flip_x",
+      "prompt": "同上 spec；boy 兒童、少年、成人；上下左右各 4 格，左＝右 flip_x",
       "references": [
         "references/player_master.png",
         "ART_BIBLE.md"
@@ -87,9 +88,9 @@
     {
       "id": "player_girl_walk",
       "category": "player",
-      "description": "女主角少年、成人走路（舞會、逛街；活動 15 歲才解鎖，嬰幼兒不需要）",
+      "description": "女主角兒童、少年、成人走路（逛街 10 歲、舞會 15 歲；嬰幼兒不需要）",
       "generator": "codeart2d render_pixelspec（程式繪製，無圖片模型）",
-      "prompt": "同上 spec；girl 少年、成人；上下左右各 4 格，左＝右 flip_x",
+      "prompt": "同上 spec；girl 兒童、少年、成人；上下左右各 4 格，左＝右 flip_x",
       "references": [
         "references/player_master.png",
         "ART_BIBLE.md"
@@ -110,7 +111,7 @@
     {
       "id": "outfits",
       "category": "player",
-      "description": "服裝：以 PixelSpec 調色盤 variants 換衣服顏色，必要時加小配件圖層",
+      "description": "服裝：男生以 PixelSpec 調色盤 variants 換色；女生每套獨立外形規格（art/specs/gen_girl.py）；外形特別的衣服加配件疊圖",
       "generator": "codeart2d render_pixelspec（程式繪製，無圖片模型）",
       "prompt": "baby_a 淺藍連身衣、baby_b 粉黃連身衣；8 歲小學制服、10 歲運動服、12 歲休閒套裝、14 歲國中制服、16 歲街頭潮服、18 歲高中制服、20 歲成年禮西裝／洋裝；商店：水手服、睡衣、浴衣、特別裝（男偵探／女偶像）；舞會禮服（男西裝、女禮服）",
       "references": [
@@ -392,6 +393,44 @@
       "direction": "front",
       "output": "game/public/assets/ui/marker.png",
       "priority": "P1",
+      "status": "done（開發者要求不顯示，檔案保留未使用）"
+    },
+    {
+      "id": "bg_home_weather",
+      "category": "background",
+      "description": "家背景陰天、雨天版（只換窗外天空與地板窗光）",
+      "generator": "codeart2d render_pixelspec（程式繪製，無圖片模型）",
+      "prompt": "art/specs/gen_bg.py home(\"cloudy\"／\"rainy\")",
+      "references": [
+        "ART_BIBLE.md"
+      ],
+      "sourceWidth": 320,
+      "sourceHeight": 180,
+      "displayWidth": 960,
+      "displayHeight": 540,
+      "transparent": false,
+      "direction": "正面略俯視",
+      "output": "game/public/assets/backgrounds/bg_home_cloudy.png、bg_home_rainy.png",
+      "priority": "追加",
+      "status": "done"
+    },
+    {
+      "id": "npc_friends_child",
+      "category": "npc",
+      "description": "野餐朋友兒童體型（10 歲起可野餐）",
+      "generator": "codeart2d render_pixelspec（程式繪製，無圖片模型）",
+      "prompt": "art/specs/gen_npc.py（野餐朋友含兒童階段）",
+      "references": [
+        "references/player_master.png"
+      ],
+      "sourceWidth": 32,
+      "sourceHeight": 48,
+      "displayWidth": 96,
+      "displayHeight": 144,
+      "transparent": true,
+      "direction": "front",
+      "output": "game/public/assets/sprites/npc_friend_*.png",
+      "priority": "追加",
       "status": "done"
     }
   ],

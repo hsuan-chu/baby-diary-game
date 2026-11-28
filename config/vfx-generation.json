@@ -149,7 +149,7 @@
       "blendMode": "NORMAL",
       "output": "程式即時產生（小貼圖於 BootScene 由色盤產生）",
       "transparent": true,
-      "status": "pending"
+      "status": "done"
     },
     {
       "id": "fx_tears",
@@ -171,7 +171,7 @@
       "blendMode": "NORMAL",
       "output": "程式即時產生（小貼圖於 BootScene 由色盤產生）",
       "transparent": true,
-      "status": "pending"
+      "status": "done"
     },
     {
       "id": "fx_cloud_pop",
@@ -194,7 +194,7 @@
       "blendMode": "NORMAL",
       "output": "程式即時產生（小貼圖於 BootScene 由色盤產生）",
       "transparent": true,
-      "status": "pending"
+      "status": "done"
     },
     {
       "id": "fx_allowance",
@@ -217,7 +217,7 @@
       "blendMode": "NORMAL",
       "output": "程式即時產生（小貼圖於 BootScene 由色盤產生）",
       "transparent": true,
-      "status": "pending"
+      "status": "done"
     },
     {
       "id": "fx_grow",
@@ -239,7 +239,7 @@
       "blendMode": "NORMAL",
       "output": "程式即時產生（小貼圖於 BootScene 由色盤產生）",
       "transparent": true,
-      "status": "pending"
+      "status": "done"
     },
     {
       "id": "fx_locked_shake",
@@ -259,7 +259,7 @@
       "blendMode": "NORMAL",
       "output": "程式即時產生（小貼圖於 BootScene 由色盤產生）",
       "transparent": true,
-      "status": "pending"
+      "status": "done"
     },
     {
       "id": "fx_wrong",
@@ -279,7 +279,7 @@
       "blendMode": "NORMAL",
       "output": "程式即時產生（小貼圖於 BootScene 由色盤產生）",
       "transparent": true,
-      "status": "pending"
+      "status": "done"
     },
     {
       "id": "fx_dance_judge",
@@ -303,7 +303,7 @@
       "blendMode": "NORMAL",
       "output": "程式即時產生（小貼圖於 BootScene 由色盤產生）",
       "transparent": true,
-      "status": "pending"
+      "status": "done"
     },
     {
       "id": "fx_outfit_poof",
@@ -326,7 +326,7 @@
       "blendMode": "NORMAL",
       "output": "程式即時產生（小貼圖於 BootScene 由色盤產生）",
       "transparent": true,
-      "status": "pending"
+      "status": "done"
     },
     {
       "id": "fx_scene_fade",
@@ -348,7 +348,51 @@
       "blendMode": "NORMAL",
       "output": "程式即時產生（小貼圖於 BootScene 由色盤產生）",
       "transparent": true,
-      "status": "pending"
+      "status": "done"
+    },
+    {
+      "id": "fx_weather_fade",
+      "category": "天氣（追加）",
+      "description": "換天氣時新背景淡入",
+      "generator": "Phaser 3 粒子／Tween（程式即時產生，不輸出 spritesheet）",
+      "prompt": "換天氣時新背景淡入",
+      "colors": [
+        "#e3ecf3"
+      ],
+      "frameWidth": null,
+      "frameHeight": null,
+      "frames": null,
+      "fps": 60,
+      "loop": false,
+      "duration": "1.5 s",
+      "anchor": "全畫面背景",
+      "trigger": "每 12 個遊戲月換天氣",
+      "blendMode": "NORMAL",
+      "output": "程式即時產生（小貼圖於 BootScene 由色盤產生）",
+      "transparent": true,
+      "status": "done"
+    },
+    {
+      "id": "fx_rain",
+      "category": "天氣（追加）",
+      "description": "窗外雨滴（3×9 px 淺藍白）只在玻璃範圍內落下、避開盆栽",
+      "generator": "Phaser 3 粒子／Tween（程式即時產生，不輸出 spritesheet）",
+      "prompt": "窗外雨滴（3×9 px 淺藍白）只在玻璃範圍內落下、避開盆栽",
+      "colors": [
+        "#e3ecf3"
+      ],
+      "frameWidth": null,
+      "frameHeight": null,
+      "frames": null,
+      "fps": 60,
+      "loop": true,
+      "duration": "雨天期間循環",
+      "anchor": "主畫面窗戶",
+      "trigger": "天氣為雨天",
+      "blendMode": "NORMAL",
+      "output": "程式即時產生（小貼圖於 BootScene 由色盤產生）",
+      "transparent": true,
+      "status": "done"
     }
   ]
 }
