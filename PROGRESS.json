@@ -1,0 +1,201 @@
+{
+  "gameType": "自訂：可愛像素畫風成長養成模擬",
+  "initialScope": "方案 B：全部功能（主畫面成長、餵食、換尿布、哭鬧、衣櫃、零用錢，以及野餐、舞會、逛街三個活動），開發者已知悉超過 120 分鐘",
+  "currentStep": "完成",
+  "currentQuestion": "（無）是否上傳 GitHub 由開發者決定",
+  "completedSteps": [
+    "STEP 00",
+    "STEP 01",
+    "STEP 02",
+    "STEP 03",
+    "STEP 04",
+    "STEP 05",
+    "STEP 06",
+    "STEP 07",
+    "STEP 08",
+    "STEP 09",
+    "STEP 10",
+    "STEP 11",
+    "STEP 12",
+    "STEP 13"
+  ],
+  "answers": {
+    "STEP00.gameType": "自訂：可愛像素畫風成長養成模擬",
+    "STEP00.scope": "B",
+    "STEP00.initialDesign": "詳見 AGENTS.md §12.8 啟動紀錄",
+    "STEP01.artRoute": "codeart2d 程式繪製（免費），不授權付費圖片 API",
+    "STEP02.devRules": "採用推薦方案（含 localStorage 存檔、dev 加速工具、GitHub 發佈準備），已寫入 AGENTS.md §12.9",
+    "STEP04.Q1.gender": "A：開局選擇男孩或女孩",
+    "STEP04.Q2.cryPenalty": "B：心情值（愛心條，高時零用錢小加成，不會失敗）",
+    "STEP04.Q3.ending": "20 歲「恭喜成年」快樂結局＋結算各種次數（2026-11-28 由 30 改 20）",
+    "STEP04.Q4.dance": "C：聊完天可邀請跳舞，依節奏按方向鍵",
+    "STEP04.Q5.picnic": "C：限時點餐挑戰；獎勵 50 元起跳，依時間長短增加（計算方式待釐清）",
+    "STEP04.Q5.picnicReward": "(c) 全部餵飽即結束，50 元 + 剩餘秒數 × 5 元",
+    "STEP05.feedback1": "20 歲選「繼續玩」後，畫面新增「重新開始」按鈕",
+    "STEP05.approval": "開發者確認原型基本體驗（2026-11-28）",
+    "STEP06.Q1.palette": "B 暖陽木質",
+    "STEP06.Q2.proportion": "C 3 頭身（嬰幼兒漸進）",
+    "STEP06.Q3.visualDirection": "採用推薦方案（光影、臉部、造型、NPC、場景、UI、特效、禁用元素）",
+    "STEP06.approval": "Art Bible 定稿（2026-11-28）",
+    "STEP07.approval": "開發者確認主角造型（2026-11-28）",
+    "STEP08.approval": "開發者確認素材生成計畫（2026-11-28）",
+    "STEP09.approval": "開發者確認特效計畫（2026-11-28）",
+    "STEP10.P0": "開發者確認 P0 素材（2026-11-28）",
+    "STEP10.P1": "開發者確認 P1 素材（2026-11-28）",
+    "STEP10.P2": "開發者確認標題背景（2026-11-28）",
+    "STEP11.balance": "採用推薦數值（價格放大、野餐獎金 ×10：500＋50/秒）（2026-11-28）",
+    "STEP12.feedback1": "衣服店需包含所有非成長款式：檢查結果 4/4（水手服、恐龍睡衣、夏日浴衣、偵探裝／偶像裝），男女皆正確；舞會禮服為舞會自動穿著、不販售",
+    "STEP12.feedback2": "吃東西直接餵基本食物；有買來的食物時旁邊出現「其他食物」按鈕（已實作）",
+    "STEP12.feedback3": "所有食物旁標示心情回升值 ♥+N（吃東西按鈕、其他食物欄位、食物店、野餐托盤）（已實作）",
+    "STEP12.feedback4": "舞會、逛街時頭上不要出現愛心標記（已移除；marker.png 保留但不使用）",
+    "STEP12.feedback5": "重新整理後「其他食物」按鈕有出現（開發者確認）",
+    "STEP12.feedback6": "野餐托盤的食物不顯示心情值；其他不變",
+    "STEP13.feedback1": "主畫面左側按鈕邊框改為柔和粉色（外框 #c98a9a、內框 #f4b8c4），與木地板區分",
+    "STEP13.feedback2": "標題未選性別／未輸入名字的提示被名字輸入框（HTML 元素）蓋住 → 提示改在「開始養育！」按鈕下方顯示",
+    "STEP13.interview": {
+      "操作是否直覺": "在去購買時 要按上下左右鍵 又要用滑鼠點擊購買 有點須要想一下",
+      "核心玩法是否有趣": "跟別人跳舞較有趣",
+      "難度是否合理": "可以",
+      "視覺是否符合預期": "邊框的部分一值覺得不太順眼 但不知怎麼改",
+      "哪些地方最需要改善": "不知道"
+    },
+    "STEP13.followup": "開發者選擇：商店等格子面板加入鍵盤操作（方向鍵、空白鍵、Esc）；邊框改「A 柔和圓角」。皆已完成並測試",
+    "STEP13.afterAcceptance1": "驗收後追加：遊戲內所有文字改為粗體（含標題名字輸入框）",
+    "STEP13.afterAcceptance2": "驗收後追加：選完性別進入主畫面時顯示 3 頁遊戲介紹（時間暫停、只顯示一次）；測試 10 項 PASS",
+    "STEP13.afterAcceptance3": "驗收後追加：各活動第一次進入有介紹頁（野餐、舞會、跳舞、逛街）；野餐、逛街改 10 歲解鎖、舞會 15 歲；主畫面窗外晴陰雨變化。補畫兒童走路與兒童野餐朋友、陰天與雨天背景。測試全部 PASS",
+    "STEP13.bugfix1": "開發者回報：玩一陣子後上方面板（名字、年齡、心情條）消失 → 原因為換天氣時新背景被放到畫面最上層蓋住介面；改為背景固定在最底層（depth -2）。測試：連續換天氣 4 次與 ×60 快速換天氣後介面皆正常、無殘留背景",
+    "STEP13.afterAcceptance4": "驗收後追加：女生服裝每套不同外形（名稱不變）；新增 Web Audio 合成音效與開關按鈕。測試全部通過",
+    "STEP13.afterAcceptance5": "驗收後追加：背景音樂（4 首合成小曲，與音效分開）；音量面板分別調整音樂／音效（0–10）；音效預設變大。測試 18 項 PASS",
+    "STEP13.afterAcceptance6": "整體音量調大（音樂增益×2、音效×1.6、總輸出×1.5）；修正標題名字輸入框蓋住音量面板",
+    "STEP13.gameIntro": "開發者要求：交作業用的精簡遊戲介紹（只有玩法與特色）→ GAME_INTRO.md＋docs/images/ 8 張目前版本截圖；README 開頭加連結",
+    "STEP13.rename": "遊戲名稱改為「寶寶成長日記」（遊戲標題、網頁標題、主畫面介紹、所有文件）；存檔鍵名等內部識別碼不變以保留存檔"
+  },
+  "pendingApprovals": [],
+  "approvedDocuments": [
+    "AGENTS.md §12.9 STEP 02 規範",
+    "ART_BIBLE.md",
+    "CONCEPT_PROMPT.md",
+    "GAME_BALANCE.md",
+    "GDD.md",
+    "IMAGE_GENERATION.md",
+    "VFX_DESIGN.md",
+    "WORKFLOW.md",
+    "config/asset-manifest.json",
+    "config/game-balance.json",
+    "config/image-generation.json",
+    "config/vfx-generation.json",
+    "references/concept.png",
+    "references/player_master.png"
+  ],
+  "generatedAssets": [
+    {
+      "path": "references/concept.png",
+      "source": "code-drawn, no image model (codeart2d PixelSpec art/specs/player.pixelspec.json + 示意房間)",
+      "status": "已確認"
+    },
+    {
+      "path": "references/player_master.png",
+      "source": "code-drawn, no image model",
+      "status": "已確認"
+    },
+    {
+      "path": "art/out/player-v1/",
+      "source": "codeart2d render_pixelspec --strict-qc，QA pass（0 fail、0 warn）",
+      "status": "已確認"
+    },
+    {
+      "batch": "P0",
+      "manifest": "config/asset-manifest.json",
+      "count": 34,
+      "source": "code-drawn, no image model（codeart2d）＋ pixelfx MIT 換色",
+      "qa": "render_pixelspec --strict-qc 全部 pass、pixel_qa pass、Phaser 載入測試通過",
+      "review": "art/review/p0_*.png",
+      "status": "已確認"
+    },
+    {
+      "batch": "P1",
+      "manifest": "config/asset-manifest.json",
+      "count": 44,
+      "source": "code-drawn, no image model（codeart2d）",
+      "qa": "strict-qc 全部 pass、Phaser 載入測試通過",
+      "review": "art/review/p1_*.png",
+      "status": "已確認"
+    },
+    {
+      "batch": "P2",
+      "path": "game/public/assets/backgrounds/bg_title.png",
+      "source": "code-drawn, no image model",
+      "qa": "strict-qc pass",
+      "review": "art/review/p2_title.png",
+      "status": "已確認"
+    }
+  ],
+  "blockers": [],
+  "deferredTasks": [
+    "已知限制：商店配件走路時沿用正面疊圖"
+  ],
+  "status": "completed",
+  "lastUpdated": "2026-11-28",
+  "prototype": {
+    "path": "game/",
+    "run": "cd game && npm run dev → http://localhost:5173",
+    "aiTestResults": "2026-11-28 以腳本模擬遊戲迴圈測試（瀏覽器預覽面板隱藏，未以真人鍵鼠操作）：開局、成長計時、哭鬧（尿布）與安撫、心情值、7 歲零用錢 300、8 歲 400×1.1=440 加成、8 歲衣服解鎖、5 歲尿布封鎖、15 歲活動解鎖、野餐全餵對獎金 50+56×5=330 且年齡時間暫停、舞會聊天→跳舞→返回、跳舞全命中 5700 分、食物店與衣服店購買、購買食物後吃東西欄位、20 歲結局與繼續玩皆通過；正式 build 成功；主控台無錯誤。",
+    "fixedDuringTest": [
+      "尿布圖示在白色雲朵上看不清楚",
+      "跳舞計時起點錯誤導致前段箭頭直接 Miss",
+      "野餐食物名稱重複產生",
+      "欄位文字過小"
+    ],
+    "notVerified": [
+      "真人鍵盤／滑鼠手感",
+      "拖曳操作手感",
+      "實際 60 分鐘完整遊玩"
+    ],
+    "openDesignNote": "關閉網頁期間時間不前進（離線不成長）——GDD 未規定，原型採暫停，待開發者確認"
+  },
+  "notes": [
+    "服裝顏色為主色盤之外的服裝色擴充（每張圖仍是單一調色盤，QA 0 色盤外像素）"
+  ],
+  "balanceIntegration": {
+    "file": "game/src/data/balance.js 讀取 config/game-balance.json；tempBalance.js 已移除；食物、商店服裝價格改讀設定檔",
+    "aiTest": "2026-11-28 模擬測試：哭鬧 10 秒心情 80→65、安撫 +15、7 歲零用錢 300×1.1=330、野餐剩 40 秒獎金 2,500、時間到 500、吃蛋糕 +20、價格顯示正確；build 成功；主控台無錯誤"
+  },
+  "integration": {
+    "done": "全部場景改用正式素材（背景、主角動作與服裝配件、走路四方向、NPC、圖示、食物、雲朵、跳舞箭頭、愛心標記、衣服縮圖）；13 項特效（pixelfx 3 項＋程式 10 項）；UI 改為奶油面板木頭邊框；場景淡入淡出；暫用幾何角色 character.js 與暫用貼圖已移除",
+    "devTools": "vite dev 專用 /__shot 截圖存檔與 __sim 幀推進（正式 build 不含）",
+    "aiTest": "2026-11-28 腳本模擬：標題、主畫面（哭鬧雲朵／淚滴／安撫愛心／吃東西／成長閃光／零用錢金幣／衣櫃縮圖／活動選單）、野餐（餵對 collect 特效、給錯搖頭、結算 2,500）、舞會（走路、標記、賓客）、跳舞（箭頭、判定閃色）、逛街（價格、購買）、結局（拉炮、統計）皆截圖檢查；×60 全程跑到 20 歲結局正常；build 成功；無遊戲錯誤",
+    "knownLimits": [
+      "商店配件走路時沿用正面疊圖",
+      "輸入框為 HTML 元素，截圖工具拍不到（實際畫面正常顯示）"
+    ],
+    "notVerified": [
+      "真人鍵盤／滑鼠／拖曳手感",
+      "實際 60 分鐘完整遊玩"
+    ]
+  },
+  "finalDelivery": {
+    "date": "2026-11-28",
+    "documents": [
+      "GAME_INTRO.md",
+      "PLAYTEST.md",
+      "README.md",
+      "THIRD_PARTY_NOTICES.md"
+    ],
+    "features": "見 README.md「已完成的功能」",
+    "tests": "PLAYTEST.md：AI 自動測試 40 項 PASS、1 項部分（野餐真實拖曳手勢未自動測）、1 項本輪未重測（標題繼續遊戲，避免覆蓋存檔）；正式建置與正式版伺服器 82 個素材檔皆可取得；無遊戲錯誤；STEP 13 追加：鍵盤操作 9 項 PASS、新邊框截圖檢查通過",
+    "developerFeedback": "STEP 12 回饋 6 項、STEP 13 追加 2 項皆已處理；STEP 13 訪談已原文記錄於 PLAYTEST.md",
+    "notDone": [
+      "GitHub 上傳（需開發者同意）"
+    ],
+    "knownLimits": [
+      "商店配件走路時沿用正面疊圖",
+      "離線不成長",
+      "不支援觸控、單一存檔",
+      "JS 約 1.5 MB",
+      "背景音樂只有 4 首程式合成小曲"
+    ],
+    "status": "開發者最終驗收完成（2026-11-28）",
+    "acceptance": "開發者：驗收完成",
+    "finalCheck": "2026-11-28 最終總檢查：建置、素材檔案、回歸測試 39/39、正式版伺服器、程式碼掃描皆通過"
+  }
+}

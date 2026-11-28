@@ -1,0 +1,316 @@
+{
+  "schema": "codeart2d.codeart_meta.v1",
+  "art_source": "code",
+  "placeholder": false,
+  "disclosure": "code-drawn, no image model",
+  "generator": "render_pixelspec.py",
+  "spec_sha256": "ab17b3fd6f2c328c0638557378f2a21073eccd2ec980a79034af3fc995d94fb7",
+  "renderer": {
+    "name": "codeart_core.render_pixelspec",
+    "version": "1.1"
+  },
+  "palette": {
+    "colors": {
+      "k": "#6a4a3a",
+      "w": "#ffffff",
+      "W": "#e6dccf",
+      "e": "#4a3226",
+      "r": "#c0566e",
+      "R": "#8e3a4e",
+      "p": "#f28fad",
+      "P": "#e0607e",
+      "y": "#ffd34e",
+      "Y": "#e2a86b",
+      "o": "#ffa630",
+      "O": "#e07f1a",
+      "g": "#8fbf7a",
+      "G": "#5ea54e",
+      "b": "#8ec5e8",
+      "B": "#5f9cc8",
+      "t": "#f3d9b1",
+      "T": "#e2a86b",
+      "c": "#a5805f",
+      "C": "#6f4630",
+      "s": "#b5a79a",
+      "S": "#8a7e74",
+      "a": "#e94b4b",
+      "A": "#b8333b"
+    },
+    "variants": {}
+  },
+  "outputs": [
+    {
+      "path": "base/frames/food_apple.png",
+      "sha256": "73faf3c0be62d6cdc2ef5d252f3d62c31f113d5dbea652e6d41f86c41de3300f",
+      "bytes": 244
+    },
+    {
+      "path": "base/frames/food_onigiri.png",
+      "sha256": "28bbdaeeeae2d568f433592d1f4aeb2e2a958276339debcb91e75404d4287acd",
+      "bytes": 192
+    },
+    {
+      "path": "base/frames/food_cake.png",
+      "sha256": "f690a48f42777b46fcb5f490bac330633c32d6882b926da823d394bb3d58a04f",
+      "bytes": 208
+    },
+    {
+      "path": "base/frames/food_donut.png",
+      "sha256": "1e0d08bffe7d253e224f2c629d0eff1587d9d117117b036e95b819d1bebc31cc",
+      "bytes": 283
+    },
+    {
+      "path": "base/frames/food_juice.png",
+      "sha256": "b14db48d659ae4b59102cfbb55d93ef435b6da7100716ef65fa6e0a1b2c8007e",
+      "bytes": 206
+    },
+    {
+      "path": "base/frames/food_pudding.png",
+      "sha256": "3807b0e58938923c1962c2da572c0510fd671e672055365229bb30cba6b5220a",
+      "bytes": 234
+    },
+    {
+      "path": "preview-x4.png",
+      "sha256": "5827ccb07971f0ff883e46df0b07a7198825962ef6931f5cc51dc1c11f111076",
+      "bytes": 1215
+    }
+  ],
+  "qa": {
+    "status": "pass",
+    "method": "render_pixelspec.py: every published frame PNG is read back and measured with codeart_core.qa_pixels against the resolved palette of its variant (alpha census, exact palette lookup and, with an outline, 4-neighbour outline gaps and L-corners); each check is the worst frame against its gate in codeart_core.QA_PIXEL_GATES",
+    "notProven": [
+      "Readability, silhouette and appeal at game scale; check them on a review sheet (pixel_qa.py --review).",
+      "Motion, timing and spacing between frames; numbers do not judge animation quality.",
+      "That the art matches the brief and the intent of the spec."
+    ],
+    "checks": [
+      {
+        "id": "partial_alpha",
+        "status": "pass",
+        "value": 0,
+        "threshold": 0
+      },
+      {
+        "id": "off_palette",
+        "status": "pass",
+        "value": 0,
+        "threshold": 0
+      },
+      {
+        "id": "outline_gaps",
+        "status": "pass",
+        "value": 0,
+        "threshold": 0
+      },
+      {
+        "id": "l_corners",
+        "status": "pass",
+        "value": 4,
+        "threshold": 10
+      }
+    ],
+    "inputs": [
+      {
+        "path": "../../specs/foods.pixelspec.json",
+        "sha256": "ab17b3fd6f2c328c0638557378f2a21073eccd2ec980a79034af3fc995d94fb7",
+        "bytes": 3412
+      }
+    ],
+    "outputs": [
+      {
+        "path": "base/frames/food_apple.png",
+        "sha256": "73faf3c0be62d6cdc2ef5d252f3d62c31f113d5dbea652e6d41f86c41de3300f",
+        "bytes": 244
+      },
+      {
+        "path": "base/frames/food_onigiri.png",
+        "sha256": "28bbdaeeeae2d568f433592d1f4aeb2e2a958276339debcb91e75404d4287acd",
+        "bytes": 192
+      },
+      {
+        "path": "base/frames/food_cake.png",
+        "sha256": "f690a48f42777b46fcb5f490bac330633c32d6882b926da823d394bb3d58a04f",
+        "bytes": 208
+      },
+      {
+        "path": "base/frames/food_donut.png",
+        "sha256": "1e0d08bffe7d253e224f2c629d0eff1587d9d117117b036e95b819d1bebc31cc",
+        "bytes": 283
+      },
+      {
+        "path": "base/frames/food_juice.png",
+        "sha256": "b14db48d659ae4b59102cfbb55d93ef435b6da7100716ef65fa6e0a1b2c8007e",
+        "bytes": 206
+      },
+      {
+        "path": "base/frames/food_pudding.png",
+        "sha256": "3807b0e58938923c1962c2da572c0510fd671e672055365229bb30cba6b5220a",
+        "bytes": 234
+      }
+    ],
+    "tool": {
+      "name": "render_pixelspec.py",
+      "version": "0.6.0"
+    },
+    "frames": [
+      {
+        "file": "base/frames/food_apple.png",
+        "variant": "base",
+        "frame": "food_apple",
+        "visible": 125,
+        "partial_alpha": 0,
+        "off_palette": 0,
+        "colors": 6,
+        "orphans": 15,
+        "l_corners": 1,
+        "outline_gaps": 0,
+        "bbox": [
+          1,
+          0,
+          14,
+          14
+        ]
+      },
+      {
+        "file": "base/frames/food_onigiri.png",
+        "variant": "base",
+        "frame": "food_onigiri",
+        "visible": 136,
+        "partial_alpha": 0,
+        "off_palette": 0,
+        "colors": 4,
+        "orphans": 7,
+        "l_corners": 0,
+        "outline_gaps": 0,
+        "bbox": [
+          1,
+          0,
+          15,
+          14
+        ]
+      },
+      {
+        "file": "base/frames/food_cake.png",
+        "variant": "base",
+        "frame": "food_cake",
+        "visible": 162,
+        "partial_alpha": 0,
+        "off_palette": 0,
+        "colors": 9,
+        "orphans": 5,
+        "l_corners": 2,
+        "outline_gaps": 0,
+        "bbox": [
+          1,
+          0,
+          15,
+          14
+        ]
+      },
+      {
+        "file": "base/frames/food_donut.png",
+        "variant": "base",
+        "frame": "food_donut",
+        "visible": 158,
+        "partial_alpha": 0,
+        "off_palette": 0,
+        "colors": 6,
+        "orphans": 15,
+        "l_corners": 4,
+        "outline_gaps": 0,
+        "bbox": [
+          0,
+          1,
+          16,
+          14
+        ]
+      },
+      {
+        "file": "base/frames/food_juice.png",
+        "variant": "base",
+        "frame": "food_juice",
+        "visible": 126,
+        "partial_alpha": 0,
+        "off_palette": 0,
+        "colors": 7,
+        "orphans": 6,
+        "l_corners": 2,
+        "outline_gaps": 0,
+        "bbox": [
+          3,
+          0,
+          14,
+          14
+        ]
+      },
+      {
+        "file": "base/frames/food_pudding.png",
+        "variant": "base",
+        "frame": "food_pudding",
+        "visible": 128,
+        "partial_alpha": 0,
+        "off_palette": 0,
+        "colors": 7,
+        "orphans": 13,
+        "l_corners": 0,
+        "outline_gaps": 0,
+        "bbox": [
+          0,
+          1,
+          16,
+          14
+        ]
+      }
+    ]
+  },
+  "pixelspec": {
+    "name": "foods",
+    "schema": "codeart2d.pixelspec.v1",
+    "canvas": [
+      16,
+      16
+    ],
+    "anchor_px": null,
+    "outline": "solid",
+    "variants": {
+      "base": "base"
+    },
+    "frames": [
+      {
+        "index": 0,
+        "name": "food_apple",
+        "file": "frames/food_apple.png"
+      },
+      {
+        "index": 1,
+        "name": "food_onigiri",
+        "file": "frames/food_onigiri.png"
+      },
+      {
+        "index": 2,
+        "name": "food_cake",
+        "file": "frames/food_cake.png"
+      },
+      {
+        "index": 3,
+        "name": "food_donut",
+        "file": "frames/food_donut.png"
+      },
+      {
+        "index": 4,
+        "name": "food_juice",
+        "file": "frames/food_juice.png"
+      },
+      {
+        "index": 5,
+        "name": "food_pudding",
+        "file": "frames/food_pudding.png"
+      }
+    ],
+    "preview": {
+      "file": "preview-x4.png",
+      "scale": 4,
+      "layout": "rows are variants, columns are distinct frames"
+    }
+  }
+}

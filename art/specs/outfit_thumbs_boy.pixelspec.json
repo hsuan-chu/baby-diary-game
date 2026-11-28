@@ -1,0 +1,145 @@
+{
+ "schema": "codeart2d.pixelspec.v1",
+ "name": "outfit_thumbs_boy",
+ "canvas": [
+  16,
+  16
+ ],
+ "palette": {
+  "k": "#6a4a3a",
+  "c": "#fff1a8",
+  "C": "#ecd277",
+  "n": "#fff1a8",
+  "N": "#ecd277",
+  "a": "#fff1a8"
+ },
+ "variants": {
+  "baby_a": {
+   "c": "#fff1a8",
+   "C": "#ecd277",
+   "n": "#fff1a8",
+   "N": "#ecd277",
+   "a": "#fff1a8"
+  },
+  "baby_b": {
+   "c": "#c69c6d",
+   "C": "#a47a50",
+   "n": "#c69c6d",
+   "N": "#a47a50",
+   "a": "#c69c6d"
+  },
+  "age8": {
+   "c": "#fdfaf4",
+   "C": "#e6dccf",
+   "n": "#5f7fae",
+   "N": "#4a6690",
+   "a": "#c0566e"
+  },
+  "age10": {
+   "c": "#4caf7a",
+   "C": "#3a8f60",
+   "n": "#2f6e4c",
+   "N": "#245a3e",
+   "a": "#4caf7a"
+  },
+  "age12": {
+   "c": "#e9a23b",
+   "C": "#c98224",
+   "n": "#8a9fb8",
+   "N": "#6f849e",
+   "a": "#e9a23b"
+  },
+  "age14": {
+   "c": "#fdfaf4",
+   "C": "#e6dccf",
+   "n": "#3d5a80",
+   "N": "#2e476a",
+   "a": "#3d5a80"
+  },
+  "age16": {
+   "c": "#8e5bd1",
+   "C": "#6f42ad",
+   "n": "#4a4a5a",
+   "N": "#36364a",
+   "a": "#ffd34e"
+  },
+  "age18": {
+   "c": "#2f4858",
+   "C": "#22384a",
+   "n": "#4a5a68",
+   "N": "#384654",
+   "a": "#c0566e"
+  },
+  "age20": {
+   "c": "#3a3a4e",
+   "C": "#2b2b3a",
+   "n": "#3a3a4e",
+   "N": "#2b2b3a",
+   "a": "#c0566e"
+  },
+  "shop_sailor": {
+   "c": "#fdfaf4",
+   "C": "#e6dccf",
+   "n": "#4a7bd0",
+   "N": "#3a62aa",
+   "a": "#4a7bd0"
+  },
+  "shop_pajama": {
+   "c": "#7cc46b",
+   "C": "#5ea54e",
+   "n": "#7cc46b",
+   "N": "#5ea54e",
+   "a": "#7cc46b"
+  },
+  "shop_yukata": {
+   "c": "#5b6dbf",
+   "C": "#46559e",
+   "n": "#5b6dbf",
+   "N": "#46559e",
+   "a": "#f3d9b1"
+  },
+  "shop_special": {
+   "c": "#8a6a4f",
+   "C": "#6e523a",
+   "n": "#5a4a3a",
+   "N": "#463828",
+   "a": "#c0566e"
+  },
+  "formal": {
+   "c": "#4a3a5e",
+   "C": "#3a2c4a",
+   "n": "#4a3a5e",
+   "N": "#3a2c4a",
+   "a": "#ffd34e"
+  }
+ },
+ "outline": {
+  "mode": "solid",
+  "color": "k"
+ },
+ "layers": [
+  {
+   "name": "art",
+   "origin": [
+    1,
+    1
+   ],
+   "rows": [
+    "..............",
+    "...ccc..ccC...",
+    "..cccc..cccC..",
+    ".ccccccaccccC.",
+    "cccccccaccccCC",
+    "ccc.cccaccC.CC",
+    "....cccaccC...",
+    "....ccccccC...",
+    "....nnnnnnN...",
+    "....nnnnnnN...",
+    "....nnn.nnN...",
+    "....nnn.nnN...",
+    "....NNN.NNN...",
+    ".............."
+   ]
+  }
+ ]
+}

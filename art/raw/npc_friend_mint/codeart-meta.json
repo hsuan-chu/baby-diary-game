@@ -1,0 +1,402 @@
+{
+  "schema": "codeart2d.codeart_meta.v1",
+  "art_source": "code",
+  "placeholder": false,
+  "disclosure": "code-drawn, no image model",
+  "generator": "render_pixelspec.py",
+  "spec_sha256": "ec65ec95d958281fb6179e4d57c351ab8c8872e3571f682b4737564a094a9612",
+  "renderer": {
+    "name": "codeart_core.render_pixelspec",
+    "version": "1.1"
+  },
+  "palette": {
+    "colors": {
+      "k": "#6a4a3a",
+      "s": "#ffe6d0",
+      "S": "#f0c4a0",
+      "h": "#f2d36b",
+      "H": "#d4b048",
+      "e": "#4a3226",
+      "w": "#ffffff",
+      "b": "#f4a0a0",
+      "m": "#c0566e",
+      "c": "#9fd8c8",
+      "C": "#78b8a6",
+      "n": "#9fd8c8",
+      "N": "#78b8a6",
+      "o": "#c0566e",
+      "O": "#8e3a4e",
+      "u": "#ffffff",
+      "U": "#e6dccf",
+      "a": "#fdfaf4"
+    },
+    "variants": {}
+  },
+  "outputs": [
+    {
+      "path": "base/frames/child_idle0.png",
+      "sha256": "e7be3b5ac485d177b9c510c9c59decebd0aebb95422dd25928dde0e58e221354",
+      "bytes": 503
+    },
+    {
+      "path": "base/frames/child_idle1.png",
+      "sha256": "5d2d901a65b87fa5bb41115dc03d7a38c9cf4a026afca911804df57ad64b4097",
+      "bytes": 484
+    },
+    {
+      "path": "base/frames/child_happy.png",
+      "sha256": "f9e8c47d2b89d74e9394ceed124b734bd9e0bcbbfd9d1ab18b98b6df0da63acc",
+      "bytes": 507
+    },
+    {
+      "path": "base/frames/teen_idle0.png",
+      "sha256": "b19ea12648b27d0093b51ced5d9ce332c46a58435d304706caee71878c6be700",
+      "bytes": 509
+    },
+    {
+      "path": "base/frames/teen_idle1.png",
+      "sha256": "696a1be7c874896525b8ae3d72907001e5f46fbb6cef1410bc17c030048cf539",
+      "bytes": 490
+    },
+    {
+      "path": "base/frames/teen_happy.png",
+      "sha256": "efc69d9e7f33c4c9e836a35d2faf681c68b7bf8c5fbbe77b072944662d14bf40",
+      "bytes": 513
+    },
+    {
+      "path": "base/frames/adult_idle0.png",
+      "sha256": "e95354a66c666ca28dd6711d4b7cb8e6a22157710a110a58a88ab812aab5efa8",
+      "bytes": 509
+    },
+    {
+      "path": "base/frames/adult_idle1.png",
+      "sha256": "9a2fbe73137517cd04514983d440626c3ee898c3efab52ca8c5e9b7c22e4bf84",
+      "bytes": 481
+    },
+    {
+      "path": "base/frames/adult_happy.png",
+      "sha256": "61b7c52c8f61e30f4be5b7c23e6f8c7342de75ef01ae24c31535e45945bd0356",
+      "bytes": 518
+    }
+  ],
+  "qa": {
+    "status": "pass",
+    "method": "render_pixelspec.py: every published frame PNG is read back and measured with codeart_core.qa_pixels against the resolved palette of its variant (alpha census, exact palette lookup and, with an outline, 4-neighbour outline gaps and L-corners); each check is the worst frame against its gate in codeart_core.QA_PIXEL_GATES",
+    "notProven": [
+      "Readability, silhouette and appeal at game scale; check them on a review sheet (pixel_qa.py --review).",
+      "Motion, timing and spacing between frames; numbers do not judge animation quality.",
+      "That the art matches the brief and the intent of the spec."
+    ],
+    "checks": [
+      {
+        "id": "partial_alpha",
+        "status": "pass",
+        "value": 0,
+        "threshold": 0
+      },
+      {
+        "id": "off_palette",
+        "status": "pass",
+        "value": 0,
+        "threshold": 0
+      },
+      {
+        "id": "outline_gaps",
+        "status": "pass",
+        "value": 0,
+        "threshold": 0
+      },
+      {
+        "id": "l_corners",
+        "status": "pass",
+        "value": 2,
+        "threshold": 10
+      }
+    ],
+    "inputs": [
+      {
+        "path": "../../specs/npc_friend_mint.pixelspec.json",
+        "sha256": "ec65ec95d958281fb6179e4d57c351ab8c8872e3571f682b4737564a094a9612",
+        "bytes": 19572
+      }
+    ],
+    "outputs": [
+      {
+        "path": "base/frames/child_idle0.png",
+        "sha256": "e7be3b5ac485d177b9c510c9c59decebd0aebb95422dd25928dde0e58e221354",
+        "bytes": 503
+      },
+      {
+        "path": "base/frames/child_idle1.png",
+        "sha256": "5d2d901a65b87fa5bb41115dc03d7a38c9cf4a026afca911804df57ad64b4097",
+        "bytes": 484
+      },
+      {
+        "path": "base/frames/child_happy.png",
+        "sha256": "f9e8c47d2b89d74e9394ceed124b734bd9e0bcbbfd9d1ab18b98b6df0da63acc",
+        "bytes": 507
+      },
+      {
+        "path": "base/frames/teen_idle0.png",
+        "sha256": "b19ea12648b27d0093b51ced5d9ce332c46a58435d304706caee71878c6be700",
+        "bytes": 509
+      },
+      {
+        "path": "base/frames/teen_idle1.png",
+        "sha256": "696a1be7c874896525b8ae3d72907001e5f46fbb6cef1410bc17c030048cf539",
+        "bytes": 490
+      },
+      {
+        "path": "base/frames/teen_happy.png",
+        "sha256": "efc69d9e7f33c4c9e836a35d2faf681c68b7bf8c5fbbe77b072944662d14bf40",
+        "bytes": 513
+      },
+      {
+        "path": "base/frames/adult_idle0.png",
+        "sha256": "e95354a66c666ca28dd6711d4b7cb8e6a22157710a110a58a88ab812aab5efa8",
+        "bytes": 509
+      },
+      {
+        "path": "base/frames/adult_idle1.png",
+        "sha256": "9a2fbe73137517cd04514983d440626c3ee898c3efab52ca8c5e9b7c22e4bf84",
+        "bytes": 481
+      },
+      {
+        "path": "base/frames/adult_happy.png",
+        "sha256": "61b7c52c8f61e30f4be5b7c23e6f8c7342de75ef01ae24c31535e45945bd0356",
+        "bytes": 518
+      }
+    ],
+    "tool": {
+      "name": "render_pixelspec.py",
+      "version": "0.6.0"
+    },
+    "frames": [
+      {
+        "file": "base/frames/child_idle0.png",
+        "variant": "base",
+        "frame": "child_idle0",
+        "visible": 454,
+        "partial_alpha": 0,
+        "off_palette": 0,
+        "colors": 13,
+        "orphans": 12,
+        "l_corners": 2,
+        "outline_gaps": 0,
+        "bbox": [
+          7,
+          15,
+          25,
+          47
+        ]
+      },
+      {
+        "file": "base/frames/child_idle1.png",
+        "variant": "base",
+        "frame": "child_idle1",
+        "visible": 438,
+        "partial_alpha": 0,
+        "off_palette": 0,
+        "colors": 12,
+        "orphans": 12,
+        "l_corners": 2,
+        "outline_gaps": 0,
+        "bbox": [
+          7,
+          16,
+          25,
+          47
+        ]
+      },
+      {
+        "file": "base/frames/child_happy.png",
+        "variant": "base",
+        "frame": "child_happy",
+        "visible": 454,
+        "partial_alpha": 0,
+        "off_palette": 0,
+        "colors": 12,
+        "orphans": 16,
+        "l_corners": 2,
+        "outline_gaps": 0,
+        "bbox": [
+          7,
+          15,
+          25,
+          47
+        ]
+      },
+      {
+        "file": "base/frames/teen_idle0.png",
+        "variant": "base",
+        "frame": "teen_idle0",
+        "visible": 528,
+        "partial_alpha": 0,
+        "off_palette": 0,
+        "colors": 13,
+        "orphans": 9,
+        "l_corners": 2,
+        "outline_gaps": 0,
+        "bbox": [
+          7,
+          9,
+          25,
+          47
+        ]
+      },
+      {
+        "file": "base/frames/teen_idle1.png",
+        "variant": "base",
+        "frame": "teen_idle1",
+        "visible": 512,
+        "partial_alpha": 0,
+        "off_palette": 0,
+        "colors": 12,
+        "orphans": 9,
+        "l_corners": 2,
+        "outline_gaps": 0,
+        "bbox": [
+          7,
+          10,
+          25,
+          47
+        ]
+      },
+      {
+        "file": "base/frames/teen_happy.png",
+        "variant": "base",
+        "frame": "teen_happy",
+        "visible": 528,
+        "partial_alpha": 0,
+        "off_palette": 0,
+        "colors": 12,
+        "orphans": 13,
+        "l_corners": 2,
+        "outline_gaps": 0,
+        "bbox": [
+          7,
+          9,
+          25,
+          47
+        ]
+      },
+      {
+        "file": "base/frames/adult_idle0.png",
+        "variant": "base",
+        "frame": "adult_idle0",
+        "visible": 654,
+        "partial_alpha": 0,
+        "off_palette": 0,
+        "colors": 13,
+        "orphans": 12,
+        "l_corners": 2,
+        "outline_gaps": 0,
+        "bbox": [
+          7,
+          3,
+          25,
+          47
+        ]
+      },
+      {
+        "file": "base/frames/adult_idle1.png",
+        "variant": "base",
+        "frame": "adult_idle1",
+        "visible": 636,
+        "partial_alpha": 0,
+        "off_palette": 0,
+        "colors": 12,
+        "orphans": 12,
+        "l_corners": 2,
+        "outline_gaps": 0,
+        "bbox": [
+          7,
+          4,
+          25,
+          47
+        ]
+      },
+      {
+        "file": "base/frames/adult_happy.png",
+        "variant": "base",
+        "frame": "adult_happy",
+        "visible": 654,
+        "partial_alpha": 0,
+        "off_palette": 0,
+        "colors": 12,
+        "orphans": 16,
+        "l_corners": 2,
+        "outline_gaps": 0,
+        "bbox": [
+          7,
+          3,
+          25,
+          47
+        ]
+      }
+    ]
+  },
+  "pixelspec": {
+    "name": "friend_mint",
+    "schema": "codeart2d.pixelspec.v1",
+    "canvas": [
+      32,
+      48
+    ],
+    "anchor_px": [
+      16,
+      47
+    ],
+    "outline": "solid",
+    "variants": {
+      "base": "base"
+    },
+    "frames": [
+      {
+        "index": 0,
+        "name": "child_idle0",
+        "file": "frames/child_idle0.png"
+      },
+      {
+        "index": 1,
+        "name": "child_idle1",
+        "file": "frames/child_idle1.png"
+      },
+      {
+        "index": 2,
+        "name": "child_happy",
+        "file": "frames/child_happy.png"
+      },
+      {
+        "index": 3,
+        "name": "teen_idle0",
+        "file": "frames/teen_idle0.png"
+      },
+      {
+        "index": 4,
+        "name": "teen_idle1",
+        "file": "frames/teen_idle1.png"
+      },
+      {
+        "index": 5,
+        "name": "teen_happy",
+        "file": "frames/teen_happy.png"
+      },
+      {
+        "index": 6,
+        "name": "adult_idle0",
+        "file": "frames/adult_idle0.png"
+      },
+      {
+        "index": 7,
+        "name": "adult_idle1",
+        "file": "frames/adult_idle1.png"
+      },
+      {
+        "index": 8,
+        "name": "adult_happy",
+        "file": "frames/adult_happy.png"
+      }
+    ]
+  }
+}

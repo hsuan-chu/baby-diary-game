@@ -1,0 +1,114 @@
+{
+  "_units": "時間：*Ms＝毫秒、*Sec＝秒；年齡：months（月）；金額：元；心情值：0–100 點；速度：px/sec（960×540 邏輯座標）",
+  "time": {
+    "msPerGameMonth": 15000,
+    "startAgeMonths": 3,
+    "endAgeMonths": 240,
+    "_note": "全程約 59 分鐘（活動中時間暫停，不計入）"
+  },
+  "stages": {
+    "babyUntilMonths": 60,
+    "clothesUnlockAgesYears": [
+      8,
+      10,
+      12,
+      14,
+      16,
+      18,
+      20
+    ],
+    "picnicShopUnlockMonths": 120,
+    "ballUnlockMonths": 180,
+    "_note": "2026-11-28 開發者修改：野餐、逛街 10 歲解鎖，舞會維持 15 歲"
+  },
+  "cry": {
+    "babyIntervalMs": 20000,
+    "olderIntervalMs": 40000,
+    "jitterMs": 3000
+  },
+  "mood": {
+    "start": 80,
+    "min": 0,
+    "max": 100,
+    "cryDrainPerSec": 1.5,
+    "resolveCryGain": 15,
+    "basicFoodGain": 3,
+    "diaperNoCryGain": 2,
+    "changeClothesGain": 5,
+    "picnicSelfEatGain": 5,
+    "picnicCorrectGain": 2,
+    "chatGain": 4,
+    "dancePointsPerMood": 250,
+    "allowanceBonusThreshold": 80,
+    "allowanceBonusRate": 0.1
+  },
+  "allowance": {
+    "startMonths": 84,
+    "baseYuan": 300,
+    "perYearYuan": 100,
+    "_total": "7–20 歲累計 140,400 元（15 歲前 62,400 元）"
+  },
+  "foods": {
+    "apple": {
+      "price": 300,
+      "moodGain": 8
+    },
+    "juice": {
+      "price": 350,
+      "moodGain": 8
+    },
+    "onigiri": {
+      "price": 450,
+      "moodGain": 12
+    },
+    "donut": {
+      "price": 600,
+      "moodGain": 12
+    },
+    "pudding": {
+      "price": 700,
+      "moodGain": 14
+    },
+    "cake": {
+      "price": 1200,
+      "moodGain": 20
+    }
+  },
+  "shopOutfits": {
+    "shop_pajama": 8000,
+    "shop_sailor": 12000,
+    "shop_yukata": 18000,
+    "shop_special": 25000
+  },
+  "picnic": {
+    "friends": 3,
+    "timeSec": 60,
+    "baseRewardYuan": 500,
+    "perSecRewardYuan": 50,
+    "timeoutRewardYuan": 500
+  },
+  "dance": {
+    "durationSec": 30,
+    "bpm": 100,
+    "noteTravelMs": 1600,
+    "perfectWindowMs": 90,
+    "goodWindowMs": 180,
+    "perfectPoints": 100,
+    "goodPoints": 50,
+    "noteDensity": 0.55
+  },
+  "movement": {
+    "walkSpeedPxPerSec": 200
+  },
+  "weather": {
+    "_note": "2026-11-28 開發者追加：主畫面窗外時晴、時陰、時雨（純畫面效果，不影響數值）",
+    "changeEveryMonths": 3,
+    "weights": {
+      "sunny": 0.5,
+      "cloudy": 0.3,
+      "rainy": 0.2
+    },
+    "fadeMs": 1500,
+    "rainDropIntervalMs": 70
+  }
+}

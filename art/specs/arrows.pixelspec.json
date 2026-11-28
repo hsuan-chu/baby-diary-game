@@ -1,0 +1,172 @@
+{
+ "schema": "codeart2d.pixelspec.v1",
+ "name": "arrows",
+ "canvas": [
+  16,
+  16
+ ],
+ "palette": {
+  "k": "#6a4a3a",
+  "w": "#ffffff",
+  "W": "#e6dccf",
+  "e": "#4a3226",
+  "r": "#c0566e",
+  "R": "#8e3a4e",
+  "p": "#f28fad",
+  "P": "#e0607e",
+  "y": "#ffd34e",
+  "Y": "#e2a86b",
+  "o": "#ffa630",
+  "O": "#e07f1a",
+  "g": "#8fbf7a",
+  "G": "#5ea54e",
+  "b": "#8ec5e8",
+  "B": "#5f9cc8",
+  "t": "#f3d9b1",
+  "T": "#e2a86b",
+  "c": "#a5805f",
+  "C": "#6f4630",
+  "s": "#b5a79a",
+  "S": "#8a7e74",
+  "a": "#e94b4b",
+  "A": "#b8333b"
+ },
+ "outline": {
+  "mode": "solid",
+  "color": "k"
+ },
+ "poses": {
+  "left": [
+   "......R.......",
+   ".....Rr.......",
+   "....Rrr.......",
+   "...Rrrr.......",
+   "..RrrrrRRRRRR.",
+   ".RrrrrrrrrrrR.",
+   "rrrrrrrrrrrrR.",
+   "rrrrrrrrrrrrR.",
+   ".rrwrrrrrrrrR.",
+   "..rrwrrrrrrrR.",
+   "...rrrr.......",
+   "....rrr.......",
+   ".....rr.......",
+   "......r......."
+  ],
+  "down": [
+   "..............",
+   "....BBBBBB....",
+   "....Bbbbbb....",
+   "....Bbbbbb....",
+   "....Bbbbbb....",
+   "....Bbbbbb....",
+   "....Bbbbbb....",
+   "Bbbbbbbbbbbbbb",
+   ".Bbbbbbbbbbbb.",
+   "..Bbbbbbbwbb..",
+   "...Bbbbbwbb...",
+   "....Bbbbbb....",
+   ".....Bbbb.....",
+   "......bb......"
+  ],
+  "up": [
+   "......gg......",
+   ".....gggG.....",
+   "....gggggG....",
+   "...ggwggggG...",
+   "..ggwggggggG..",
+   ".gggggggggggG.",
+   "gggggggggggggG",
+   "....gggggG....",
+   "....gggggG....",
+   "....gggggG....",
+   "....gggggG....",
+   "....gggggG....",
+   "....GGGGGG....",
+   ".............."
+  ],
+  "right": [
+   ".......y......",
+   ".......yy.....",
+   ".......yyy....",
+   ".......yyyy...",
+   ".Yyyyyyyywyy..",
+   ".Yyyyyyyyywyy.",
+   ".Yyyyyyyyyyyyy",
+   ".Yyyyyyyyyyyyy",
+   ".YyyyyyyyyyyY.",
+   ".YYYYYYyyyyY..",
+   ".......yyyY...",
+   ".......yyY....",
+   ".......yY.....",
+   ".......Y......"
+  ],
+  "target": [
+   ".WWWWWWWWWWWW.",
+   "W............W",
+   "W............W",
+   "W............W",
+   "W............W",
+   "W............W",
+   "W............W",
+   "W............W",
+   "W............W",
+   "W............W",
+   "W............W",
+   "W............W",
+   "W............W",
+   ".WWWWWWWWWWWW."
+  ]
+ },
+ "layers": [
+  {
+   "name": "art",
+   "origin": [
+    1,
+    1
+   ],
+   "rows": "up"
+  }
+ ],
+ "frames": [
+  {
+   "name": "arrow_left",
+   "layers": {
+    "art": {
+     "rows": "left"
+    }
+   }
+  },
+  {
+   "name": "arrow_down",
+   "layers": {
+    "art": {
+     "rows": "down"
+    }
+   }
+  },
+  {
+   "name": "arrow_up",
+   "layers": {
+    "art": {
+     "rows": "up"
+    }
+   }
+  },
+  {
+   "name": "arrow_right",
+   "layers": {
+    "art": {
+     "rows": "right"
+    }
+   }
+  },
+  {
+   "name": "target",
+   "layers": {
+    "art": {
+     "rows": "target"
+    }
+   }
+  }
+ ]
+}

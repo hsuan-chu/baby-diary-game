@@ -1,0 +1,2575 @@
+{
+  "generated": "2026-11-28",
+  "pixelScale": 3,
+  "sampling": "nearest",
+  "assets": [
+    {
+      "id": "player_boy_age10",
+      "category": "player",
+      "path": "game/public/assets/sprites/player_boy_age10.png",
+      "sourceSize": [
+        960,
+        48
+      ],
+      "displayScale": 3,
+      "displaySize": [
+        96,
+        144
+      ],
+      "load": "spritesheet",
+      "scenes": [
+        "Home",
+        "Picnic",
+        "Ball",
+        "Shop",
+        "Ending",
+        "Title"
+      ],
+      "artSource": "code-drawn, no image model",
+      "status": "done",
+      "frameWidth": 32,
+      "frameHeight": 48,
+      "frameCount": 30,
+      "frameOrder": "index = stage*6 + action；stage: baby,toddler,child,teen,adult；action: idle0,idle1,cry0,cry1,eat0,eat1",
+      "anchor": [
+        16,
+        47
+      ]
+    },
+    {
+      "id": "player_boy_age12",
+      "category": "player",
+      "path": "game/public/assets/sprites/player_boy_age12.png",
+      "sourceSize": [
+        960,
+        48
+      ],
+      "displayScale": 3,
+      "displaySize": [
+        96,
+        144
+      ],
+      "load": "spritesheet",
+      "scenes": [
+        "Home",
+        "Picnic",
+        "Ball",
+        "Shop",
+        "Ending",
+        "Title"
+      ],
+      "artSource": "code-drawn, no image model",
+      "status": "done",
+      "frameWidth": 32,
+      "frameHeight": 48,
+      "frameCount": 30,
+      "frameOrder": "index = stage*6 + action；stage: baby,toddler,child,teen,adult；action: idle0,idle1,cry0,cry1,eat0,eat1",
+      "anchor": [
+        16,
+        47
+      ]
+    },
+    {
+      "id": "player_boy_age14",
+      "category": "player",
+      "path": "game/public/assets/sprites/player_boy_age14.png",
+      "sourceSize": [
+        960,
+        48
+      ],
+      "displayScale": 3,
+      "displaySize": [
+        96,
+        144
+      ],
+      "load": "spritesheet",
+      "scenes": [
+        "Home",
+        "Picnic",
+        "Ball",
+        "Shop",
+        "Ending",
+        "Title"
+      ],
+      "artSource": "code-drawn, no image model",
+      "status": "done",
+      "frameWidth": 32,
+      "frameHeight": 48,
+      "frameCount": 30,
+      "frameOrder": "index = stage*6 + action；stage: baby,toddler,child,teen,adult；action: idle0,idle1,cry0,cry1,eat0,eat1",
+      "anchor": [
+        16,
+        47
+      ]
+    },
+    {
+      "id": "player_boy_age16",
+      "category": "player",
+      "path": "game/public/assets/sprites/player_boy_age16.png",
+      "sourceSize": [
+        960,
+        48
+      ],
+      "displayScale": 3,
+      "displaySize": [
+        96,
+        144
+      ],
+      "load": "spritesheet",
+      "scenes": [
+        "Home",
+        "Picnic",
+        "Ball",
+        "Shop",
+        "Ending",
+        "Title"
+      ],
+      "artSource": "code-drawn, no image model",
+      "status": "done",
+      "frameWidth": 32,
+      "frameHeight": 48,
+      "frameCount": 30,
+      "frameOrder": "index = stage*6 + action；stage: baby,toddler,child,teen,adult；action: idle0,idle1,cry0,cry1,eat0,eat1",
+      "anchor": [
+        16,
+        47
+      ]
+    },
+    {
+      "id": "player_boy_age18",
+      "category": "player",
+      "path": "game/public/assets/sprites/player_boy_age18.png",
+      "sourceSize": [
+        960,
+        48
+      ],
+      "displayScale": 3,
+      "displaySize": [
+        96,
+        144
+      ],
+      "load": "spritesheet",
+      "scenes": [
+        "Home",
+        "Picnic",
+        "Ball",
+        "Shop",
+        "Ending",
+        "Title"
+      ],
+      "artSource": "code-drawn, no image model",
+      "status": "done",
+      "frameWidth": 32,
+      "frameHeight": 48,
+      "frameCount": 30,
+      "frameOrder": "index = stage*6 + action；stage: baby,toddler,child,teen,adult；action: idle0,idle1,cry0,cry1,eat0,eat1",
+      "anchor": [
+        16,
+        47
+      ]
+    },
+    {
+      "id": "player_boy_age20",
+      "category": "player",
+      "path": "game/public/assets/sprites/player_boy_age20.png",
+      "sourceSize": [
+        960,
+        48
+      ],
+      "displayScale": 3,
+      "displaySize": [
+        96,
+        144
+      ],
+      "load": "spritesheet",
+      "scenes": [
+        "Home",
+        "Picnic",
+        "Ball",
+        "Shop",
+        "Ending",
+        "Title"
+      ],
+      "artSource": "code-drawn, no image model",
+      "status": "done",
+      "frameWidth": 32,
+      "frameHeight": 48,
+      "frameCount": 30,
+      "frameOrder": "index = stage*6 + action；stage: baby,toddler,child,teen,adult；action: idle0,idle1,cry0,cry1,eat0,eat1",
+      "anchor": [
+        16,
+        47
+      ]
+    },
+    {
+      "id": "player_boy_age8",
+      "category": "player",
+      "path": "game/public/assets/sprites/player_boy_age8.png",
+      "sourceSize": [
+        960,
+        48
+      ],
+      "displayScale": 3,
+      "displaySize": [
+        96,
+        144
+      ],
+      "load": "spritesheet",
+      "scenes": [
+        "Home",
+        "Picnic",
+        "Ball",
+        "Shop",
+        "Ending",
+        "Title"
+      ],
+      "artSource": "code-drawn, no image model",
+      "status": "done",
+      "frameWidth": 32,
+      "frameHeight": 48,
+      "frameCount": 30,
+      "frameOrder": "index = stage*6 + action；stage: baby,toddler,child,teen,adult；action: idle0,idle1,cry0,cry1,eat0,eat1",
+      "anchor": [
+        16,
+        47
+      ]
+    },
+    {
+      "id": "player_boy_baby_a",
+      "category": "player",
+      "path": "game/public/assets/sprites/player_boy_baby_a.png",
+      "sourceSize": [
+        960,
+        48
+      ],
+      "displayScale": 3,
+      "displaySize": [
+        96,
+        144
+      ],
+      "load": "spritesheet",
+      "scenes": [
+        "Home",
+        "Picnic",
+        "Ball",
+        "Shop",
+        "Ending",
+        "Title"
+      ],
+      "artSource": "code-drawn, no image model",
+      "status": "done",
+      "frameWidth": 32,
+      "frameHeight": 48,
+      "frameCount": 30,
+      "frameOrder": "index = stage*6 + action；stage: baby,toddler,child,teen,adult；action: idle0,idle1,cry0,cry1,eat0,eat1",
+      "anchor": [
+        16,
+        47
+      ]
+    },
+    {
+      "id": "player_boy_baby_b",
+      "category": "player",
+      "path": "game/public/assets/sprites/player_boy_baby_b.png",
+      "sourceSize": [
+        960,
+        48
+      ],
+      "displayScale": 3,
+      "displaySize": [
+        96,
+        144
+      ],
+      "load": "spritesheet",
+      "scenes": [
+        "Home",
+        "Picnic",
+        "Ball",
+        "Shop",
+        "Ending",
+        "Title"
+      ],
+      "artSource": "code-drawn, no image model",
+      "status": "done",
+      "frameWidth": 32,
+      "frameHeight": 48,
+      "frameCount": 30,
+      "frameOrder": "index = stage*6 + action；stage: baby,toddler,child,teen,adult；action: idle0,idle1,cry0,cry1,eat0,eat1",
+      "anchor": [
+        16,
+        47
+      ]
+    },
+    {
+      "id": "player_boy_formal",
+      "category": "player",
+      "path": "game/public/assets/sprites/player_boy_formal.png",
+      "sourceSize": [
+        960,
+        48
+      ],
+      "displayScale": 3,
+      "displaySize": [
+        96,
+        144
+      ],
+      "load": "spritesheet",
+      "scenes": [
+        "Home",
+        "Picnic",
+        "Ball",
+        "Shop",
+        "Ending",
+        "Title"
+      ],
+      "artSource": "code-drawn, no image model",
+      "status": "done",
+      "frameWidth": 32,
+      "frameHeight": 48,
+      "frameCount": 30,
+      "frameOrder": "index = stage*6 + action；stage: baby,toddler,child,teen,adult；action: idle0,idle1,cry0,cry1,eat0,eat1",
+      "anchor": [
+        16,
+        47
+      ]
+    },
+    {
+      "id": "player_boy_shop_pajama",
+      "category": "player",
+      "path": "game/public/assets/sprites/player_boy_shop_pajama.png",
+      "sourceSize": [
+        960,
+        48
+      ],
+      "displayScale": 3,
+      "displaySize": [
+        96,
+        144
+      ],
+      "load": "spritesheet",
+      "scenes": [
+        "Home",
+        "Picnic",
+        "Ball",
+        "Shop",
+        "Ending",
+        "Title"
+      ],
+      "artSource": "code-drawn, no image model",
+      "status": "done",
+      "frameWidth": 32,
+      "frameHeight": 48,
+      "frameCount": 30,
+      "frameOrder": "index = stage*6 + action；stage: baby,toddler,child,teen,adult；action: idle0,idle1,cry0,cry1,eat0,eat1",
+      "anchor": [
+        16,
+        47
+      ]
+    },
+    {
+      "id": "player_boy_shop_sailor",
+      "category": "player",
+      "path": "game/public/assets/sprites/player_boy_shop_sailor.png",
+      "sourceSize": [
+        960,
+        48
+      ],
+      "displayScale": 3,
+      "displaySize": [
+        96,
+        144
+      ],
+      "load": "spritesheet",
+      "scenes": [
+        "Home",
+        "Picnic",
+        "Ball",
+        "Shop",
+        "Ending",
+        "Title"
+      ],
+      "artSource": "code-drawn, no image model",
+      "status": "done",
+      "frameWidth": 32,
+      "frameHeight": 48,
+      "frameCount": 30,
+      "frameOrder": "index = stage*6 + action；stage: baby,toddler,child,teen,adult；action: idle0,idle1,cry0,cry1,eat0,eat1",
+      "anchor": [
+        16,
+        47
+      ]
+    },
+    {
+      "id": "player_boy_shop_special",
+      "category": "player",
+      "path": "game/public/assets/sprites/player_boy_shop_special.png",
+      "sourceSize": [
+        960,
+        48
+      ],
+      "displayScale": 3,
+      "displaySize": [
+        96,
+        144
+      ],
+      "load": "spritesheet",
+      "scenes": [
+        "Home",
+        "Picnic",
+        "Ball",
+        "Shop",
+        "Ending",
+        "Title"
+      ],
+      "artSource": "code-drawn, no image model",
+      "status": "done",
+      "frameWidth": 32,
+      "frameHeight": 48,
+      "frameCount": 30,
+      "frameOrder": "index = stage*6 + action；stage: baby,toddler,child,teen,adult；action: idle0,idle1,cry0,cry1,eat0,eat1",
+      "anchor": [
+        16,
+        47
+      ]
+    },
+    {
+      "id": "player_boy_shop_yukata",
+      "category": "player",
+      "path": "game/public/assets/sprites/player_boy_shop_yukata.png",
+      "sourceSize": [
+        960,
+        48
+      ],
+      "displayScale": 3,
+      "displaySize": [
+        96,
+        144
+      ],
+      "load": "spritesheet",
+      "scenes": [
+        "Home",
+        "Picnic",
+        "Ball",
+        "Shop",
+        "Ending",
+        "Title"
+      ],
+      "artSource": "code-drawn, no image model",
+      "status": "done",
+      "frameWidth": 32,
+      "frameHeight": 48,
+      "frameCount": 30,
+      "frameOrder": "index = stage*6 + action；stage: baby,toddler,child,teen,adult；action: idle0,idle1,cry0,cry1,eat0,eat1",
+      "anchor": [
+        16,
+        47
+      ]
+    },
+    {
+      "id": "player_girl_age10",
+      "category": "player",
+      "path": "game/public/assets/sprites/player_girl_age10.png",
+      "sourceSize": [
+        960,
+        48
+      ],
+      "displayScale": 3,
+      "displaySize": [
+        96,
+        144
+      ],
+      "load": "spritesheet",
+      "scenes": [
+        "Home",
+        "Picnic",
+        "Ball",
+        "Shop",
+        "Ending",
+        "Title"
+      ],
+      "artSource": "code-drawn, no image model",
+      "status": "done",
+      "frameWidth": 32,
+      "frameHeight": 48,
+      "frameCount": 30,
+      "frameOrder": "index = stage*6 + action；stage: baby,toddler,child,teen,adult；action: idle0,idle1,cry0,cry1,eat0,eat1",
+      "anchor": [
+        16,
+        47
+      ]
+    },
+    {
+      "id": "player_girl_age12",
+      "category": "player",
+      "path": "game/public/assets/sprites/player_girl_age12.png",
+      "sourceSize": [
+        960,
+        48
+      ],
+      "displayScale": 3,
+      "displaySize": [
+        96,
+        144
+      ],
+      "load": "spritesheet",
+      "scenes": [
+        "Home",
+        "Picnic",
+        "Ball",
+        "Shop",
+        "Ending",
+        "Title"
+      ],
+      "artSource": "code-drawn, no image model",
+      "status": "done",
+      "frameWidth": 32,
+      "frameHeight": 48,
+      "frameCount": 30,
+      "frameOrder": "index = stage*6 + action；stage: baby,toddler,child,teen,adult；action: idle0,idle1,cry0,cry1,eat0,eat1",
+      "anchor": [
+        16,
+        47
+      ]
+    },
+    {
+      "id": "player_girl_age14",
+      "category": "player",
+      "path": "game/public/assets/sprites/player_girl_age14.png",
+      "sourceSize": [
+        960,
+        48
+      ],
+      "displayScale": 3,
+      "displaySize": [
+        96,
+        144
+      ],
+      "load": "spritesheet",
+      "scenes": [
+        "Home",
+        "Picnic",
+        "Ball",
+        "Shop",
+        "Ending",
+        "Title"
+      ],
+      "artSource": "code-drawn, no image model",
+      "status": "done",
+      "frameWidth": 32,
+      "frameHeight": 48,
+      "frameCount": 30,
+      "frameOrder": "index = stage*6 + action；stage: baby,toddler,child,teen,adult；action: idle0,idle1,cry0,cry1,eat0,eat1",
+      "anchor": [
+        16,
+        47
+      ]
+    },
+    {
+      "id": "player_girl_age16",
+      "category": "player",
+      "path": "game/public/assets/sprites/player_girl_age16.png",
+      "sourceSize": [
+        960,
+        48
+      ],
+      "displayScale": 3,
+      "displaySize": [
+        96,
+        144
+      ],
+      "load": "spritesheet",
+      "scenes": [
+        "Home",
+        "Picnic",
+        "Ball",
+        "Shop",
+        "Ending",
+        "Title"
+      ],
+      "artSource": "code-drawn, no image model",
+      "status": "done",
+      "frameWidth": 32,
+      "frameHeight": 48,
+      "frameCount": 30,
+      "frameOrder": "index = stage*6 + action；stage: baby,toddler,child,teen,adult；action: idle0,idle1,cry0,cry1,eat0,eat1",
+      "anchor": [
+        16,
+        47
+      ]
+    },
+    {
+      "id": "player_girl_age18",
+      "category": "player",
+      "path": "game/public/assets/sprites/player_girl_age18.png",
+      "sourceSize": [
+        960,
+        48
+      ],
+      "displayScale": 3,
+      "displaySize": [
+        96,
+        144
+      ],
+      "load": "spritesheet",
+      "scenes": [
+        "Home",
+        "Picnic",
+        "Ball",
+        "Shop",
+        "Ending",
+        "Title"
+      ],
+      "artSource": "code-drawn, no image model",
+      "status": "done",
+      "frameWidth": 32,
+      "frameHeight": 48,
+      "frameCount": 30,
+      "frameOrder": "index = stage*6 + action；stage: baby,toddler,child,teen,adult；action: idle0,idle1,cry0,cry1,eat0,eat1",
+      "anchor": [
+        16,
+        47
+      ]
+    },
+    {
+      "id": "player_girl_age20",
+      "category": "player",
+      "path": "game/public/assets/sprites/player_girl_age20.png",
+      "sourceSize": [
+        960,
+        48
+      ],
+      "displayScale": 3,
+      "displaySize": [
+        96,
+        144
+      ],
+      "load": "spritesheet",
+      "scenes": [
+        "Home",
+        "Picnic",
+        "Ball",
+        "Shop",
+        "Ending",
+        "Title"
+      ],
+      "artSource": "code-drawn, no image model",
+      "status": "done",
+      "frameWidth": 32,
+      "frameHeight": 48,
+      "frameCount": 30,
+      "frameOrder": "index = stage*6 + action；stage: baby,toddler,child,teen,adult；action: idle0,idle1,cry0,cry1,eat0,eat1",
+      "anchor": [
+        16,
+        47
+      ]
+    },
+    {
+      "id": "player_girl_age8",
+      "category": "player",
+      "path": "game/public/assets/sprites/player_girl_age8.png",
+      "sourceSize": [
+        960,
+        48
+      ],
+      "displayScale": 3,
+      "displaySize": [
+        96,
+        144
+      ],
+      "load": "spritesheet",
+      "scenes": [
+        "Home",
+        "Picnic",
+        "Ball",
+        "Shop",
+        "Ending",
+        "Title"
+      ],
+      "artSource": "code-drawn, no image model",
+      "status": "done",
+      "frameWidth": 32,
+      "frameHeight": 48,
+      "frameCount": 30,
+      "frameOrder": "index = stage*6 + action；stage: baby,toddler,child,teen,adult；action: idle0,idle1,cry0,cry1,eat0,eat1",
+      "anchor": [
+        16,
+        47
+      ]
+    },
+    {
+      "id": "player_girl_baby_a",
+      "category": "player",
+      "path": "game/public/assets/sprites/player_girl_baby_a.png",
+      "sourceSize": [
+        960,
+        48
+      ],
+      "displayScale": 3,
+      "displaySize": [
+        96,
+        144
+      ],
+      "load": "spritesheet",
+      "scenes": [
+        "Home",
+        "Picnic",
+        "Ball",
+        "Shop",
+        "Ending",
+        "Title"
+      ],
+      "artSource": "code-drawn, no image model",
+      "status": "done",
+      "frameWidth": 32,
+      "frameHeight": 48,
+      "frameCount": 30,
+      "frameOrder": "index = stage*6 + action；stage: baby,toddler,child,teen,adult；action: idle0,idle1,cry0,cry1,eat0,eat1",
+      "anchor": [
+        16,
+        47
+      ]
+    },
+    {
+      "id": "player_girl_baby_b",
+      "category": "player",
+      "path": "game/public/assets/sprites/player_girl_baby_b.png",
+      "sourceSize": [
+        960,
+        48
+      ],
+      "displayScale": 3,
+      "displaySize": [
+        96,
+        144
+      ],
+      "load": "spritesheet",
+      "scenes": [
+        "Home",
+        "Picnic",
+        "Ball",
+        "Shop",
+        "Ending",
+        "Title"
+      ],
+      "artSource": "code-drawn, no image model",
+      "status": "done",
+      "frameWidth": 32,
+      "frameHeight": 48,
+      "frameCount": 30,
+      "frameOrder": "index = stage*6 + action；stage: baby,toddler,child,teen,adult；action: idle0,idle1,cry0,cry1,eat0,eat1",
+      "anchor": [
+        16,
+        47
+      ]
+    },
+    {
+      "id": "player_girl_formal",
+      "category": "player",
+      "path": "game/public/assets/sprites/player_girl_formal.png",
+      "sourceSize": [
+        960,
+        48
+      ],
+      "displayScale": 3,
+      "displaySize": [
+        96,
+        144
+      ],
+      "load": "spritesheet",
+      "scenes": [
+        "Home",
+        "Picnic",
+        "Ball",
+        "Shop",
+        "Ending",
+        "Title"
+      ],
+      "artSource": "code-drawn, no image model",
+      "status": "done",
+      "frameWidth": 32,
+      "frameHeight": 48,
+      "frameCount": 30,
+      "frameOrder": "index = stage*6 + action；stage: baby,toddler,child,teen,adult；action: idle0,idle1,cry0,cry1,eat0,eat1",
+      "anchor": [
+        16,
+        47
+      ]
+    },
+    {
+      "id": "player_girl_shop_pajama",
+      "category": "player",
+      "path": "game/public/assets/sprites/player_girl_shop_pajama.png",
+      "sourceSize": [
+        960,
+        48
+      ],
+      "displayScale": 3,
+      "displaySize": [
+        96,
+        144
+      ],
+      "load": "spritesheet",
+      "scenes": [
+        "Home",
+        "Picnic",
+        "Ball",
+        "Shop",
+        "Ending",
+        "Title"
+      ],
+      "artSource": "code-drawn, no image model",
+      "status": "done",
+      "frameWidth": 32,
+      "frameHeight": 48,
+      "frameCount": 30,
+      "frameOrder": "index = stage*6 + action；stage: baby,toddler,child,teen,adult；action: idle0,idle1,cry0,cry1,eat0,eat1",
+      "anchor": [
+        16,
+        47
+      ]
+    },
+    {
+      "id": "player_girl_shop_sailor",
+      "category": "player",
+      "path": "game/public/assets/sprites/player_girl_shop_sailor.png",
+      "sourceSize": [
+        960,
+        48
+      ],
+      "displayScale": 3,
+      "displaySize": [
+        96,
+        144
+      ],
+      "load": "spritesheet",
+      "scenes": [
+        "Home",
+        "Picnic",
+        "Ball",
+        "Shop",
+        "Ending",
+        "Title"
+      ],
+      "artSource": "code-drawn, no image model",
+      "status": "done",
+      "frameWidth": 32,
+      "frameHeight": 48,
+      "frameCount": 30,
+      "frameOrder": "index = stage*6 + action；stage: baby,toddler,child,teen,adult；action: idle0,idle1,cry0,cry1,eat0,eat1",
+      "anchor": [
+        16,
+        47
+      ]
+    },
+    {
+      "id": "player_girl_shop_special",
+      "category": "player",
+      "path": "game/public/assets/sprites/player_girl_shop_special.png",
+      "sourceSize": [
+        960,
+        48
+      ],
+      "displayScale": 3,
+      "displaySize": [
+        96,
+        144
+      ],
+      "load": "spritesheet",
+      "scenes": [
+        "Home",
+        "Picnic",
+        "Ball",
+        "Shop",
+        "Ending",
+        "Title"
+      ],
+      "artSource": "code-drawn, no image model",
+      "status": "done",
+      "frameWidth": 32,
+      "frameHeight": 48,
+      "frameCount": 30,
+      "frameOrder": "index = stage*6 + action；stage: baby,toddler,child,teen,adult；action: idle0,idle1,cry0,cry1,eat0,eat1",
+      "anchor": [
+        16,
+        47
+      ]
+    },
+    {
+      "id": "player_girl_shop_yukata",
+      "category": "player",
+      "path": "game/public/assets/sprites/player_girl_shop_yukata.png",
+      "sourceSize": [
+        960,
+        48
+      ],
+      "displayScale": 3,
+      "displaySize": [
+        96,
+        144
+      ],
+      "load": "spritesheet",
+      "scenes": [
+        "Home",
+        "Picnic",
+        "Ball",
+        "Shop",
+        "Ending",
+        "Title"
+      ],
+      "artSource": "code-drawn, no image model",
+      "status": "done",
+      "frameWidth": 32,
+      "frameHeight": 48,
+      "frameCount": 30,
+      "frameOrder": "index = stage*6 + action；stage: baby,toddler,child,teen,adult；action: idle0,idle1,cry0,cry1,eat0,eat1",
+      "anchor": [
+        16,
+        47
+      ]
+    },
+    {
+      "id": "player_boy_walk_age10",
+      "category": "player",
+      "path": "game/public/assets/sprites/player_boy_walk_age10.png",
+      "sourceSize": [
+        1152,
+        48
+      ],
+      "displayScale": 3,
+      "displaySize": [
+        96,
+        144
+      ],
+      "load": "spritesheet",
+      "scenes": [
+        "Ball",
+        "Shop"
+      ],
+      "artSource": "code-drawn, no image model",
+      "status": "done",
+      "frameWidth": 32,
+      "frameHeight": 48,
+      "frameCount": 36,
+      "frameOrder": "index = stage*12 + view*4 + step；stage: child,teen,adult；view: down,up,side(右；左用 flipX)",
+      "anchor": [
+        16,
+        47
+      ]
+    },
+    {
+      "id": "player_boy_walk_age12",
+      "category": "player",
+      "path": "game/public/assets/sprites/player_boy_walk_age12.png",
+      "sourceSize": [
+        1152,
+        48
+      ],
+      "displayScale": 3,
+      "displaySize": [
+        96,
+        144
+      ],
+      "load": "spritesheet",
+      "scenes": [
+        "Ball",
+        "Shop"
+      ],
+      "artSource": "code-drawn, no image model",
+      "status": "done",
+      "frameWidth": 32,
+      "frameHeight": 48,
+      "frameCount": 36,
+      "frameOrder": "index = stage*12 + view*4 + step；stage: child,teen,adult；view: down,up,side(右；左用 flipX)",
+      "anchor": [
+        16,
+        47
+      ]
+    },
+    {
+      "id": "player_boy_walk_age14",
+      "category": "player",
+      "path": "game/public/assets/sprites/player_boy_walk_age14.png",
+      "sourceSize": [
+        1152,
+        48
+      ],
+      "displayScale": 3,
+      "displaySize": [
+        96,
+        144
+      ],
+      "load": "spritesheet",
+      "scenes": [
+        "Ball",
+        "Shop"
+      ],
+      "artSource": "code-drawn, no image model",
+      "status": "done",
+      "frameWidth": 32,
+      "frameHeight": 48,
+      "frameCount": 36,
+      "frameOrder": "index = stage*12 + view*4 + step；stage: child,teen,adult；view: down,up,side(右；左用 flipX)",
+      "anchor": [
+        16,
+        47
+      ]
+    },
+    {
+      "id": "player_boy_walk_age16",
+      "category": "player",
+      "path": "game/public/assets/sprites/player_boy_walk_age16.png",
+      "sourceSize": [
+        1152,
+        48
+      ],
+      "displayScale": 3,
+      "displaySize": [
+        96,
+        144
+      ],
+      "load": "spritesheet",
+      "scenes": [
+        "Ball",
+        "Shop"
+      ],
+      "artSource": "code-drawn, no image model",
+      "status": "done",
+      "frameWidth": 32,
+      "frameHeight": 48,
+      "frameCount": 36,
+      "frameOrder": "index = stage*12 + view*4 + step；stage: child,teen,adult；view: down,up,side(右；左用 flipX)",
+      "anchor": [
+        16,
+        47
+      ]
+    },
+    {
+      "id": "player_boy_walk_age18",
+      "category": "player",
+      "path": "game/public/assets/sprites/player_boy_walk_age18.png",
+      "sourceSize": [
+        1152,
+        48
+      ],
+      "displayScale": 3,
+      "displaySize": [
+        96,
+        144
+      ],
+      "load": "spritesheet",
+      "scenes": [
+        "Ball",
+        "Shop"
+      ],
+      "artSource": "code-drawn, no image model",
+      "status": "done",
+      "frameWidth": 32,
+      "frameHeight": 48,
+      "frameCount": 36,
+      "frameOrder": "index = stage*12 + view*4 + step；stage: child,teen,adult；view: down,up,side(右；左用 flipX)",
+      "anchor": [
+        16,
+        47
+      ]
+    },
+    {
+      "id": "player_boy_walk_age20",
+      "category": "player",
+      "path": "game/public/assets/sprites/player_boy_walk_age20.png",
+      "sourceSize": [
+        1152,
+        48
+      ],
+      "displayScale": 3,
+      "displaySize": [
+        96,
+        144
+      ],
+      "load": "spritesheet",
+      "scenes": [
+        "Ball",
+        "Shop"
+      ],
+      "artSource": "code-drawn, no image model",
+      "status": "done",
+      "frameWidth": 32,
+      "frameHeight": 48,
+      "frameCount": 36,
+      "frameOrder": "index = stage*12 + view*4 + step；stage: child,teen,adult；view: down,up,side(右；左用 flipX)",
+      "anchor": [
+        16,
+        47
+      ]
+    },
+    {
+      "id": "player_boy_walk_age8",
+      "category": "player",
+      "path": "game/public/assets/sprites/player_boy_walk_age8.png",
+      "sourceSize": [
+        1152,
+        48
+      ],
+      "displayScale": 3,
+      "displaySize": [
+        96,
+        144
+      ],
+      "load": "spritesheet",
+      "scenes": [
+        "Ball",
+        "Shop"
+      ],
+      "artSource": "code-drawn, no image model",
+      "status": "done",
+      "frameWidth": 32,
+      "frameHeight": 48,
+      "frameCount": 36,
+      "frameOrder": "index = stage*12 + view*4 + step；stage: child,teen,adult；view: down,up,side(右；左用 flipX)",
+      "anchor": [
+        16,
+        47
+      ]
+    },
+    {
+      "id": "player_boy_walk_baby_a",
+      "category": "player",
+      "path": "game/public/assets/sprites/player_boy_walk_baby_a.png",
+      "sourceSize": [
+        1152,
+        48
+      ],
+      "displayScale": 3,
+      "displaySize": [
+        96,
+        144
+      ],
+      "load": "spritesheet",
+      "scenes": [
+        "Ball",
+        "Shop"
+      ],
+      "artSource": "code-drawn, no image model",
+      "status": "done",
+      "frameWidth": 32,
+      "frameHeight": 48,
+      "frameCount": 36,
+      "frameOrder": "index = stage*12 + view*4 + step；stage: child,teen,adult；view: down,up,side(右；左用 flipX)",
+      "anchor": [
+        16,
+        47
+      ]
+    },
+    {
+      "id": "player_boy_walk_baby_b",
+      "category": "player",
+      "path": "game/public/assets/sprites/player_boy_walk_baby_b.png",
+      "sourceSize": [
+        1152,
+        48
+      ],
+      "displayScale": 3,
+      "displaySize": [
+        96,
+        144
+      ],
+      "load": "spritesheet",
+      "scenes": [
+        "Ball",
+        "Shop"
+      ],
+      "artSource": "code-drawn, no image model",
+      "status": "done",
+      "frameWidth": 32,
+      "frameHeight": 48,
+      "frameCount": 36,
+      "frameOrder": "index = stage*12 + view*4 + step；stage: child,teen,adult；view: down,up,side(右；左用 flipX)",
+      "anchor": [
+        16,
+        47
+      ]
+    },
+    {
+      "id": "player_boy_walk_formal",
+      "category": "player",
+      "path": "game/public/assets/sprites/player_boy_walk_formal.png",
+      "sourceSize": [
+        1152,
+        48
+      ],
+      "displayScale": 3,
+      "displaySize": [
+        96,
+        144
+      ],
+      "load": "spritesheet",
+      "scenes": [
+        "Ball",
+        "Shop"
+      ],
+      "artSource": "code-drawn, no image model",
+      "status": "done",
+      "frameWidth": 32,
+      "frameHeight": 48,
+      "frameCount": 36,
+      "frameOrder": "index = stage*12 + view*4 + step；stage: child,teen,adult；view: down,up,side(右；左用 flipX)",
+      "anchor": [
+        16,
+        47
+      ]
+    },
+    {
+      "id": "player_boy_walk_shop_pajama",
+      "category": "player",
+      "path": "game/public/assets/sprites/player_boy_walk_shop_pajama.png",
+      "sourceSize": [
+        1152,
+        48
+      ],
+      "displayScale": 3,
+      "displaySize": [
+        96,
+        144
+      ],
+      "load": "spritesheet",
+      "scenes": [
+        "Ball",
+        "Shop"
+      ],
+      "artSource": "code-drawn, no image model",
+      "status": "done",
+      "frameWidth": 32,
+      "frameHeight": 48,
+      "frameCount": 36,
+      "frameOrder": "index = stage*12 + view*4 + step；stage: child,teen,adult；view: down,up,side(右；左用 flipX)",
+      "anchor": [
+        16,
+        47
+      ]
+    },
+    {
+      "id": "player_boy_walk_shop_sailor",
+      "category": "player",
+      "path": "game/public/assets/sprites/player_boy_walk_shop_sailor.png",
+      "sourceSize": [
+        1152,
+        48
+      ],
+      "displayScale": 3,
+      "displaySize": [
+        96,
+        144
+      ],
+      "load": "spritesheet",
+      "scenes": [
+        "Ball",
+        "Shop"
+      ],
+      "artSource": "code-drawn, no image model",
+      "status": "done",
+      "frameWidth": 32,
+      "frameHeight": 48,
+      "frameCount": 36,
+      "frameOrder": "index = stage*12 + view*4 + step；stage: child,teen,adult；view: down,up,side(右；左用 flipX)",
+      "anchor": [
+        16,
+        47
+      ]
+    },
+    {
+      "id": "player_boy_walk_shop_special",
+      "category": "player",
+      "path": "game/public/assets/sprites/player_boy_walk_shop_special.png",
+      "sourceSize": [
+        1152,
+        48
+      ],
+      "displayScale": 3,
+      "displaySize": [
+        96,
+        144
+      ],
+      "load": "spritesheet",
+      "scenes": [
+        "Ball",
+        "Shop"
+      ],
+      "artSource": "code-drawn, no image model",
+      "status": "done",
+      "frameWidth": 32,
+      "frameHeight": 48,
+      "frameCount": 36,
+      "frameOrder": "index = stage*12 + view*4 + step；stage: child,teen,adult；view: down,up,side(右；左用 flipX)",
+      "anchor": [
+        16,
+        47
+      ]
+    },
+    {
+      "id": "player_boy_walk_shop_yukata",
+      "category": "player",
+      "path": "game/public/assets/sprites/player_boy_walk_shop_yukata.png",
+      "sourceSize": [
+        1152,
+        48
+      ],
+      "displayScale": 3,
+      "displaySize": [
+        96,
+        144
+      ],
+      "load": "spritesheet",
+      "scenes": [
+        "Ball",
+        "Shop"
+      ],
+      "artSource": "code-drawn, no image model",
+      "status": "done",
+      "frameWidth": 32,
+      "frameHeight": 48,
+      "frameCount": 36,
+      "frameOrder": "index = stage*12 + view*4 + step；stage: child,teen,adult；view: down,up,side(右；左用 flipX)",
+      "anchor": [
+        16,
+        47
+      ]
+    },
+    {
+      "id": "player_girl_walk_age10",
+      "category": "player",
+      "path": "game/public/assets/sprites/player_girl_walk_age10.png",
+      "sourceSize": [
+        1152,
+        48
+      ],
+      "displayScale": 3,
+      "displaySize": [
+        96,
+        144
+      ],
+      "load": "spritesheet",
+      "scenes": [
+        "Ball",
+        "Shop"
+      ],
+      "artSource": "code-drawn, no image model",
+      "status": "done",
+      "frameWidth": 32,
+      "frameHeight": 48,
+      "frameCount": 36,
+      "frameOrder": "index = stage*12 + view*4 + step；stage: child,teen,adult；view: down,up,side(右；左用 flipX)",
+      "anchor": [
+        16,
+        47
+      ]
+    },
+    {
+      "id": "player_girl_walk_age12",
+      "category": "player",
+      "path": "game/public/assets/sprites/player_girl_walk_age12.png",
+      "sourceSize": [
+        1152,
+        48
+      ],
+      "displayScale": 3,
+      "displaySize": [
+        96,
+        144
+      ],
+      "load": "spritesheet",
+      "scenes": [
+        "Ball",
+        "Shop"
+      ],
+      "artSource": "code-drawn, no image model",
+      "status": "done",
+      "frameWidth": 32,
+      "frameHeight": 48,
+      "frameCount": 36,
+      "frameOrder": "index = stage*12 + view*4 + step；stage: child,teen,adult；view: down,up,side(右；左用 flipX)",
+      "anchor": [
+        16,
+        47
+      ]
+    },
+    {
+      "id": "player_girl_walk_age14",
+      "category": "player",
+      "path": "game/public/assets/sprites/player_girl_walk_age14.png",
+      "sourceSize": [
+        1152,
+        48
+      ],
+      "displayScale": 3,
+      "displaySize": [
+        96,
+        144
+      ],
+      "load": "spritesheet",
+      "scenes": [
+        "Ball",
+        "Shop"
+      ],
+      "artSource": "code-drawn, no image model",
+      "status": "done",
+      "frameWidth": 32,
+      "frameHeight": 48,
+      "frameCount": 36,
+      "frameOrder": "index = stage*12 + view*4 + step；stage: child,teen,adult；view: down,up,side(右；左用 flipX)",
+      "anchor": [
+        16,
+        47
+      ]
+    },
+    {
+      "id": "player_girl_walk_age16",
+      "category": "player",
+      "path": "game/public/assets/sprites/player_girl_walk_age16.png",
+      "sourceSize": [
+        1152,
+        48
+      ],
+      "displayScale": 3,
+      "displaySize": [
+        96,
+        144
+      ],
+      "load": "spritesheet",
+      "scenes": [
+        "Ball",
+        "Shop"
+      ],
+      "artSource": "code-drawn, no image model",
+      "status": "done",
+      "frameWidth": 32,
+      "frameHeight": 48,
+      "frameCount": 36,
+      "frameOrder": "index = stage*12 + view*4 + step；stage: child,teen,adult；view: down,up,side(右；左用 flipX)",
+      "anchor": [
+        16,
+        47
+      ]
+    },
+    {
+      "id": "player_girl_walk_age18",
+      "category": "player",
+      "path": "game/public/assets/sprites/player_girl_walk_age18.png",
+      "sourceSize": [
+        1152,
+        48
+      ],
+      "displayScale": 3,
+      "displaySize": [
+        96,
+        144
+      ],
+      "load": "spritesheet",
+      "scenes": [
+        "Ball",
+        "Shop"
+      ],
+      "artSource": "code-drawn, no image model",
+      "status": "done",
+      "frameWidth": 32,
+      "frameHeight": 48,
+      "frameCount": 36,
+      "frameOrder": "index = stage*12 + view*4 + step；stage: child,teen,adult；view: down,up,side(右；左用 flipX)",
+      "anchor": [
+        16,
+        47
+      ]
+    },
+    {
+      "id": "player_girl_walk_age20",
+      "category": "player",
+      "path": "game/public/assets/sprites/player_girl_walk_age20.png",
+      "sourceSize": [
+        1152,
+        48
+      ],
+      "displayScale": 3,
+      "displaySize": [
+        96,
+        144
+      ],
+      "load": "spritesheet",
+      "scenes": [
+        "Ball",
+        "Shop"
+      ],
+      "artSource": "code-drawn, no image model",
+      "status": "done",
+      "frameWidth": 32,
+      "frameHeight": 48,
+      "frameCount": 36,
+      "frameOrder": "index = stage*12 + view*4 + step；stage: child,teen,adult；view: down,up,side(右；左用 flipX)",
+      "anchor": [
+        16,
+        47
+      ]
+    },
+    {
+      "id": "player_girl_walk_age8",
+      "category": "player",
+      "path": "game/public/assets/sprites/player_girl_walk_age8.png",
+      "sourceSize": [
+        1152,
+        48
+      ],
+      "displayScale": 3,
+      "displaySize": [
+        96,
+        144
+      ],
+      "load": "spritesheet",
+      "scenes": [
+        "Ball",
+        "Shop"
+      ],
+      "artSource": "code-drawn, no image model",
+      "status": "done",
+      "frameWidth": 32,
+      "frameHeight": 48,
+      "frameCount": 36,
+      "frameOrder": "index = stage*12 + view*4 + step；stage: child,teen,adult；view: down,up,side(右；左用 flipX)",
+      "anchor": [
+        16,
+        47
+      ]
+    },
+    {
+      "id": "player_girl_walk_baby_a",
+      "category": "player",
+      "path": "game/public/assets/sprites/player_girl_walk_baby_a.png",
+      "sourceSize": [
+        1152,
+        48
+      ],
+      "displayScale": 3,
+      "displaySize": [
+        96,
+        144
+      ],
+      "load": "spritesheet",
+      "scenes": [
+        "Ball",
+        "Shop"
+      ],
+      "artSource": "code-drawn, no image model",
+      "status": "done",
+      "frameWidth": 32,
+      "frameHeight": 48,
+      "frameCount": 36,
+      "frameOrder": "index = stage*12 + view*4 + step；stage: child,teen,adult；view: down,up,side(右；左用 flipX)",
+      "anchor": [
+        16,
+        47
+      ]
+    },
+    {
+      "id": "player_girl_walk_baby_b",
+      "category": "player",
+      "path": "game/public/assets/sprites/player_girl_walk_baby_b.png",
+      "sourceSize": [
+        1152,
+        48
+      ],
+      "displayScale": 3,
+      "displaySize": [
+        96,
+        144
+      ],
+      "load": "spritesheet",
+      "scenes": [
+        "Ball",
+        "Shop"
+      ],
+      "artSource": "code-drawn, no image model",
+      "status": "done",
+      "frameWidth": 32,
+      "frameHeight": 48,
+      "frameCount": 36,
+      "frameOrder": "index = stage*12 + view*4 + step；stage: child,teen,adult；view: down,up,side(右；左用 flipX)",
+      "anchor": [
+        16,
+        47
+      ]
+    },
+    {
+      "id": "player_girl_walk_formal",
+      "category": "player",
+      "path": "game/public/assets/sprites/player_girl_walk_formal.png",
+      "sourceSize": [
+        1152,
+        48
+      ],
+      "displayScale": 3,
+      "displaySize": [
+        96,
+        144
+      ],
+      "load": "spritesheet",
+      "scenes": [
+        "Ball",
+        "Shop"
+      ],
+      "artSource": "code-drawn, no image model",
+      "status": "done",
+      "frameWidth": 32,
+      "frameHeight": 48,
+      "frameCount": 36,
+      "frameOrder": "index = stage*12 + view*4 + step；stage: child,teen,adult；view: down,up,side(右；左用 flipX)",
+      "anchor": [
+        16,
+        47
+      ]
+    },
+    {
+      "id": "player_girl_walk_shop_pajama",
+      "category": "player",
+      "path": "game/public/assets/sprites/player_girl_walk_shop_pajama.png",
+      "sourceSize": [
+        1152,
+        48
+      ],
+      "displayScale": 3,
+      "displaySize": [
+        96,
+        144
+      ],
+      "load": "spritesheet",
+      "scenes": [
+        "Ball",
+        "Shop"
+      ],
+      "artSource": "code-drawn, no image model",
+      "status": "done",
+      "frameWidth": 32,
+      "frameHeight": 48,
+      "frameCount": 36,
+      "frameOrder": "index = stage*12 + view*4 + step；stage: child,teen,adult；view: down,up,side(右；左用 flipX)",
+      "anchor": [
+        16,
+        47
+      ]
+    },
+    {
+      "id": "player_girl_walk_shop_sailor",
+      "category": "player",
+      "path": "game/public/assets/sprites/player_girl_walk_shop_sailor.png",
+      "sourceSize": [
+        1152,
+        48
+      ],
+      "displayScale": 3,
+      "displaySize": [
+        96,
+        144
+      ],
+      "load": "spritesheet",
+      "scenes": [
+        "Ball",
+        "Shop"
+      ],
+      "artSource": "code-drawn, no image model",
+      "status": "done",
+      "frameWidth": 32,
+      "frameHeight": 48,
+      "frameCount": 36,
+      "frameOrder": "index = stage*12 + view*4 + step；stage: child,teen,adult；view: down,up,side(右；左用 flipX)",
+      "anchor": [
+        16,
+        47
+      ]
+    },
+    {
+      "id": "player_girl_walk_shop_special",
+      "category": "player",
+      "path": "game/public/assets/sprites/player_girl_walk_shop_special.png",
+      "sourceSize": [
+        1152,
+        48
+      ],
+      "displayScale": 3,
+      "displaySize": [
+        96,
+        144
+      ],
+      "load": "spritesheet",
+      "scenes": [
+        "Ball",
+        "Shop"
+      ],
+      "artSource": "code-drawn, no image model",
+      "status": "done",
+      "frameWidth": 32,
+      "frameHeight": 48,
+      "frameCount": 36,
+      "frameOrder": "index = stage*12 + view*4 + step；stage: child,teen,adult；view: down,up,side(右；左用 flipX)",
+      "anchor": [
+        16,
+        47
+      ]
+    },
+    {
+      "id": "player_girl_walk_shop_yukata",
+      "category": "player",
+      "path": "game/public/assets/sprites/player_girl_walk_shop_yukata.png",
+      "sourceSize": [
+        1152,
+        48
+      ],
+      "displayScale": 3,
+      "displaySize": [
+        96,
+        144
+      ],
+      "load": "spritesheet",
+      "scenes": [
+        "Ball",
+        "Shop"
+      ],
+      "artSource": "code-drawn, no image model",
+      "status": "done",
+      "frameWidth": 32,
+      "frameHeight": 48,
+      "frameCount": 36,
+      "frameOrder": "index = stage*12 + view*4 + step；stage: child,teen,adult；view: down,up,side(右；左用 flipX)",
+      "anchor": [
+        16,
+        47
+      ]
+    },
+    {
+      "id": "npc_friend_lilac",
+      "category": "npc",
+      "path": "game/public/assets/sprites/npc_friend_lilac.png",
+      "sourceSize": [
+        288,
+        48
+      ],
+      "displayScale": 3,
+      "displaySize": [
+        96,
+        144
+      ],
+      "load": "spritesheet",
+      "scenes": [
+        "Picnic"
+      ],
+      "artSource": "code-drawn, no image model",
+      "status": "done",
+      "frameWidth": 32,
+      "frameHeight": 48,
+      "frameCount": 9,
+      "frameNames": [
+        "adult_happy",
+        "adult_idle0",
+        "adult_idle1",
+        "child_happy",
+        "child_idle0",
+        "child_idle1",
+        "teen_happy",
+        "teen_idle0",
+        "teen_idle1"
+      ],
+      "anchor": [
+        16,
+        47
+      ]
+    },
+    {
+      "id": "npc_friend_mint",
+      "category": "npc",
+      "path": "game/public/assets/sprites/npc_friend_mint.png",
+      "sourceSize": [
+        288,
+        48
+      ],
+      "displayScale": 3,
+      "displaySize": [
+        96,
+        144
+      ],
+      "load": "spritesheet",
+      "scenes": [
+        "Picnic"
+      ],
+      "artSource": "code-drawn, no image model",
+      "status": "done",
+      "frameWidth": 32,
+      "frameHeight": 48,
+      "frameCount": 9,
+      "frameNames": [
+        "adult_happy",
+        "adult_idle0",
+        "adult_idle1",
+        "child_happy",
+        "child_idle0",
+        "child_idle1",
+        "teen_happy",
+        "teen_idle0",
+        "teen_idle1"
+      ],
+      "anchor": [
+        16,
+        47
+      ]
+    },
+    {
+      "id": "npc_friend_orange",
+      "category": "npc",
+      "path": "game/public/assets/sprites/npc_friend_orange.png",
+      "sourceSize": [
+        288,
+        48
+      ],
+      "displayScale": 3,
+      "displaySize": [
+        96,
+        144
+      ],
+      "load": "spritesheet",
+      "scenes": [
+        "Picnic"
+      ],
+      "artSource": "code-drawn, no image model",
+      "status": "done",
+      "frameWidth": 32,
+      "frameHeight": 48,
+      "frameCount": 9,
+      "frameNames": [
+        "adult_happy",
+        "adult_idle0",
+        "adult_idle1",
+        "child_happy",
+        "child_idle0",
+        "child_idle1",
+        "teen_happy",
+        "teen_idle0",
+        "teen_idle1"
+      ],
+      "anchor": [
+        16,
+        47
+      ]
+    },
+    {
+      "id": "npc_guest_kai",
+      "category": "npc",
+      "path": "game/public/assets/sprites/npc_guest_kai.png",
+      "sourceSize": [
+        128,
+        48
+      ],
+      "displayScale": 3,
+      "displaySize": [
+        96,
+        144
+      ],
+      "load": "spritesheet",
+      "scenes": [
+        "Ball"
+      ],
+      "artSource": "code-drawn, no image model",
+      "status": "done",
+      "frameWidth": 32,
+      "frameHeight": 48,
+      "frameCount": 4,
+      "frameNames": [
+        "adult_idle0",
+        "adult_idle1",
+        "teen_idle0",
+        "teen_idle1"
+      ],
+      "anchor": [
+        16,
+        47
+      ]
+    },
+    {
+      "id": "npc_guest_lily",
+      "category": "npc",
+      "path": "game/public/assets/sprites/npc_guest_lily.png",
+      "sourceSize": [
+        128,
+        48
+      ],
+      "displayScale": 3,
+      "displaySize": [
+        96,
+        144
+      ],
+      "load": "spritesheet",
+      "scenes": [
+        "Ball"
+      ],
+      "artSource": "code-drawn, no image model",
+      "status": "done",
+      "frameWidth": 32,
+      "frameHeight": 48,
+      "frameCount": 4,
+      "frameNames": [
+        "adult_idle0",
+        "adult_idle1",
+        "teen_idle0",
+        "teen_idle1"
+      ],
+      "anchor": [
+        16,
+        47
+      ]
+    },
+    {
+      "id": "npc_guest_qing",
+      "category": "npc",
+      "path": "game/public/assets/sprites/npc_guest_qing.png",
+      "sourceSize": [
+        128,
+        48
+      ],
+      "displayScale": 3,
+      "displaySize": [
+        96,
+        144
+      ],
+      "load": "spritesheet",
+      "scenes": [
+        "Ball"
+      ],
+      "artSource": "code-drawn, no image model",
+      "status": "done",
+      "frameWidth": 32,
+      "frameHeight": 48,
+      "frameCount": 4,
+      "frameNames": [
+        "adult_idle0",
+        "adult_idle1",
+        "teen_idle0",
+        "teen_idle1"
+      ],
+      "anchor": [
+        16,
+        47
+      ]
+    },
+    {
+      "id": "npc_guest_zhe",
+      "category": "npc",
+      "path": "game/public/assets/sprites/npc_guest_zhe.png",
+      "sourceSize": [
+        128,
+        48
+      ],
+      "displayScale": 3,
+      "displaySize": [
+        96,
+        144
+      ],
+      "load": "spritesheet",
+      "scenes": [
+        "Ball"
+      ],
+      "artSource": "code-drawn, no image model",
+      "status": "done",
+      "frameWidth": 32,
+      "frameHeight": 48,
+      "frameCount": 4,
+      "frameNames": [
+        "adult_idle0",
+        "adult_idle1",
+        "teen_idle0",
+        "teen_idle1"
+      ],
+      "anchor": [
+        16,
+        47
+      ]
+    },
+    {
+      "id": "outfit_thumbs_boy",
+      "category": "ui",
+      "path": "game/public/assets/ui/outfit_thumbs_boy.png",
+      "sourceSize": [
+        224,
+        16
+      ],
+      "displayScale": 3,
+      "displaySize": [
+        48,
+        48
+      ],
+      "load": "spritesheet",
+      "scenes": [
+        "Home",
+        "Shop"
+      ],
+      "artSource": "code-drawn, no image model",
+      "status": "done",
+      "frameWidth": 16,
+      "frameHeight": 16,
+      "frameCount": 14,
+      "frameNames": [
+        "baby_a",
+        "baby_b",
+        "age8",
+        "age10",
+        "age12",
+        "age14",
+        "age16",
+        "age18",
+        "age20",
+        "shop_sailor",
+        "shop_pajama",
+        "shop_yukata",
+        "shop_special",
+        "formal"
+      ]
+    },
+    {
+      "id": "outfit_thumbs_girl",
+      "category": "ui",
+      "path": "game/public/assets/ui/outfit_thumbs_girl.png",
+      "sourceSize": [
+        224,
+        16
+      ],
+      "displayScale": 3,
+      "displaySize": [
+        48,
+        48
+      ],
+      "load": "spritesheet",
+      "scenes": [
+        "Home",
+        "Shop"
+      ],
+      "artSource": "code-drawn, no image model",
+      "status": "done",
+      "frameWidth": 16,
+      "frameHeight": 16,
+      "frameCount": 14,
+      "frameNames": [
+        "baby_a",
+        "baby_b",
+        "age8",
+        "age10",
+        "age12",
+        "age14",
+        "age16",
+        "age18",
+        "age20",
+        "shop_sailor",
+        "shop_pajama",
+        "shop_yukata",
+        "shop_special",
+        "formal"
+      ]
+    },
+    {
+      "id": "arrows",
+      "category": "ui",
+      "path": "game/public/assets/ui/arrows.png",
+      "sourceSize": [
+        80,
+        16
+      ],
+      "displayScale": 3,
+      "displaySize": [
+        48,
+        48
+      ],
+      "load": "spritesheet",
+      "scenes": [
+        "Dance"
+      ],
+      "artSource": "code-drawn, no image model",
+      "status": "done",
+      "frameWidth": 16,
+      "frameHeight": 16,
+      "frameCount": 5,
+      "frameNames": [
+        "arrow_left",
+        "arrow_down",
+        "arrow_up",
+        "arrow_right",
+        "target"
+      ]
+    },
+    {
+      "id": "marker",
+      "category": "ui",
+      "path": "game/public/assets/ui/marker.png",
+      "sourceSize": [
+        8,
+        7
+      ],
+      "displayScale": 3,
+      "displaySize": [
+        24,
+        21
+      ],
+      "load": "image",
+      "scenes": [
+        "Ball",
+        "Shop"
+      ],
+      "artSource": "code-drawn, no image model",
+      "status": "done"
+    },
+    {
+      "id": "bg_home_cloudy",
+      "category": "background",
+      "path": "game/public/assets/backgrounds/bg_home_cloudy.png",
+      "sourceSize": [
+        320,
+        180
+      ],
+      "displayScale": 3,
+      "displaySize": [
+        960,
+        540
+      ],
+      "load": "image",
+      "scenes": [
+        "Home"
+      ],
+      "artSource": "code-drawn, no image model",
+      "status": "done"
+    },
+    {
+      "id": "bg_home_rainy",
+      "category": "background",
+      "path": "game/public/assets/backgrounds/bg_home_rainy.png",
+      "sourceSize": [
+        320,
+        180
+      ],
+      "displayScale": 3,
+      "displaySize": [
+        960,
+        540
+      ],
+      "load": "image",
+      "scenes": [
+        "Home"
+      ],
+      "artSource": "code-drawn, no image model",
+      "status": "done"
+    },
+    {
+      "id": "bg_picnic",
+      "category": "background",
+      "path": "game/public/assets/backgrounds/bg_picnic.png",
+      "sourceSize": [
+        320,
+        180
+      ],
+      "displayScale": 3,
+      "displaySize": [
+        960,
+        540
+      ],
+      "load": "image",
+      "scenes": [
+        "Picnic"
+      ],
+      "artSource": "code-drawn, no image model",
+      "status": "done"
+    },
+    {
+      "id": "bg_ball",
+      "category": "background",
+      "path": "game/public/assets/backgrounds/bg_ball.png",
+      "sourceSize": [
+        320,
+        180
+      ],
+      "displayScale": 3,
+      "displaySize": [
+        960,
+        540
+      ],
+      "load": "image",
+      "scenes": [
+        "Ball"
+      ],
+      "artSource": "code-drawn, no image model",
+      "status": "done"
+    },
+    {
+      "id": "bg_shop",
+      "category": "background",
+      "path": "game/public/assets/backgrounds/bg_shop.png",
+      "sourceSize": [
+        320,
+        180
+      ],
+      "displayScale": 3,
+      "displaySize": [
+        960,
+        540
+      ],
+      "load": "image",
+      "scenes": [
+        "Shop"
+      ],
+      "artSource": "code-drawn, no image model",
+      "status": "done"
+    },
+    {
+      "id": "bg_title",
+      "category": "background",
+      "path": "game/public/assets/backgrounds/bg_title.png",
+      "sourceSize": [
+        320,
+        180
+      ],
+      "displayScale": 3,
+      "displaySize": [
+        960,
+        540
+      ],
+      "load": "image",
+      "scenes": [
+        "Title"
+      ],
+      "artSource": "code-drawn, no image model",
+      "status": "done"
+    },
+    {
+      "id": "player_acc",
+      "category": "player",
+      "path": "game/public/assets/sprites/player_acc.png",
+      "sourceSize": [
+        800,
+        48
+      ],
+      "displayScale": 3,
+      "displaySize": [
+        96,
+        144
+      ],
+      "load": "spritesheet",
+      "scenes": [
+        "Home",
+        "Picnic",
+        "Ball",
+        "Shop"
+      ],
+      "artSource": "code-drawn, no image model",
+      "status": "done",
+      "frameWidth": 32,
+      "frameHeight": 48,
+      "frameCount": 25,
+      "frameNames": [
+        "baby_bear_hood",
+        "baby_dino_hood",
+        "baby_detective_hat",
+        "baby_sailor_collar",
+        "baby_idol_star",
+        "toddler_bear_hood",
+        "toddler_dino_hood",
+        "toddler_detective_hat",
+        "toddler_sailor_collar",
+        "toddler_idol_star",
+        "child_bear_hood",
+        "child_dino_hood",
+        "child_detective_hat",
+        "child_sailor_collar",
+        "child_idol_star",
+        "teen_bear_hood",
+        "teen_dino_hood",
+        "teen_detective_hat",
+        "teen_sailor_collar",
+        "teen_idol_star",
+        "adult_bear_hood",
+        "adult_dino_hood",
+        "adult_detective_hat",
+        "adult_sailor_collar",
+        "adult_idol_star"
+      ],
+      "frameOrder": "index = stage*5 + acc",
+      "anchor": [
+        16,
+        47
+      ]
+    },
+    {
+      "id": "icons",
+      "category": "ui",
+      "path": "game/public/assets/ui/icons.png",
+      "sourceSize": [
+        160,
+        16
+      ],
+      "displayScale": 3,
+      "displaySize": [
+        48,
+        48
+      ],
+      "load": "spritesheet",
+      "scenes": [
+        "Home",
+        "Picnic",
+        "Shop",
+        "Dance"
+      ],
+      "artSource": "code-drawn, no image model",
+      "status": "done",
+      "frameWidth": 16,
+      "frameHeight": 16,
+      "frameCount": 10,
+      "frameNames": [
+        "ic_bottle",
+        "ic_check",
+        "ic_coin",
+        "ic_diaper",
+        "ic_heart",
+        "ic_home",
+        "ic_lock",
+        "ic_sandwich",
+        "ic_shirt",
+        "ic_star"
+      ]
+    },
+    {
+      "id": "foods",
+      "category": "items",
+      "path": "game/public/assets/items/foods.png",
+      "sourceSize": [
+        96,
+        16
+      ],
+      "displayScale": 3,
+      "displaySize": [
+        48,
+        48
+      ],
+      "load": "spritesheet",
+      "scenes": [
+        "Home",
+        "Picnic",
+        "Shop",
+        "Dance"
+      ],
+      "artSource": "code-drawn, no image model",
+      "status": "done",
+      "frameWidth": 16,
+      "frameHeight": 16,
+      "frameCount": 6,
+      "frameNames": [
+        "food_apple",
+        "food_cake",
+        "food_donut",
+        "food_juice",
+        "food_onigiri",
+        "food_pudding"
+      ]
+    },
+    {
+      "id": "cloud",
+      "category": "ui",
+      "path": "game/public/assets/ui/cloud.png",
+      "sourceSize": [
+        44,
+        32
+      ],
+      "displayScale": 3,
+      "displaySize": [
+        132,
+        96
+      ],
+      "load": "image",
+      "scenes": [
+        "Home"
+      ],
+      "artSource": "code-drawn, no image model",
+      "status": "done"
+    },
+    {
+      "id": "bg_home",
+      "category": "background",
+      "path": "game/public/assets/backgrounds/bg_home.png",
+      "sourceSize": [
+        320,
+        180
+      ],
+      "displayScale": 3,
+      "displaySize": [
+        960,
+        540
+      ],
+      "load": "image",
+      "scenes": [
+        "Home"
+      ],
+      "artSource": "code-drawn, no image model",
+      "status": "done"
+    },
+    {
+      "id": "fx_collect",
+      "category": "vfx",
+      "path": "game/public/assets/vfx/collect.png",
+      "sourceSize": [
+        784,
+        648
+      ],
+      "displayScale": 3,
+      "displaySize": [
+        336,
+        324
+      ],
+      "load": "atlas",
+      "scenes": [
+        "Home",
+        "Picnic",
+        "Shop",
+        "Ending"
+      ],
+      "artSource": "pixelfx (MIT), recolored",
+      "status": "done",
+      "frameWidth": 112,
+      "frameHeight": 108,
+      "frameCount": 42,
+      "atlasJson": "game/public/assets/vfx/collect.json",
+      "fps": 30,
+      "loop": false,
+      "pivot": [
+        56,
+        94
+      ]
+    },
+    {
+      "id": "fx_heart_beat",
+      "category": "vfx",
+      "path": "game/public/assets/vfx/heart_beat.png",
+      "sourceSize": [
+        392,
+        360
+      ],
+      "displayScale": 3,
+      "displaySize": [
+        168,
+        180
+      ],
+      "load": "atlas",
+      "scenes": [
+        "Home",
+        "Picnic",
+        "Shop",
+        "Ending"
+      ],
+      "artSource": "pixelfx (MIT), recolored",
+      "status": "done",
+      "frameWidth": 56,
+      "frameHeight": 60,
+      "frameCount": 36,
+      "atlasJson": "game/public/assets/vfx/heart_beat.json",
+      "fps": 30,
+      "loop": true,
+      "pivot": [
+        28,
+        52
+      ]
+    },
+    {
+      "id": "fx_confetti",
+      "category": "vfx",
+      "path": "game/public/assets/vfx/confetti.png",
+      "sourceSize": [
+        1800,
+        1680
+      ],
+      "displayScale": 3,
+      "displaySize": [
+        600,
+        420
+      ],
+      "load": "atlas",
+      "scenes": [
+        "Home",
+        "Picnic",
+        "Shop",
+        "Ending"
+      ],
+      "artSource": "pixelfx (MIT), recolored",
+      "status": "done",
+      "frameWidth": 200,
+      "frameHeight": 140,
+      "frameCount": 103,
+      "atlasJson": "game/public/assets/vfx/confetti.json",
+      "fps": 30,
+      "loop": false,
+      "pivot": [
+        100,
+        126
+      ]
+    }
+  ],
+  "runtimeEffects": [
+    {
+      "id": "fx_hearts_float",
+      "category": "vfx",
+      "load": "runtime (Phaser particles / tween)",
+      "status": "pending（STEP 12 實作）"
+    },
+    {
+      "id": "fx_tears",
+      "category": "vfx",
+      "load": "runtime (Phaser particles / tween)",
+      "status": "pending（STEP 12 實作）"
+    },
+    {
+      "id": "fx_cloud_pop",
+      "category": "vfx",
+      "load": "runtime (Phaser particles / tween)",
+      "status": "pending（STEP 12 實作）"
+    },
+    {
+      "id": "fx_allowance",
+      "category": "vfx",
+      "load": "runtime (Phaser particles / tween)",
+      "status": "pending（STEP 12 實作）"
+    },
+    {
+      "id": "fx_grow",
+      "category": "vfx",
+      "load": "runtime (Phaser particles / tween)",
+      "status": "pending（STEP 12 實作）"
+    },
+    {
+      "id": "fx_locked_shake",
+      "category": "vfx",
+      "load": "runtime (Phaser particles / tween)",
+      "status": "pending（STEP 12 實作）"
+    },
+    {
+      "id": "fx_wrong",
+      "category": "vfx",
+      "load": "runtime (Phaser particles / tween)",
+      "status": "pending（STEP 12 實作）"
+    },
+    {
+      "id": "fx_dance_judge",
+      "category": "vfx",
+      "load": "runtime (Phaser particles / tween)",
+      "status": "pending（STEP 12 實作）"
+    },
+    {
+      "id": "fx_outfit_poof",
+      "category": "vfx",
+      "load": "runtime (Phaser particles / tween)",
+      "status": "pending（STEP 12 實作）"
+    },
+    {
+      "id": "fx_scene_fade",
+      "category": "vfx",
+      "load": "runtime (Phaser particles / tween)",
+      "status": "pending（STEP 12 實作）"
+    }
+  ],
+  "pendingAssets": {},
+  "knownLimits": [
+    "商店配件（帽子、兜帽、水手領）只有正面疊圖，走路時沿用正面疊圖"
+  ]
+}

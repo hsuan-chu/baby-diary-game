@@ -1,0 +1,920 @@
+{
+  "schema": "codeart2d.codeart_meta.v1",
+  "art_source": "code",
+  "placeholder": false,
+  "disclosure": "code-drawn, no image model",
+  "generator": "render_pixelspec.py",
+  "spec_sha256": "878b4083c53f17137e512958b9f6bce3be4d520dde41e1ec56b3076ff774e49c",
+  "renderer": {
+    "name": "codeart_core.render_pixelspec",
+    "version": "1.1"
+  },
+  "palette": {
+    "colors": {
+      "k": "#6a4a3a",
+      "B": "#a07a5a",
+      "D": "#7a5a42",
+      "G": "#7cc46b",
+      "g": "#5ea54e",
+      "y": "#ffd34e",
+      "L": "#4a7bd0",
+      "r": "#c0566e"
+    },
+    "variants": {}
+  },
+  "outputs": [
+    {
+      "path": "base/frames/baby_bear_hood.png",
+      "sha256": "735ca0991c31bc848b57b963e96404f9f022270df78ddd68f55be39a805ee319",
+      "bytes": 209
+    },
+    {
+      "path": "base/frames/baby_dino_hood.png",
+      "sha256": "a3ef164cf7bc86bf5053f872bb51756cc27dd357445078abe921fc5dabe3022a",
+      "bytes": 214
+    },
+    {
+      "path": "base/frames/baby_detective_hat.png",
+      "sha256": "c466a63b9b651256705b90640611e60704fb707c8cc566dc1576a9441a0deda2",
+      "bytes": 182
+    },
+    {
+      "path": "base/frames/baby_sailor_collar.png",
+      "sha256": "5e4d05baebeb5285eb4f8712040b4bca014d0fd4f284f353f03fd2df6e527602",
+      "bytes": 185
+    },
+    {
+      "path": "base/frames/baby_idol_star.png",
+      "sha256": "962c9ad39ead5db8dffb2b01552f2f811fc5eaa2ba4fd463baead9e7357ffe70",
+      "bytes": 118
+    },
+    {
+      "path": "base/frames/toddler_bear_hood.png",
+      "sha256": "3e4744628d3a2bf234d3462dcb11f06d8792ea572eac6fc9363250085bd96af5",
+      "bytes": 207
+    },
+    {
+      "path": "base/frames/toddler_dino_hood.png",
+      "sha256": "37a97f7829d5c5a51a2d94fe04027dbe87ff5d2014bd596fdb564bdff4ba5289",
+      "bytes": 215
+    },
+    {
+      "path": "base/frames/toddler_detective_hat.png",
+      "sha256": "c3c91c708bb6a354238dbd34bb15d60c9089d8a09628686aea273ba781e47757",
+      "bytes": 182
+    },
+    {
+      "path": "base/frames/toddler_sailor_collar.png",
+      "sha256": "c07a0bd1e669996ae098918895c8b9771afea904c5381a64b51aa2214981763d",
+      "bytes": 182
+    },
+    {
+      "path": "base/frames/toddler_idol_star.png",
+      "sha256": "ae39e9c22b6dd509a3245b41a945c6b53087848bd814db85f96073c6fc9e4a87",
+      "bytes": 118
+    },
+    {
+      "path": "base/frames/child_bear_hood.png",
+      "sha256": "15665754b183c4e18ef2e7161394c870a73421c55d877f087563f0cf522a8176",
+      "bytes": 207
+    },
+    {
+      "path": "base/frames/child_dino_hood.png",
+      "sha256": "ff3ae1fa1f05a9b56d0efb997526895d1f98d4201b660af62d4109beb3745e4a",
+      "bytes": 215
+    },
+    {
+      "path": "base/frames/child_detective_hat.png",
+      "sha256": "8efcd76bc193d781acb3664365a1aad6d7bb84deb683e98ae5c12c4e48989049",
+      "bytes": 182
+    },
+    {
+      "path": "base/frames/child_sailor_collar.png",
+      "sha256": "1099f757805c7f7c4a1444d4aa065bb22de6a92e8c43d461a14864224664f79f",
+      "bytes": 181
+    },
+    {
+      "path": "base/frames/child_idol_star.png",
+      "sha256": "a7c76ae44c17f467cf630b0515688f0880aba6b1d451105bbd9527c6a9d3c43f",
+      "bytes": 118
+    },
+    {
+      "path": "base/frames/teen_bear_hood.png",
+      "sha256": "8741e2641ce2b1a0c4a7a61d896e9a7ec801076a4e889b2cfc20b1356cade5f2",
+      "bytes": 207
+    },
+    {
+      "path": "base/frames/teen_dino_hood.png",
+      "sha256": "11168d6467d8e45b7e7ce70927c504b9d080cf5b7eaa84590474c907d39b5adb",
+      "bytes": 215
+    },
+    {
+      "path": "base/frames/teen_detective_hat.png",
+      "sha256": "f36a625132ee99f0b330d47accc62e11c6e1932955a70e7335cf5a716c164fbc",
+      "bytes": 182
+    },
+    {
+      "path": "base/frames/teen_sailor_collar.png",
+      "sha256": "f176aacd72b6780831ad6d798416be92672fa41d5796da807ee933873514c808",
+      "bytes": 181
+    },
+    {
+      "path": "base/frames/teen_idol_star.png",
+      "sha256": "51834676eac8f186621228eb602f93460774d5676f04230dad7d73af67d5392a",
+      "bytes": 118
+    },
+    {
+      "path": "base/frames/adult_bear_hood.png",
+      "sha256": "e2db5a94b6695ed3e01c2685cdef7eb7e59525eb1c8cbeaa9a9aca6a5519b290",
+      "bytes": 210
+    },
+    {
+      "path": "base/frames/adult_dino_hood.png",
+      "sha256": "e82b2f6ed443afa580464f8d5feeb3b448baf79fa962ba08a0d044a105d9dd0b",
+      "bytes": 216
+    },
+    {
+      "path": "base/frames/adult_detective_hat.png",
+      "sha256": "1148679a5f077754487fde873507abc1e3857242dbff097d1aef9857ca235301",
+      "bytes": 179
+    },
+    {
+      "path": "base/frames/adult_sailor_collar.png",
+      "sha256": "f24cb5d3e56ef2c40bcdcdc2ef5f2a478eef67fd14b976b17c336bc594b5c104",
+      "bytes": 182
+    },
+    {
+      "path": "base/frames/adult_idol_star.png",
+      "sha256": "fedc16607aaca5d12ae9eb915566ac62940b01983e9315a53f98e8ee0cef8932",
+      "bytes": 118
+    }
+  ],
+  "qa": {
+    "status": "pass",
+    "method": "render_pixelspec.py: every published frame PNG is read back and measured with codeart_core.qa_pixels against the resolved palette of its variant (alpha census, exact palette lookup and, with an outline, 4-neighbour outline gaps and L-corners); each check is the worst frame against its gate in codeart_core.QA_PIXEL_GATES",
+    "notProven": [
+      "Readability, silhouette and appeal at game scale; check them on a review sheet (pixel_qa.py --review).",
+      "Motion, timing and spacing between frames; numbers do not judge animation quality.",
+      "That the art matches the brief and the intent of the spec."
+    ],
+    "checks": [
+      {
+        "id": "partial_alpha",
+        "status": "pass",
+        "value": 0,
+        "threshold": 0
+      },
+      {
+        "id": "off_palette",
+        "status": "pass",
+        "value": 0,
+        "threshold": 0
+      },
+      {
+        "id": "outline_gaps",
+        "status": "pass",
+        "value": 0,
+        "threshold": 0
+      },
+      {
+        "id": "l_corners",
+        "status": "pass",
+        "value": 6,
+        "threshold": 10
+      }
+    ],
+    "inputs": [
+      {
+        "path": "../../specs/player_acc.pixelspec.json",
+        "sha256": "878b4083c53f17137e512958b9f6bce3be4d520dde41e1ec56b3076ff774e49c",
+        "bytes": 52279
+      }
+    ],
+    "outputs": [
+      {
+        "path": "base/frames/baby_bear_hood.png",
+        "sha256": "735ca0991c31bc848b57b963e96404f9f022270df78ddd68f55be39a805ee319",
+        "bytes": 209
+      },
+      {
+        "path": "base/frames/baby_dino_hood.png",
+        "sha256": "a3ef164cf7bc86bf5053f872bb51756cc27dd357445078abe921fc5dabe3022a",
+        "bytes": 214
+      },
+      {
+        "path": "base/frames/baby_detective_hat.png",
+        "sha256": "c466a63b9b651256705b90640611e60704fb707c8cc566dc1576a9441a0deda2",
+        "bytes": 182
+      },
+      {
+        "path": "base/frames/baby_sailor_collar.png",
+        "sha256": "5e4d05baebeb5285eb4f8712040b4bca014d0fd4f284f353f03fd2df6e527602",
+        "bytes": 185
+      },
+      {
+        "path": "base/frames/baby_idol_star.png",
+        "sha256": "962c9ad39ead5db8dffb2b01552f2f811fc5eaa2ba4fd463baead9e7357ffe70",
+        "bytes": 118
+      },
+      {
+        "path": "base/frames/toddler_bear_hood.png",
+        "sha256": "3e4744628d3a2bf234d3462dcb11f06d8792ea572eac6fc9363250085bd96af5",
+        "bytes": 207
+      },
+      {
+        "path": "base/frames/toddler_dino_hood.png",
+        "sha256": "37a97f7829d5c5a51a2d94fe04027dbe87ff5d2014bd596fdb564bdff4ba5289",
+        "bytes": 215
+      },
+      {
+        "path": "base/frames/toddler_detective_hat.png",
+        "sha256": "c3c91c708bb6a354238dbd34bb15d60c9089d8a09628686aea273ba781e47757",
+        "bytes": 182
+      },
+      {
+        "path": "base/frames/toddler_sailor_collar.png",
+        "sha256": "c07a0bd1e669996ae098918895c8b9771afea904c5381a64b51aa2214981763d",
+        "bytes": 182
+      },
+      {
+        "path": "base/frames/toddler_idol_star.png",
+        "sha256": "ae39e9c22b6dd509a3245b41a945c6b53087848bd814db85f96073c6fc9e4a87",
+        "bytes": 118
+      },
+      {
+        "path": "base/frames/child_bear_hood.png",
+        "sha256": "15665754b183c4e18ef2e7161394c870a73421c55d877f087563f0cf522a8176",
+        "bytes": 207
+      },
+      {
+        "path": "base/frames/child_dino_hood.png",
+        "sha256": "ff3ae1fa1f05a9b56d0efb997526895d1f98d4201b660af62d4109beb3745e4a",
+        "bytes": 215
+      },
+      {
+        "path": "base/frames/child_detective_hat.png",
+        "sha256": "8efcd76bc193d781acb3664365a1aad6d7bb84deb683e98ae5c12c4e48989049",
+        "bytes": 182
+      },
+      {
+        "path": "base/frames/child_sailor_collar.png",
+        "sha256": "1099f757805c7f7c4a1444d4aa065bb22de6a92e8c43d461a14864224664f79f",
+        "bytes": 181
+      },
+      {
+        "path": "base/frames/child_idol_star.png",
+        "sha256": "a7c76ae44c17f467cf630b0515688f0880aba6b1d451105bbd9527c6a9d3c43f",
+        "bytes": 118
+      },
+      {
+        "path": "base/frames/teen_bear_hood.png",
+        "sha256": "8741e2641ce2b1a0c4a7a61d896e9a7ec801076a4e889b2cfc20b1356cade5f2",
+        "bytes": 207
+      },
+      {
+        "path": "base/frames/teen_dino_hood.png",
+        "sha256": "11168d6467d8e45b7e7ce70927c504b9d080cf5b7eaa84590474c907d39b5adb",
+        "bytes": 215
+      },
+      {
+        "path": "base/frames/teen_detective_hat.png",
+        "sha256": "f36a625132ee99f0b330d47accc62e11c6e1932955a70e7335cf5a716c164fbc",
+        "bytes": 182
+      },
+      {
+        "path": "base/frames/teen_sailor_collar.png",
+        "sha256": "f176aacd72b6780831ad6d798416be92672fa41d5796da807ee933873514c808",
+        "bytes": 181
+      },
+      {
+        "path": "base/frames/teen_idol_star.png",
+        "sha256": "51834676eac8f186621228eb602f93460774d5676f04230dad7d73af67d5392a",
+        "bytes": 118
+      },
+      {
+        "path": "base/frames/adult_bear_hood.png",
+        "sha256": "e2db5a94b6695ed3e01c2685cdef7eb7e59525eb1c8cbeaa9a9aca6a5519b290",
+        "bytes": 210
+      },
+      {
+        "path": "base/frames/adult_dino_hood.png",
+        "sha256": "e82b2f6ed443afa580464f8d5feeb3b448baf79fa962ba08a0d044a105d9dd0b",
+        "bytes": 216
+      },
+      {
+        "path": "base/frames/adult_detective_hat.png",
+        "sha256": "1148679a5f077754487fde873507abc1e3857242dbff097d1aef9857ca235301",
+        "bytes": 179
+      },
+      {
+        "path": "base/frames/adult_sailor_collar.png",
+        "sha256": "f24cb5d3e56ef2c40bcdcdc2ef5f2a478eef67fd14b976b17c336bc594b5c104",
+        "bytes": 182
+      },
+      {
+        "path": "base/frames/adult_idol_star.png",
+        "sha256": "fedc16607aaca5d12ae9eb915566ac62940b01983e9315a53f98e8ee0cef8932",
+        "bytes": 118
+      }
+    ],
+    "tool": {
+      "name": "render_pixelspec.py",
+      "version": "0.6.0"
+    },
+    "frames": [
+      {
+        "file": "base/frames/baby_bear_hood.png",
+        "variant": "base",
+        "frame": "baby_bear_hood",
+        "visible": 178,
+        "partial_alpha": 0,
+        "off_palette": 0,
+        "colors": 3,
+        "orphans": 0,
+        "l_corners": 6,
+        "outline_gaps": 0,
+        "bbox": [
+          7,
+          23,
+          25,
+          38
+        ]
+      },
+      {
+        "file": "base/frames/baby_dino_hood.png",
+        "variant": "base",
+        "frame": "baby_dino_hood",
+        "visible": 171,
+        "partial_alpha": 0,
+        "off_palette": 0,
+        "colors": 4,
+        "orphans": 5,
+        "l_corners": 4,
+        "outline_gaps": 0,
+        "bbox": [
+          7,
+          23,
+          25,
+          38
+        ]
+      },
+      {
+        "file": "base/frames/baby_detective_hat.png",
+        "variant": "base",
+        "frame": "baby_detective_hat",
+        "visible": 118,
+        "partial_alpha": 0,
+        "off_palette": 0,
+        "colors": 3,
+        "orphans": 2,
+        "l_corners": 2,
+        "outline_gaps": 0,
+        "bbox": [
+          7,
+          23,
+          25,
+          31
+        ]
+      },
+      {
+        "file": "base/frames/baby_sailor_collar.png",
+        "variant": "base",
+        "frame": "baby_sailor_collar",
+        "visible": 56,
+        "partial_alpha": 0,
+        "off_palette": 0,
+        "colors": 3,
+        "orphans": 0,
+        "l_corners": 2,
+        "outline_gaps": 0,
+        "bbox": [
+          8,
+          38,
+          24,
+          43
+        ]
+      },
+      {
+        "file": "base/frames/baby_idol_star.png",
+        "variant": "base",
+        "frame": "baby_idol_star",
+        "visible": 13,
+        "partial_alpha": 0,
+        "off_palette": 0,
+        "colors": 2,
+        "orphans": 8,
+        "l_corners": 0,
+        "outline_gaps": 0,
+        "bbox": [
+          9,
+          27,
+          14,
+          32
+        ]
+      },
+      {
+        "file": "base/frames/toddler_bear_hood.png",
+        "variant": "base",
+        "frame": "toddler_bear_hood",
+        "visible": 178,
+        "partial_alpha": 0,
+        "off_palette": 0,
+        "colors": 3,
+        "orphans": 0,
+        "l_corners": 6,
+        "outline_gaps": 0,
+        "bbox": [
+          7,
+          18,
+          25,
+          33
+        ]
+      },
+      {
+        "file": "base/frames/toddler_dino_hood.png",
+        "variant": "base",
+        "frame": "toddler_dino_hood",
+        "visible": 171,
+        "partial_alpha": 0,
+        "off_palette": 0,
+        "colors": 4,
+        "orphans": 5,
+        "l_corners": 4,
+        "outline_gaps": 0,
+        "bbox": [
+          7,
+          18,
+          25,
+          33
+        ]
+      },
+      {
+        "file": "base/frames/toddler_detective_hat.png",
+        "variant": "base",
+        "frame": "toddler_detective_hat",
+        "visible": 118,
+        "partial_alpha": 0,
+        "off_palette": 0,
+        "colors": 3,
+        "orphans": 2,
+        "l_corners": 2,
+        "outline_gaps": 0,
+        "bbox": [
+          7,
+          18,
+          25,
+          26
+        ]
+      },
+      {
+        "file": "base/frames/toddler_sailor_collar.png",
+        "variant": "base",
+        "frame": "toddler_sailor_collar",
+        "visible": 50,
+        "partial_alpha": 0,
+        "off_palette": 0,
+        "colors": 3,
+        "orphans": 0,
+        "l_corners": 2,
+        "outline_gaps": 0,
+        "bbox": [
+          9,
+          33,
+          23,
+          38
+        ]
+      },
+      {
+        "file": "base/frames/toddler_idol_star.png",
+        "variant": "base",
+        "frame": "toddler_idol_star",
+        "visible": 13,
+        "partial_alpha": 0,
+        "off_palette": 0,
+        "colors": 2,
+        "orphans": 8,
+        "l_corners": 0,
+        "outline_gaps": 0,
+        "bbox": [
+          9,
+          22,
+          14,
+          27
+        ]
+      },
+      {
+        "file": "base/frames/child_bear_hood.png",
+        "variant": "base",
+        "frame": "child_bear_hood",
+        "visible": 178,
+        "partial_alpha": 0,
+        "off_palette": 0,
+        "colors": 3,
+        "orphans": 0,
+        "l_corners": 6,
+        "outline_gaps": 0,
+        "bbox": [
+          7,
+          12,
+          25,
+          27
+        ]
+      },
+      {
+        "file": "base/frames/child_dino_hood.png",
+        "variant": "base",
+        "frame": "child_dino_hood",
+        "visible": 171,
+        "partial_alpha": 0,
+        "off_palette": 0,
+        "colors": 4,
+        "orphans": 5,
+        "l_corners": 4,
+        "outline_gaps": 0,
+        "bbox": [
+          7,
+          12,
+          25,
+          27
+        ]
+      },
+      {
+        "file": "base/frames/child_detective_hat.png",
+        "variant": "base",
+        "frame": "child_detective_hat",
+        "visible": 118,
+        "partial_alpha": 0,
+        "off_palette": 0,
+        "colors": 3,
+        "orphans": 2,
+        "l_corners": 2,
+        "outline_gaps": 0,
+        "bbox": [
+          7,
+          12,
+          25,
+          20
+        ]
+      },
+      {
+        "file": "base/frames/child_sailor_collar.png",
+        "variant": "base",
+        "frame": "child_sailor_collar",
+        "visible": 44,
+        "partial_alpha": 0,
+        "off_palette": 0,
+        "colors": 3,
+        "orphans": 0,
+        "l_corners": 2,
+        "outline_gaps": 0,
+        "bbox": [
+          10,
+          27,
+          22,
+          32
+        ]
+      },
+      {
+        "file": "base/frames/child_idol_star.png",
+        "variant": "base",
+        "frame": "child_idol_star",
+        "visible": 13,
+        "partial_alpha": 0,
+        "off_palette": 0,
+        "colors": 2,
+        "orphans": 8,
+        "l_corners": 0,
+        "outline_gaps": 0,
+        "bbox": [
+          9,
+          16,
+          14,
+          21
+        ]
+      },
+      {
+        "file": "base/frames/teen_bear_hood.png",
+        "variant": "base",
+        "frame": "teen_bear_hood",
+        "visible": 178,
+        "partial_alpha": 0,
+        "off_palette": 0,
+        "colors": 3,
+        "orphans": 0,
+        "l_corners": 6,
+        "outline_gaps": 0,
+        "bbox": [
+          7,
+          6,
+          25,
+          21
+        ]
+      },
+      {
+        "file": "base/frames/teen_dino_hood.png",
+        "variant": "base",
+        "frame": "teen_dino_hood",
+        "visible": 171,
+        "partial_alpha": 0,
+        "off_palette": 0,
+        "colors": 4,
+        "orphans": 5,
+        "l_corners": 4,
+        "outline_gaps": 0,
+        "bbox": [
+          7,
+          6,
+          25,
+          21
+        ]
+      },
+      {
+        "file": "base/frames/teen_detective_hat.png",
+        "variant": "base",
+        "frame": "teen_detective_hat",
+        "visible": 118,
+        "partial_alpha": 0,
+        "off_palette": 0,
+        "colors": 3,
+        "orphans": 2,
+        "l_corners": 2,
+        "outline_gaps": 0,
+        "bbox": [
+          7,
+          6,
+          25,
+          14
+        ]
+      },
+      {
+        "file": "base/frames/teen_sailor_collar.png",
+        "variant": "base",
+        "frame": "teen_sailor_collar",
+        "visible": 44,
+        "partial_alpha": 0,
+        "off_palette": 0,
+        "colors": 3,
+        "orphans": 0,
+        "l_corners": 2,
+        "outline_gaps": 0,
+        "bbox": [
+          10,
+          21,
+          22,
+          26
+        ]
+      },
+      {
+        "file": "base/frames/teen_idol_star.png",
+        "variant": "base",
+        "frame": "teen_idol_star",
+        "visible": 13,
+        "partial_alpha": 0,
+        "off_palette": 0,
+        "colors": 2,
+        "orphans": 8,
+        "l_corners": 0,
+        "outline_gaps": 0,
+        "bbox": [
+          9,
+          10,
+          14,
+          15
+        ]
+      },
+      {
+        "file": "base/frames/adult_bear_hood.png",
+        "variant": "base",
+        "frame": "adult_bear_hood",
+        "visible": 194,
+        "partial_alpha": 0,
+        "off_palette": 0,
+        "colors": 3,
+        "orphans": 0,
+        "l_corners": 6,
+        "outline_gaps": 0,
+        "bbox": [
+          7,
+          0,
+          25,
+          17
+        ]
+      },
+      {
+        "file": "base/frames/adult_dino_hood.png",
+        "variant": "base",
+        "frame": "adult_dino_hood",
+        "visible": 187,
+        "partial_alpha": 0,
+        "off_palette": 0,
+        "colors": 4,
+        "orphans": 5,
+        "l_corners": 4,
+        "outline_gaps": 0,
+        "bbox": [
+          7,
+          0,
+          25,
+          17
+        ]
+      },
+      {
+        "file": "base/frames/adult_detective_hat.png",
+        "variant": "base",
+        "frame": "adult_detective_hat",
+        "visible": 118,
+        "partial_alpha": 0,
+        "off_palette": 0,
+        "colors": 3,
+        "orphans": 2,
+        "l_corners": 2,
+        "outline_gaps": 0,
+        "bbox": [
+          7,
+          0,
+          25,
+          8
+        ]
+      },
+      {
+        "file": "base/frames/adult_sailor_collar.png",
+        "variant": "base",
+        "frame": "adult_sailor_collar",
+        "visible": 50,
+        "partial_alpha": 0,
+        "off_palette": 0,
+        "colors": 3,
+        "orphans": 0,
+        "l_corners": 2,
+        "outline_gaps": 0,
+        "bbox": [
+          9,
+          17,
+          23,
+          22
+        ]
+      },
+      {
+        "file": "base/frames/adult_idol_star.png",
+        "variant": "base",
+        "frame": "adult_idol_star",
+        "visible": 13,
+        "partial_alpha": 0,
+        "off_palette": 0,
+        "colors": 2,
+        "orphans": 8,
+        "l_corners": 0,
+        "outline_gaps": 0,
+        "bbox": [
+          9,
+          4,
+          14,
+          9
+        ]
+      }
+    ]
+  },
+  "pixelspec": {
+    "name": "player_acc",
+    "schema": "codeart2d.pixelspec.v1",
+    "canvas": [
+      32,
+      48
+    ],
+    "anchor_px": [
+      16,
+      47
+    ],
+    "outline": "solid",
+    "variants": {
+      "base": "base"
+    },
+    "frames": [
+      {
+        "index": 0,
+        "name": "baby_bear_hood",
+        "file": "frames/baby_bear_hood.png"
+      },
+      {
+        "index": 1,
+        "name": "baby_dino_hood",
+        "file": "frames/baby_dino_hood.png"
+      },
+      {
+        "index": 2,
+        "name": "baby_detective_hat",
+        "file": "frames/baby_detective_hat.png"
+      },
+      {
+        "index": 3,
+        "name": "baby_sailor_collar",
+        "file": "frames/baby_sailor_collar.png"
+      },
+      {
+        "index": 4,
+        "name": "baby_idol_star",
+        "file": "frames/baby_idol_star.png"
+      },
+      {
+        "index": 5,
+        "name": "toddler_bear_hood",
+        "file": "frames/toddler_bear_hood.png"
+      },
+      {
+        "index": 6,
+        "name": "toddler_dino_hood",
+        "file": "frames/toddler_dino_hood.png"
+      },
+      {
+        "index": 7,
+        "name": "toddler_detective_hat",
+        "file": "frames/toddler_detective_hat.png"
+      },
+      {
+        "index": 8,
+        "name": "toddler_sailor_collar",
+        "file": "frames/toddler_sailor_collar.png"
+      },
+      {
+        "index": 9,
+        "name": "toddler_idol_star",
+        "file": "frames/toddler_idol_star.png"
+      },
+      {
+        "index": 10,
+        "name": "child_bear_hood",
+        "file": "frames/child_bear_hood.png"
+      },
+      {
+        "index": 11,
+        "name": "child_dino_hood",
+        "file": "frames/child_dino_hood.png"
+      },
+      {
+        "index": 12,
+        "name": "child_detective_hat",
+        "file": "frames/child_detective_hat.png"
+      },
+      {
+        "index": 13,
+        "name": "child_sailor_collar",
+        "file": "frames/child_sailor_collar.png"
+      },
+      {
+        "index": 14,
+        "name": "child_idol_star",
+        "file": "frames/child_idol_star.png"
+      },
+      {
+        "index": 15,
+        "name": "teen_bear_hood",
+        "file": "frames/teen_bear_hood.png"
+      },
+      {
+        "index": 16,
+        "name": "teen_dino_hood",
+        "file": "frames/teen_dino_hood.png"
+      },
+      {
+        "index": 17,
+        "name": "teen_detective_hat",
+        "file": "frames/teen_detective_hat.png"
+      },
+      {
+        "index": 18,
+        "name": "teen_sailor_collar",
+        "file": "frames/teen_sailor_collar.png"
+      },
+      {
+        "index": 19,
+        "name": "teen_idol_star",
+        "file": "frames/teen_idol_star.png"
+      },
+      {
+        "index": 20,
+        "name": "adult_bear_hood",
+        "file": "frames/adult_bear_hood.png"
+      },
+      {
+        "index": 21,
+        "name": "adult_dino_hood",
+        "file": "frames/adult_dino_hood.png"
+      },
+      {
+        "index": 22,
+        "name": "adult_detective_hat",
+        "file": "frames/adult_detective_hat.png"
+      },
+      {
+        "index": 23,
+        "name": "adult_sailor_collar",
+        "file": "frames/adult_sailor_collar.png"
+      },
+      {
+        "index": 24,
+        "name": "adult_idol_star",
+        "file": "frames/adult_idol_star.png"
+      }
+    ]
+  }
+}

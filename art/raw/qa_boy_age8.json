@@ -1,0 +1,889 @@
+{
+  "status": "pass",
+  "method": "pixel_qa.py: every input PNG is loaded as 8-bit RGBA and measured with codeart_core.qa_pixels (alpha census, exact palette lookup, 4-neighbour outline gaps and L-corners against codeart_core.QA_PIXEL_GATES); optional codeart_core.detect_grid, an anchor bounds check and forge_core.seam_report on the frame loop; each check is valued at the worst frame",
+  "notProven": [
+    "Readability, silhouette and appeal at game scale; look at the review sheet.",
+    "Motion quality, timing and spacing; the onion row and loop seam only flag symptoms.",
+    "That the frames share a registered root; the anchor is only checked to lie inside each canvas."
+  ],
+  "checks": [
+    {
+      "id": "partial_alpha",
+      "status": "pass",
+      "value": 0,
+      "threshold": 0
+    },
+    {
+      "id": "off_palette",
+      "status": "pass",
+      "value": 0,
+      "threshold": 0
+    },
+    {
+      "id": "outline_gaps",
+      "status": "pass",
+      "value": 0,
+      "threshold": 0
+    },
+    {
+      "id": "l_corners",
+      "status": "pass",
+      "value": 8,
+      "threshold": 10
+    },
+    {
+      "id": "anchor",
+      "status": "pass",
+      "value": [
+        16.0,
+        47.0
+      ],
+      "threshold": "inside [0, width] x [0, height]"
+    },
+    {
+      "id": "same_size",
+      "status": "pass",
+      "value": [
+        [
+          32,
+          48
+        ]
+      ],
+      "threshold": "one canvas size"
+    }
+  ],
+  "inputs": [
+    {
+      "path": "player_boy/age8/frames/adult_cry0.png",
+      "sha256": "742286dfd6fce677a102875adffd5219a5f3ed00e924659b8b7e64b1d51613c4",
+      "bytes": 525
+    },
+    {
+      "path": "player_boy/age8/frames/adult_cry1.png",
+      "sha256": "8d70a4ffd3720739a2bd6be6215348cd9f83e91c0cfc0ce973aac955cea77c57",
+      "bytes": 506
+    },
+    {
+      "path": "player_boy/age8/frames/adult_eat0.png",
+      "sha256": "ab526e1c35def7dafad628d69667317f2722f15e056159e16e2e122e9d3205af",
+      "bytes": 501
+    },
+    {
+      "path": "player_boy/age8/frames/adult_eat1.png",
+      "sha256": "422a5d6e69b1a65c9eebc2e77699206c90e79b298c16b7828981694c30531fd1",
+      "bytes": 507
+    },
+    {
+      "path": "player_boy/age8/frames/adult_idle0.png",
+      "sha256": "c7e8675957861d2613649705af3f5da090111c26e09102f82dfb99d40117fe03",
+      "bytes": 501
+    },
+    {
+      "path": "player_boy/age8/frames/adult_idle1.png",
+      "sha256": "427da4811fbd772a301eba68ec457504e7390d939dc1fb3961124dc00d66ceed",
+      "bytes": 482
+    },
+    {
+      "path": "player_boy/age8/frames/baby_cry0.png",
+      "sha256": "8f40ecf4152f64b87e36c4082f443fa9a1f6e4c1ddfcb254a9a89202bef39dfc",
+      "bytes": 431
+    },
+    {
+      "path": "player_boy/age8/frames/baby_cry1.png",
+      "sha256": "f82b698d47d77e05d3b7e70499252da1dba96dae3d84c949b881c8a5ad2b29d3",
+      "bytes": 429
+    },
+    {
+      "path": "player_boy/age8/frames/baby_eat0.png",
+      "sha256": "787f3e6b870592d4d021753ee8dfbd70c68b4d0003366d36371c52984d7abce7",
+      "bytes": 418
+    },
+    {
+      "path": "player_boy/age8/frames/baby_eat1.png",
+      "sha256": "a2dd6d133fce364663b07ac84655434017d2a3d69f7dfb9dbf85e7a51885bbc0",
+      "bytes": 440
+    },
+    {
+      "path": "player_boy/age8/frames/baby_idle0.png",
+      "sha256": "22c9c7ace12aef485cb08935b7bb2a36cebf544e2bf1cc6b4603868038e52306",
+      "bytes": 419
+    },
+    {
+      "path": "player_boy/age8/frames/baby_idle1.png",
+      "sha256": "bf3430cf04f456c33605225da2dd754a1dbe8b113638611f7d9030dcf559f59c",
+      "bytes": 426
+    },
+    {
+      "path": "player_boy/age8/frames/child_cry0.png",
+      "sha256": "1638333db6456ef8545ff52d5e7ca899b3775e9abee5deeb40f16c1460401702",
+      "bytes": 495
+    },
+    {
+      "path": "player_boy/age8/frames/child_cry1.png",
+      "sha256": "e5c9c6c1cf5c616a447c9f2eba8411554fee73dda2c30e5847dedb1a7d698fe6",
+      "bytes": 456
+    },
+    {
+      "path": "player_boy/age8/frames/child_eat0.png",
+      "sha256": "e2b0d3512218dd6a48bbc09a57823f09000a687ff902e84f3a0834fe766d55ae",
+      "bytes": 481
+    },
+    {
+      "path": "player_boy/age8/frames/child_eat1.png",
+      "sha256": "ff4a2e813dac6fb9717391e876462c2692a29ed2653737a19a2312ce21aeaf8d",
+      "bytes": 495
+    },
+    {
+      "path": "player_boy/age8/frames/child_idle0.png",
+      "sha256": "41a22d326af808dccb01ea3390dc29170117dce35d334519e0a482044a75e542",
+      "bytes": 481
+    },
+    {
+      "path": "player_boy/age8/frames/child_idle1.png",
+      "sha256": "d8da3fcbacbe8b3b67a2db0cf064a3a67f13cd2e6f5891375e708fb67f4cbc02",
+      "bytes": 459
+    },
+    {
+      "path": "player_boy/age8/frames/teen_cry0.png",
+      "sha256": "1e8343d1686a8bc7eb4f1c5b1a30832b2d61d2d97549cb3b9a40346dfefbf77e",
+      "bytes": 498
+    },
+    {
+      "path": "player_boy/age8/frames/teen_cry1.png",
+      "sha256": "e6bd0971139b6744fc28142a2f77f070d78fd078ded17e8320ab55667da9b8d4",
+      "bytes": 459
+    },
+    {
+      "path": "player_boy/age8/frames/teen_eat0.png",
+      "sha256": "0a1d84620f810bf35854b47b5482bc5a2e0eeadb8a8caac70dfd4d5fcfae6c64",
+      "bytes": 484
+    },
+    {
+      "path": "player_boy/age8/frames/teen_eat1.png",
+      "sha256": "f1e47f1ca49e0aa3541bea3f13f132d9229960ca6e0cc7e680b9b8079b51e4fb",
+      "bytes": 498
+    },
+    {
+      "path": "player_boy/age8/frames/teen_idle0.png",
+      "sha256": "629de0aa8bbf52b8a3c48ced977318e20b39ec699f00fb0d50084b20ba7feba0",
+      "bytes": 484
+    },
+    {
+      "path": "player_boy/age8/frames/teen_idle1.png",
+      "sha256": "4ec5b30fd893d23c0901b5a3c402b10cbdc03189ab4735874341af8887462638",
+      "bytes": 462
+    },
+    {
+      "path": "player_boy/age8/frames/toddler_cry0.png",
+      "sha256": "41d00a82efde55cdc09e8c6d8a4a6637a020946d829ee1f4010eb9e972eb3697",
+      "bytes": 507
+    },
+    {
+      "path": "player_boy/age8/frames/toddler_cry1.png",
+      "sha256": "907af5979846bee2d15a943e06795e20e7a7af045f43d820e8215b4884ae045f",
+      "bytes": 473
+    },
+    {
+      "path": "player_boy/age8/frames/toddler_eat0.png",
+      "sha256": "c5091512fe1bd63b3bbd99b29abe397f13f8bff508ae850b8ff0b648658ec05e",
+      "bytes": 493
+    },
+    {
+      "path": "player_boy/age8/frames/toddler_eat1.png",
+      "sha256": "1fbb8481e50ec727dc5b042e6fa27d76f1dd4555193df5d3e8fe5308b815781b",
+      "bytes": 509
+    },
+    {
+      "path": "player_boy/age8/frames/toddler_idle0.png",
+      "sha256": "0fd6b0084f101280bf59903d3340c1cfc25ee6dd79781d0ecffa6636076dcb2a",
+      "bytes": 495
+    },
+    {
+      "path": "player_boy/age8/frames/toddler_idle1.png",
+      "sha256": "2dbc35309cf78516e206cdef0637c9ad17e132edd8f9f6cc16d695a1d6a706a1",
+      "bytes": 476
+    },
+    {
+      "path": "player_boy/codeart-meta.json",
+      "sha256": "012177b997565b69827a3deffb6ed07b2bf6831a6322cbd9d67a8d034b115f48",
+      "bytes": 289171
+    }
+  ],
+  "outputs": [
+    {
+      "path": "qa_boy_age8.png",
+      "sha256": "be86282f04e904b22efa456a6bcd19ee79cdc9f21d9647facf939731bb514be0",
+      "bytes": 172452
+    }
+  ],
+  "tool": {
+    "name": "pixel_qa.py",
+    "version": "0.6.0"
+  },
+  "frames": [
+    {
+      "file": "player_boy/age8/frames/adult_cry0.png",
+      "size": [
+        32,
+        48
+      ],
+      "source_mode": "RGBA",
+      "visible": 612,
+      "partial_alpha": 0,
+      "off_palette": 0,
+      "colors": 14,
+      "orphans": 21,
+      "l_corners": 0,
+      "outline_gaps": 0,
+      "bbox": [
+        7,
+        1,
+        25,
+        47
+      ],
+      "ground_gap_px": 0.0
+    },
+    {
+      "file": "player_boy/age8/frames/adult_cry1.png",
+      "size": [
+        32,
+        48
+      ],
+      "source_mode": "RGBA",
+      "visible": 594,
+      "partial_alpha": 0,
+      "off_palette": 0,
+      "colors": 14,
+      "orphans": 21,
+      "l_corners": 0,
+      "outline_gaps": 0,
+      "bbox": [
+        7,
+        2,
+        25,
+        47
+      ],
+      "ground_gap_px": 0.0
+    },
+    {
+      "file": "player_boy/age8/frames/adult_eat0.png",
+      "size": [
+        32,
+        48
+      ],
+      "source_mode": "RGBA",
+      "visible": 612,
+      "partial_alpha": 0,
+      "off_palette": 0,
+      "colors": 14,
+      "orphans": 15,
+      "l_corners": 0,
+      "outline_gaps": 0,
+      "bbox": [
+        7,
+        1,
+        25,
+        47
+      ],
+      "ground_gap_px": 0.0
+    },
+    {
+      "file": "player_boy/age8/frames/adult_eat1.png",
+      "size": [
+        32,
+        48
+      ],
+      "source_mode": "RGBA",
+      "visible": 612,
+      "partial_alpha": 0,
+      "off_palette": 0,
+      "colors": 13,
+      "orphans": 19,
+      "l_corners": 0,
+      "outline_gaps": 0,
+      "bbox": [
+        7,
+        1,
+        25,
+        47
+      ],
+      "ground_gap_px": 0.0
+    },
+    {
+      "file": "player_boy/age8/frames/adult_idle0.png",
+      "size": [
+        32,
+        48
+      ],
+      "source_mode": "RGBA",
+      "visible": 612,
+      "partial_alpha": 0,
+      "off_palette": 0,
+      "colors": 14,
+      "orphans": 15,
+      "l_corners": 0,
+      "outline_gaps": 0,
+      "bbox": [
+        7,
+        1,
+        25,
+        47
+      ],
+      "ground_gap_px": 0.0
+    },
+    {
+      "file": "player_boy/age8/frames/adult_idle1.png",
+      "size": [
+        32,
+        48
+      ],
+      "source_mode": "RGBA",
+      "visible": 594,
+      "partial_alpha": 0,
+      "off_palette": 0,
+      "colors": 14,
+      "orphans": 15,
+      "l_corners": 0,
+      "outline_gaps": 0,
+      "bbox": [
+        7,
+        2,
+        25,
+        47
+      ],
+      "ground_gap_px": 0.0
+    },
+    {
+      "file": "player_boy/age8/frames/baby_cry0.png",
+      "size": [
+        32,
+        48
+      ],
+      "source_mode": "RGBA",
+      "visible": 308,
+      "partial_alpha": 0,
+      "off_palette": 0,
+      "colors": 12,
+      "orphans": 19,
+      "l_corners": 8,
+      "outline_gaps": 0,
+      "bbox": [
+        7,
+        24,
+        25,
+        47
+      ],
+      "ground_gap_px": 0.0
+    },
+    {
+      "file": "player_boy/age8/frames/baby_cry1.png",
+      "size": [
+        32,
+        48
+      ],
+      "source_mode": "RGBA",
+      "visible": 294,
+      "partial_alpha": 0,
+      "off_palette": 0,
+      "colors": 12,
+      "orphans": 19,
+      "l_corners": 8,
+      "outline_gaps": 0,
+      "bbox": [
+        7,
+        25,
+        25,
+        47
+      ],
+      "ground_gap_px": 0.0
+    },
+    {
+      "file": "player_boy/age8/frames/baby_eat0.png",
+      "size": [
+        32,
+        48
+      ],
+      "source_mode": "RGBA",
+      "visible": 308,
+      "partial_alpha": 0,
+      "off_palette": 0,
+      "colors": 11,
+      "orphans": 13,
+      "l_corners": 8,
+      "outline_gaps": 0,
+      "bbox": [
+        7,
+        24,
+        25,
+        47
+      ],
+      "ground_gap_px": 0.0
+    },
+    {
+      "file": "player_boy/age8/frames/baby_eat1.png",
+      "size": [
+        32,
+        48
+      ],
+      "source_mode": "RGBA",
+      "visible": 308,
+      "partial_alpha": 0,
+      "off_palette": 0,
+      "colors": 11,
+      "orphans": 17,
+      "l_corners": 8,
+      "outline_gaps": 0,
+      "bbox": [
+        7,
+        24,
+        25,
+        47
+      ],
+      "ground_gap_px": 0.0
+    },
+    {
+      "file": "player_boy/age8/frames/baby_idle0.png",
+      "size": [
+        32,
+        48
+      ],
+      "source_mode": "RGBA",
+      "visible": 308,
+      "partial_alpha": 0,
+      "off_palette": 0,
+      "colors": 11,
+      "orphans": 13,
+      "l_corners": 8,
+      "outline_gaps": 0,
+      "bbox": [
+        7,
+        24,
+        25,
+        47
+      ],
+      "ground_gap_px": 0.0
+    },
+    {
+      "file": "player_boy/age8/frames/baby_idle1.png",
+      "size": [
+        32,
+        48
+      ],
+      "source_mode": "RGBA",
+      "visible": 294,
+      "partial_alpha": 0,
+      "off_palette": 0,
+      "colors": 11,
+      "orphans": 13,
+      "l_corners": 8,
+      "outline_gaps": 0,
+      "bbox": [
+        7,
+        25,
+        25,
+        47
+      ],
+      "ground_gap_px": 0.0
+    },
+    {
+      "file": "player_boy/age8/frames/child_cry0.png",
+      "size": [
+        32,
+        48
+      ],
+      "source_mode": "RGBA",
+      "visible": 432,
+      "partial_alpha": 0,
+      "off_palette": 0,
+      "colors": 14,
+      "orphans": 21,
+      "l_corners": 0,
+      "outline_gaps": 0,
+      "bbox": [
+        8,
+        13,
+        24,
+        47
+      ],
+      "ground_gap_px": 0.0
+    },
+    {
+      "file": "player_boy/age8/frames/child_cry1.png",
+      "size": [
+        32,
+        48
+      ],
+      "source_mode": "RGBA",
+      "visible": 416,
+      "partial_alpha": 0,
+      "off_palette": 0,
+      "colors": 14,
+      "orphans": 21,
+      "l_corners": 0,
+      "outline_gaps": 0,
+      "bbox": [
+        8,
+        14,
+        24,
+        47
+      ],
+      "ground_gap_px": 0.0
+    },
+    {
+      "file": "player_boy/age8/frames/child_eat0.png",
+      "size": [
+        32,
+        48
+      ],
+      "source_mode": "RGBA",
+      "visible": 432,
+      "partial_alpha": 0,
+      "off_palette": 0,
+      "colors": 14,
+      "orphans": 15,
+      "l_corners": 0,
+      "outline_gaps": 0,
+      "bbox": [
+        8,
+        13,
+        24,
+        47
+      ],
+      "ground_gap_px": 0.0
+    },
+    {
+      "file": "player_boy/age8/frames/child_eat1.png",
+      "size": [
+        32,
+        48
+      ],
+      "source_mode": "RGBA",
+      "visible": 432,
+      "partial_alpha": 0,
+      "off_palette": 0,
+      "colors": 13,
+      "orphans": 19,
+      "l_corners": 0,
+      "outline_gaps": 0,
+      "bbox": [
+        8,
+        13,
+        24,
+        47
+      ],
+      "ground_gap_px": 0.0
+    },
+    {
+      "file": "player_boy/age8/frames/child_idle0.png",
+      "size": [
+        32,
+        48
+      ],
+      "source_mode": "RGBA",
+      "visible": 432,
+      "partial_alpha": 0,
+      "off_palette": 0,
+      "colors": 14,
+      "orphans": 15,
+      "l_corners": 0,
+      "outline_gaps": 0,
+      "bbox": [
+        8,
+        13,
+        24,
+        47
+      ],
+      "ground_gap_px": 0.0
+    },
+    {
+      "file": "player_boy/age8/frames/child_idle1.png",
+      "size": [
+        32,
+        48
+      ],
+      "source_mode": "RGBA",
+      "visible": 416,
+      "partial_alpha": 0,
+      "off_palette": 0,
+      "colors": 14,
+      "orphans": 15,
+      "l_corners": 0,
+      "outline_gaps": 0,
+      "bbox": [
+        8,
+        14,
+        24,
+        47
+      ],
+      "ground_gap_px": 0.0
+    },
+    {
+      "file": "player_boy/age8/frames/teen_cry0.png",
+      "size": [
+        32,
+        48
+      ],
+      "source_mode": "RGBA",
+      "visible": 504,
+      "partial_alpha": 0,
+      "off_palette": 0,
+      "colors": 14,
+      "orphans": 21,
+      "l_corners": 0,
+      "outline_gaps": 0,
+      "bbox": [
+        8,
+        7,
+        24,
+        47
+      ],
+      "ground_gap_px": 0.0
+    },
+    {
+      "file": "player_boy/age8/frames/teen_cry1.png",
+      "size": [
+        32,
+        48
+      ],
+      "source_mode": "RGBA",
+      "visible": 488,
+      "partial_alpha": 0,
+      "off_palette": 0,
+      "colors": 14,
+      "orphans": 21,
+      "l_corners": 0,
+      "outline_gaps": 0,
+      "bbox": [
+        8,
+        8,
+        24,
+        47
+      ],
+      "ground_gap_px": 0.0
+    },
+    {
+      "file": "player_boy/age8/frames/teen_eat0.png",
+      "size": [
+        32,
+        48
+      ],
+      "source_mode": "RGBA",
+      "visible": 504,
+      "partial_alpha": 0,
+      "off_palette": 0,
+      "colors": 14,
+      "orphans": 15,
+      "l_corners": 0,
+      "outline_gaps": 0,
+      "bbox": [
+        8,
+        7,
+        24,
+        47
+      ],
+      "ground_gap_px": 0.0
+    },
+    {
+      "file": "player_boy/age8/frames/teen_eat1.png",
+      "size": [
+        32,
+        48
+      ],
+      "source_mode": "RGBA",
+      "visible": 504,
+      "partial_alpha": 0,
+      "off_palette": 0,
+      "colors": 13,
+      "orphans": 19,
+      "l_corners": 0,
+      "outline_gaps": 0,
+      "bbox": [
+        8,
+        7,
+        24,
+        47
+      ],
+      "ground_gap_px": 0.0
+    },
+    {
+      "file": "player_boy/age8/frames/teen_idle0.png",
+      "size": [
+        32,
+        48
+      ],
+      "source_mode": "RGBA",
+      "visible": 504,
+      "partial_alpha": 0,
+      "off_palette": 0,
+      "colors": 14,
+      "orphans": 15,
+      "l_corners": 0,
+      "outline_gaps": 0,
+      "bbox": [
+        8,
+        7,
+        24,
+        47
+      ],
+      "ground_gap_px": 0.0
+    },
+    {
+      "file": "player_boy/age8/frames/teen_idle1.png",
+      "size": [
+        32,
+        48
+      ],
+      "source_mode": "RGBA",
+      "visible": 488,
+      "partial_alpha": 0,
+      "off_palette": 0,
+      "colors": 14,
+      "orphans": 15,
+      "l_corners": 0,
+      "outline_gaps": 0,
+      "bbox": [
+        8,
+        8,
+        24,
+        47
+      ],
+      "ground_gap_px": 0.0
+    },
+    {
+      "file": "player_boy/age8/frames/toddler_cry0.png",
+      "size": [
+        32,
+        48
+      ],
+      "source_mode": "RGBA",
+      "visible": 372,
+      "partial_alpha": 0,
+      "off_palette": 0,
+      "colors": 14,
+      "orphans": 21,
+      "l_corners": 0,
+      "outline_gaps": 0,
+      "bbox": [
+        7,
+        19,
+        25,
+        47
+      ],
+      "ground_gap_px": 0.0
+    },
+    {
+      "file": "player_boy/age8/frames/toddler_cry1.png",
+      "size": [
+        32,
+        48
+      ],
+      "source_mode": "RGBA",
+      "visible": 354,
+      "partial_alpha": 0,
+      "off_palette": 0,
+      "colors": 14,
+      "orphans": 21,
+      "l_corners": 0,
+      "outline_gaps": 0,
+      "bbox": [
+        7,
+        20,
+        25,
+        47
+      ],
+      "ground_gap_px": 0.0
+    },
+    {
+      "file": "player_boy/age8/frames/toddler_eat0.png",
+      "size": [
+        32,
+        48
+      ],
+      "source_mode": "RGBA",
+      "visible": 372,
+      "partial_alpha": 0,
+      "off_palette": 0,
+      "colors": 14,
+      "orphans": 15,
+      "l_corners": 0,
+      "outline_gaps": 0,
+      "bbox": [
+        7,
+        19,
+        25,
+        47
+      ],
+      "ground_gap_px": 0.0
+    },
+    {
+      "file": "player_boy/age8/frames/toddler_eat1.png",
+      "size": [
+        32,
+        48
+      ],
+      "source_mode": "RGBA",
+      "visible": 372,
+      "partial_alpha": 0,
+      "off_palette": 0,
+      "colors": 13,
+      "orphans": 19,
+      "l_corners": 0,
+      "outline_gaps": 0,
+      "bbox": [
+        7,
+        19,
+        25,
+        47
+      ],
+      "ground_gap_px": 0.0
+    },
+    {
+      "file": "player_boy/age8/frames/toddler_idle0.png",
+      "size": [
+        32,
+        48
+      ],
+      "source_mode": "RGBA",
+      "visible": 372,
+      "partial_alpha": 0,
+      "off_palette": 0,
+      "colors": 14,
+      "orphans": 15,
+      "l_corners": 0,
+      "outline_gaps": 0,
+      "bbox": [
+        7,
+        19,
+        25,
+        47
+      ],
+      "ground_gap_px": 0.0
+    },
+    {
+      "file": "player_boy/age8/frames/toddler_idle1.png",
+      "size": [
+        32,
+        48
+      ],
+      "source_mode": "RGBA",
+      "visible": 354,
+      "partial_alpha": 0,
+      "off_palette": 0,
+      "colors": 14,
+      "orphans": 15,
+      "l_corners": 0,
+      "outline_gaps": 0,
+      "bbox": [
+        7,
+        20,
+        25,
+        47
+      ],
+      "ground_gap_px": 0.0
+    }
+  ],
+  "palette": {
+    "file": "player_boy/codeart-meta.json",
+    "variant": "age8"
+  }
+}

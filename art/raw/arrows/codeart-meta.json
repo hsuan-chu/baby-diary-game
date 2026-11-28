@@ -1,0 +1,283 @@
+{
+  "schema": "codeart2d.codeart_meta.v1",
+  "art_source": "code",
+  "placeholder": false,
+  "disclosure": "code-drawn, no image model",
+  "generator": "render_pixelspec.py",
+  "spec_sha256": "b02f09246b92cf1fd816837aab9e7ee64f7dd14cf6ad72aeb38d68a3a2d9ab80",
+  "renderer": {
+    "name": "codeart_core.render_pixelspec",
+    "version": "1.1"
+  },
+  "palette": {
+    "colors": {
+      "k": "#6a4a3a",
+      "w": "#ffffff",
+      "W": "#e6dccf",
+      "e": "#4a3226",
+      "r": "#c0566e",
+      "R": "#8e3a4e",
+      "p": "#f28fad",
+      "P": "#e0607e",
+      "y": "#ffd34e",
+      "Y": "#e2a86b",
+      "o": "#ffa630",
+      "O": "#e07f1a",
+      "g": "#8fbf7a",
+      "G": "#5ea54e",
+      "b": "#8ec5e8",
+      "B": "#5f9cc8",
+      "t": "#f3d9b1",
+      "T": "#e2a86b",
+      "c": "#a5805f",
+      "C": "#6f4630",
+      "s": "#b5a79a",
+      "S": "#8a7e74",
+      "a": "#e94b4b",
+      "A": "#b8333b"
+    },
+    "variants": {}
+  },
+  "outputs": [
+    {
+      "path": "base/frames/arrow_left.png",
+      "sha256": "3cd8f9831084dac4329674298803c78f14c5fd4d3de291696301e4ca990d4915",
+      "bytes": 213
+    },
+    {
+      "path": "base/frames/arrow_down.png",
+      "sha256": "1603aa19aacfc75a1d0f025f1ea710afc7a082995279243112f385e5dab754e2",
+      "bytes": 219
+    },
+    {
+      "path": "base/frames/arrow_up.png",
+      "sha256": "3319a3e29f7548a36a658a191be0f42f76199e894a11b50c0af0aad4602d14ee",
+      "bytes": 213
+    },
+    {
+      "path": "base/frames/arrow_right.png",
+      "sha256": "339984a3e36240aa0f50ff2c72f9e61a5a722a58c04058c101e69dd228aa2662",
+      "bytes": 233
+    },
+    {
+      "path": "base/frames/target.png",
+      "sha256": "a73d18d8d1303107a35751a5d156370d5bf0673b4a0a01fe508b520570c5d890",
+      "bytes": 153
+    },
+    {
+      "path": "preview-x4.png",
+      "sha256": "64e8f1c0b9684bf99ae315194ce9c2c19b1f413ffccb2a0903752925b8b89711",
+      "bytes": 909
+    }
+  ],
+  "qa": {
+    "status": "pass",
+    "method": "render_pixelspec.py: every published frame PNG is read back and measured with codeart_core.qa_pixels against the resolved palette of its variant (alpha census, exact palette lookup and, with an outline, 4-neighbour outline gaps and L-corners); each check is the worst frame against its gate in codeart_core.QA_PIXEL_GATES",
+    "notProven": [
+      "Readability, silhouette and appeal at game scale; check them on a review sheet (pixel_qa.py --review).",
+      "Motion, timing and spacing between frames; numbers do not judge animation quality.",
+      "That the art matches the brief and the intent of the spec."
+    ],
+    "checks": [
+      {
+        "id": "partial_alpha",
+        "status": "pass",
+        "value": 0,
+        "threshold": 0
+      },
+      {
+        "id": "off_palette",
+        "status": "pass",
+        "value": 0,
+        "threshold": 0
+      },
+      {
+        "id": "outline_gaps",
+        "status": "pass",
+        "value": 0,
+        "threshold": 0
+      },
+      {
+        "id": "l_corners",
+        "status": "pass",
+        "value": 4,
+        "threshold": 10
+      }
+    ],
+    "inputs": [
+      {
+        "path": "../../specs/arrows.pixelspec.json",
+        "sha256": "b02f09246b92cf1fd816837aab9e7ee64f7dd14cf6ad72aeb38d68a3a2d9ab80",
+        "bytes": 2894
+      }
+    ],
+    "outputs": [
+      {
+        "path": "base/frames/arrow_left.png",
+        "sha256": "3cd8f9831084dac4329674298803c78f14c5fd4d3de291696301e4ca990d4915",
+        "bytes": 213
+      },
+      {
+        "path": "base/frames/arrow_down.png",
+        "sha256": "1603aa19aacfc75a1d0f025f1ea710afc7a082995279243112f385e5dab754e2",
+        "bytes": 219
+      },
+      {
+        "path": "base/frames/arrow_up.png",
+        "sha256": "3319a3e29f7548a36a658a191be0f42f76199e894a11b50c0af0aad4602d14ee",
+        "bytes": 213
+      },
+      {
+        "path": "base/frames/arrow_right.png",
+        "sha256": "339984a3e36240aa0f50ff2c72f9e61a5a722a58c04058c101e69dd228aa2662",
+        "bytes": 233
+      },
+      {
+        "path": "base/frames/target.png",
+        "sha256": "a73d18d8d1303107a35751a5d156370d5bf0673b4a0a01fe508b520570c5d890",
+        "bytes": 153
+      }
+    ],
+    "tool": {
+      "name": "render_pixelspec.py",
+      "version": "0.6.0"
+    },
+    "frames": [
+      {
+        "file": "base/frames/arrow_left.png",
+        "variant": "base",
+        "frame": "arrow_left",
+        "visible": 132,
+        "partial_alpha": 0,
+        "off_palette": 0,
+        "colors": 4,
+        "orphans": 22,
+        "l_corners": 2,
+        "outline_gaps": 0,
+        "bbox": [
+          0,
+          0,
+          15,
+          16
+        ]
+      },
+      {
+        "file": "base/frames/arrow_down.png",
+        "variant": "base",
+        "frame": "arrow_down",
+        "visible": 132,
+        "partial_alpha": 0,
+        "off_palette": 0,
+        "colors": 4,
+        "orphans": 22,
+        "l_corners": 2,
+        "outline_gaps": 0,
+        "bbox": [
+          0,
+          1,
+          16,
+          16
+        ]
+      },
+      {
+        "file": "base/frames/arrow_up.png",
+        "variant": "base",
+        "frame": "arrow_up",
+        "visible": 132,
+        "partial_alpha": 0,
+        "off_palette": 0,
+        "colors": 4,
+        "orphans": 22,
+        "l_corners": 2,
+        "outline_gaps": 0,
+        "bbox": [
+          0,
+          0,
+          16,
+          15
+        ]
+      },
+      {
+        "file": "base/frames/arrow_right.png",
+        "variant": "base",
+        "frame": "arrow_right",
+        "visible": 132,
+        "partial_alpha": 0,
+        "off_palette": 0,
+        "colors": 4,
+        "orphans": 22,
+        "l_corners": 2,
+        "outline_gaps": 0,
+        "bbox": [
+          1,
+          0,
+          16,
+          16
+        ]
+      },
+      {
+        "file": "base/frames/target.png",
+        "variant": "base",
+        "frame": "target",
+        "visible": 144,
+        "partial_alpha": 0,
+        "off_palette": 0,
+        "colors": 2,
+        "orphans": 4,
+        "l_corners": 4,
+        "outline_gaps": 0,
+        "bbox": [
+          0,
+          0,
+          16,
+          16
+        ]
+      }
+    ]
+  },
+  "pixelspec": {
+    "name": "arrows",
+    "schema": "codeart2d.pixelspec.v1",
+    "canvas": [
+      16,
+      16
+    ],
+    "anchor_px": null,
+    "outline": "solid",
+    "variants": {
+      "base": "base"
+    },
+    "frames": [
+      {
+        "index": 0,
+        "name": "arrow_left",
+        "file": "frames/arrow_left.png"
+      },
+      {
+        "index": 1,
+        "name": "arrow_down",
+        "file": "frames/arrow_down.png"
+      },
+      {
+        "index": 2,
+        "name": "arrow_up",
+        "file": "frames/arrow_up.png"
+      },
+      {
+        "index": 3,
+        "name": "arrow_right",
+        "file": "frames/arrow_right.png"
+      },
+      {
+        "index": 4,
+        "name": "target",
+        "file": "frames/target.png"
+      }
+    ],
+    "preview": {
+      "file": "preview-x4.png",
+      "scale": 4,
+      "layout": "rows are variants, columns are distinct frames"
+    }
+  }
+}

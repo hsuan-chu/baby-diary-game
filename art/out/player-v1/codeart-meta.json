@@ -1,0 +1,512 @@
+{
+  "schema": "codeart2d.codeart_meta.v1",
+  "art_source": "code",
+  "placeholder": false,
+  "disclosure": "code-drawn, no image model",
+  "generator": "render_pixelspec.py",
+  "spec_sha256": "0971991016e947f7534024615409203d0df1bad3a811149f795c7e58a4d1ccb7",
+  "renderer": {
+    "name": "codeart_core.render_pixelspec",
+    "version": "1.1"
+  },
+  "palette": {
+    "colors": {
+      "k": "#6a4a3a",
+      "s": "#fbdcc0",
+      "S": "#eab58e",
+      "h": "#9a6440",
+      "H": "#6f4630",
+      "e": "#4a3226",
+      "w": "#ffffff",
+      "b": "#f4a0a0",
+      "m": "#c0566e",
+      "c": "#8ec5e8",
+      "C": "#5f9cc8",
+      "p": "#f6b3c8",
+      "P": "#e0809e",
+      "n": "#a5805f",
+      "N": "#86644a",
+      "o": "#c0566e",
+      "O": "#8e3a4e",
+      "u": "#ffffff",
+      "U": "#e6dccf"
+    },
+    "variants": {}
+  },
+  "outputs": [
+    {
+      "path": "base/frames/boy_baby.png",
+      "sha256": "3d5e243ad48bd78c0a303f1d68b98d1c44fbb45506d91dffcf563d61974ba978",
+      "bytes": 425
+    },
+    {
+      "path": "base/frames/boy_toddler.png",
+      "sha256": "e00faf87bb8c5d174fefd3acec9901262320a2e1f403bcffc220184d41039104",
+      "bytes": 488
+    },
+    {
+      "path": "base/frames/boy_child.png",
+      "sha256": "0cc6c5e33b11a817312a3c968a7153f14c4a5d3a0b75e2f66ca143b84de89c8b",
+      "bytes": 474
+    },
+    {
+      "path": "base/frames/boy_teen.png",
+      "sha256": "3a2f0d637249bce1978be7e5816c7243ea07ad0938404c9a2ad6cdbdb8271a92",
+      "bytes": 477
+    },
+    {
+      "path": "base/frames/boy_adult.png",
+      "sha256": "c1d3a95bdead5a4f659a959452c2dd93e1edee9414c7f2d9490be8ba85ddbe95",
+      "bytes": 497
+    },
+    {
+      "path": "base/frames/girl_baby.png",
+      "sha256": "27c44297ab206d6374e7557b6dec69a6f0542f35a30f4cf3891cabc4504adc91",
+      "bytes": 502
+    },
+    {
+      "path": "base/frames/girl_toddler.png",
+      "sha256": "4e2fe3d090bc5bf735c586633c80159e38efb7205ade99d3a181cdfd61d32161",
+      "bytes": 485
+    },
+    {
+      "path": "base/frames/girl_child.png",
+      "sha256": "5764c555fcaab7895bfbbf17e02845573261b7a7c8afbc01c112d11d549bad94",
+      "bytes": 557
+    },
+    {
+      "path": "base/frames/girl_teen.png",
+      "sha256": "8b3f44592ba87c432c739b0c709bb75d2d26c036822e13be77dc8c0c35518e9f",
+      "bytes": 564
+    },
+    {
+      "path": "base/frames/girl_adult.png",
+      "sha256": "edd6659e340d594e9936671f33fc02f3fcd2c6c530b9eadbb001376059267748",
+      "bytes": 533
+    },
+    {
+      "path": "base/frames/boy_baby_cry.png",
+      "sha256": "e183c48cfcb13b931b686eb7a3444af7dea3ba0e94cf0766309ceafd5656391a",
+      "bytes": 433
+    },
+    {
+      "path": "base/frames/girl_baby_cry.png",
+      "sha256": "b3069c9c89a671f976acca494cb4c328f54a78a9b4752c89b236af1c7b1a7cac",
+      "bytes": 523
+    },
+    {
+      "path": "preview-x6.png",
+      "sha256": "bab009f17f6ac641750b23044f9109137b630a590380fe216eb105f387a1939b",
+      "bytes": 7846
+    }
+  ],
+  "qa": {
+    "status": "pass",
+    "method": "render_pixelspec.py: every published frame PNG is read back and measured with codeart_core.qa_pixels against the resolved palette of its variant (alpha census, exact palette lookup and, with an outline, 4-neighbour outline gaps and L-corners); each check is the worst frame against its gate in codeart_core.QA_PIXEL_GATES",
+    "notProven": [
+      "Readability, silhouette and appeal at game scale; check them on a review sheet (pixel_qa.py --review).",
+      "Motion, timing and spacing between frames; numbers do not judge animation quality.",
+      "That the art matches the brief and the intent of the spec."
+    ],
+    "checks": [
+      {
+        "id": "partial_alpha",
+        "status": "pass",
+        "value": 0,
+        "threshold": 0
+      },
+      {
+        "id": "off_palette",
+        "status": "pass",
+        "value": 0,
+        "threshold": 0
+      },
+      {
+        "id": "outline_gaps",
+        "status": "pass",
+        "value": 0,
+        "threshold": 0
+      },
+      {
+        "id": "l_corners",
+        "status": "pass",
+        "value": 8,
+        "threshold": 10
+      }
+    ],
+    "inputs": [
+      {
+        "path": "../../specs/player.pixelspec.json",
+        "sha256": "0971991016e947f7534024615409203d0df1bad3a811149f795c7e58a4d1ccb7",
+        "bytes": 25320
+      }
+    ],
+    "outputs": [
+      {
+        "path": "base/frames/boy_baby.png",
+        "sha256": "3d5e243ad48bd78c0a303f1d68b98d1c44fbb45506d91dffcf563d61974ba978",
+        "bytes": 425
+      },
+      {
+        "path": "base/frames/boy_toddler.png",
+        "sha256": "e00faf87bb8c5d174fefd3acec9901262320a2e1f403bcffc220184d41039104",
+        "bytes": 488
+      },
+      {
+        "path": "base/frames/boy_child.png",
+        "sha256": "0cc6c5e33b11a817312a3c968a7153f14c4a5d3a0b75e2f66ca143b84de89c8b",
+        "bytes": 474
+      },
+      {
+        "path": "base/frames/boy_teen.png",
+        "sha256": "3a2f0d637249bce1978be7e5816c7243ea07ad0938404c9a2ad6cdbdb8271a92",
+        "bytes": 477
+      },
+      {
+        "path": "base/frames/boy_adult.png",
+        "sha256": "c1d3a95bdead5a4f659a959452c2dd93e1edee9414c7f2d9490be8ba85ddbe95",
+        "bytes": 497
+      },
+      {
+        "path": "base/frames/girl_baby.png",
+        "sha256": "27c44297ab206d6374e7557b6dec69a6f0542f35a30f4cf3891cabc4504adc91",
+        "bytes": 502
+      },
+      {
+        "path": "base/frames/girl_toddler.png",
+        "sha256": "4e2fe3d090bc5bf735c586633c80159e38efb7205ade99d3a181cdfd61d32161",
+        "bytes": 485
+      },
+      {
+        "path": "base/frames/girl_child.png",
+        "sha256": "5764c555fcaab7895bfbbf17e02845573261b7a7c8afbc01c112d11d549bad94",
+        "bytes": 557
+      },
+      {
+        "path": "base/frames/girl_teen.png",
+        "sha256": "8b3f44592ba87c432c739b0c709bb75d2d26c036822e13be77dc8c0c35518e9f",
+        "bytes": 564
+      },
+      {
+        "path": "base/frames/girl_adult.png",
+        "sha256": "edd6659e340d594e9936671f33fc02f3fcd2c6c530b9eadbb001376059267748",
+        "bytes": 533
+      },
+      {
+        "path": "base/frames/boy_baby_cry.png",
+        "sha256": "e183c48cfcb13b931b686eb7a3444af7dea3ba0e94cf0766309ceafd5656391a",
+        "bytes": 433
+      },
+      {
+        "path": "base/frames/girl_baby_cry.png",
+        "sha256": "b3069c9c89a671f976acca494cb4c328f54a78a9b4752c89b236af1c7b1a7cac",
+        "bytes": 523
+      }
+    ],
+    "tool": {
+      "name": "render_pixelspec.py",
+      "version": "0.6.0"
+    },
+    "frames": [
+      {
+        "file": "base/frames/boy_baby.png",
+        "variant": "base",
+        "frame": "boy_baby",
+        "visible": 308,
+        "partial_alpha": 0,
+        "off_palette": 0,
+        "colors": 11,
+        "orphans": 13,
+        "l_corners": 8,
+        "outline_gaps": 0,
+        "bbox": [
+          7,
+          24,
+          25,
+          47
+        ]
+      },
+      {
+        "file": "base/frames/boy_toddler.png",
+        "variant": "base",
+        "frame": "boy_toddler",
+        "visible": 372,
+        "partial_alpha": 0,
+        "off_palette": 0,
+        "colors": 14,
+        "orphans": 15,
+        "l_corners": 0,
+        "outline_gaps": 0,
+        "bbox": [
+          7,
+          19,
+          25,
+          47
+        ]
+      },
+      {
+        "file": "base/frames/boy_child.png",
+        "variant": "base",
+        "frame": "boy_child",
+        "visible": 432,
+        "partial_alpha": 0,
+        "off_palette": 0,
+        "colors": 14,
+        "orphans": 15,
+        "l_corners": 0,
+        "outline_gaps": 0,
+        "bbox": [
+          8,
+          13,
+          24,
+          47
+        ]
+      },
+      {
+        "file": "base/frames/boy_teen.png",
+        "variant": "base",
+        "frame": "boy_teen",
+        "visible": 504,
+        "partial_alpha": 0,
+        "off_palette": 0,
+        "colors": 14,
+        "orphans": 15,
+        "l_corners": 0,
+        "outline_gaps": 0,
+        "bbox": [
+          8,
+          7,
+          24,
+          47
+        ]
+      },
+      {
+        "file": "base/frames/boy_adult.png",
+        "variant": "base",
+        "frame": "boy_adult",
+        "visible": 612,
+        "partial_alpha": 0,
+        "off_palette": 0,
+        "colors": 14,
+        "orphans": 15,
+        "l_corners": 0,
+        "outline_gaps": 0,
+        "bbox": [
+          7,
+          1,
+          25,
+          47
+        ]
+      },
+      {
+        "file": "base/frames/girl_baby.png",
+        "variant": "base",
+        "frame": "girl_baby",
+        "visible": 343,
+        "partial_alpha": 0,
+        "off_palette": 0,
+        "colors": 12,
+        "orphans": 8,
+        "l_corners": 6,
+        "outline_gaps": 0,
+        "bbox": [
+          7,
+          25,
+          25,
+          47
+        ]
+      },
+      {
+        "file": "base/frames/girl_toddler.png",
+        "variant": "base",
+        "frame": "girl_toddler",
+        "visible": 403,
+        "partial_alpha": 0,
+        "off_palette": 0,
+        "colors": 12,
+        "orphans": 10,
+        "l_corners": 0,
+        "outline_gaps": 0,
+        "bbox": [
+          7,
+          20,
+          25,
+          47
+        ]
+      },
+      {
+        "file": "base/frames/girl_child.png",
+        "variant": "base",
+        "frame": "girl_child",
+        "visible": 473,
+        "partial_alpha": 0,
+        "off_palette": 0,
+        "colors": 12,
+        "orphans": 13,
+        "l_corners": 0,
+        "outline_gaps": 0,
+        "bbox": [
+          7,
+          14,
+          25,
+          47
+        ]
+      },
+      {
+        "file": "base/frames/girl_teen.png",
+        "variant": "base",
+        "frame": "girl_teen",
+        "visible": 547,
+        "partial_alpha": 0,
+        "off_palette": 0,
+        "colors": 12,
+        "orphans": 10,
+        "l_corners": 0,
+        "outline_gaps": 0,
+        "bbox": [
+          7,
+          8,
+          25,
+          47
+        ]
+      },
+      {
+        "file": "base/frames/girl_adult.png",
+        "variant": "base",
+        "frame": "girl_adult",
+        "visible": 667,
+        "partial_alpha": 0,
+        "off_palette": 0,
+        "colors": 12,
+        "orphans": 13,
+        "l_corners": 2,
+        "outline_gaps": 0,
+        "bbox": [
+          7,
+          2,
+          25,
+          47
+        ]
+      },
+      {
+        "file": "base/frames/boy_baby_cry.png",
+        "variant": "base",
+        "frame": "boy_baby_cry",
+        "visible": 308,
+        "partial_alpha": 0,
+        "off_palette": 0,
+        "colors": 11,
+        "orphans": 19,
+        "l_corners": 8,
+        "outline_gaps": 0,
+        "bbox": [
+          7,
+          24,
+          25,
+          47
+        ]
+      },
+      {
+        "file": "base/frames/girl_baby_cry.png",
+        "variant": "base",
+        "frame": "girl_baby_cry",
+        "visible": 343,
+        "partial_alpha": 0,
+        "off_palette": 0,
+        "colors": 13,
+        "orphans": 14,
+        "l_corners": 6,
+        "outline_gaps": 0,
+        "bbox": [
+          7,
+          25,
+          25,
+          47
+        ]
+      }
+    ]
+  },
+  "pixelspec": {
+    "name": "player",
+    "schema": "codeart2d.pixelspec.v1",
+    "canvas": [
+      32,
+      48
+    ],
+    "anchor_px": [
+      16,
+      47
+    ],
+    "outline": "solid",
+    "variants": {
+      "base": "base"
+    },
+    "frames": [
+      {
+        "index": 0,
+        "name": "boy_baby",
+        "file": "frames/boy_baby.png"
+      },
+      {
+        "index": 1,
+        "name": "boy_toddler",
+        "file": "frames/boy_toddler.png"
+      },
+      {
+        "index": 2,
+        "name": "boy_child",
+        "file": "frames/boy_child.png"
+      },
+      {
+        "index": 3,
+        "name": "boy_teen",
+        "file": "frames/boy_teen.png"
+      },
+      {
+        "index": 4,
+        "name": "boy_adult",
+        "file": "frames/boy_adult.png"
+      },
+      {
+        "index": 5,
+        "name": "girl_baby",
+        "file": "frames/girl_baby.png"
+      },
+      {
+        "index": 6,
+        "name": "girl_toddler",
+        "file": "frames/girl_toddler.png"
+      },
+      {
+        "index": 7,
+        "name": "girl_child",
+        "file": "frames/girl_child.png"
+      },
+      {
+        "index": 8,
+        "name": "girl_teen",
+        "file": "frames/girl_teen.png"
+      },
+      {
+        "index": 9,
+        "name": "girl_adult",
+        "file": "frames/girl_adult.png"
+      },
+      {
+        "index": 10,
+        "name": "boy_baby_cry",
+        "file": "frames/boy_baby_cry.png"
+      },
+      {
+        "index": 11,
+        "name": "girl_baby_cry",
+        "file": "frames/girl_baby_cry.png"
+      }
+    ],
+    "preview": {
+      "file": "preview-x6.png",
+      "scale": 6,
+      "layout": "rows are variants, columns are distinct frames"
+    }
+  }
+}

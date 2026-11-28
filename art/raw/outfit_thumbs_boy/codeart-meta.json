@@ -1,0 +1,609 @@
+{
+  "schema": "codeart2d.codeart_meta.v1",
+  "art_source": "code",
+  "placeholder": false,
+  "disclosure": "code-drawn, no image model",
+  "generator": "render_pixelspec.py",
+  "spec_sha256": "0e3915a8ea90078b4fdccc50cbdc86c074326b82fee4f8d1f65bb8152b6e332c",
+  "renderer": {
+    "name": "codeart_core.render_pixelspec",
+    "version": "1.1"
+  },
+  "palette": {
+    "colors": {
+      "k": "#6a4a3a",
+      "c": "#fff1a8",
+      "C": "#ecd277",
+      "n": "#fff1a8",
+      "N": "#ecd277",
+      "a": "#fff1a8"
+    },
+    "variants": {
+      "baby_a": {
+        "c": "#fff1a8",
+        "C": "#ecd277",
+        "n": "#fff1a8",
+        "N": "#ecd277",
+        "a": "#fff1a8"
+      },
+      "baby_b": {
+        "c": "#c69c6d",
+        "C": "#a47a50",
+        "n": "#c69c6d",
+        "N": "#a47a50",
+        "a": "#c69c6d"
+      },
+      "age8": {
+        "c": "#fdfaf4",
+        "C": "#e6dccf",
+        "n": "#5f7fae",
+        "N": "#4a6690",
+        "a": "#c0566e"
+      },
+      "age10": {
+        "c": "#4caf7a",
+        "C": "#3a8f60",
+        "n": "#2f6e4c",
+        "N": "#245a3e",
+        "a": "#4caf7a"
+      },
+      "age12": {
+        "c": "#e9a23b",
+        "C": "#c98224",
+        "n": "#8a9fb8",
+        "N": "#6f849e",
+        "a": "#e9a23b"
+      },
+      "age14": {
+        "c": "#fdfaf4",
+        "C": "#e6dccf",
+        "n": "#3d5a80",
+        "N": "#2e476a",
+        "a": "#3d5a80"
+      },
+      "age16": {
+        "c": "#8e5bd1",
+        "C": "#6f42ad",
+        "n": "#4a4a5a",
+        "N": "#36364a",
+        "a": "#ffd34e"
+      },
+      "age18": {
+        "c": "#2f4858",
+        "C": "#22384a",
+        "n": "#4a5a68",
+        "N": "#384654",
+        "a": "#c0566e"
+      },
+      "age20": {
+        "c": "#3a3a4e",
+        "C": "#2b2b3a",
+        "n": "#3a3a4e",
+        "N": "#2b2b3a",
+        "a": "#c0566e"
+      },
+      "shop_sailor": {
+        "c": "#fdfaf4",
+        "C": "#e6dccf",
+        "n": "#4a7bd0",
+        "N": "#3a62aa",
+        "a": "#4a7bd0"
+      },
+      "shop_pajama": {
+        "c": "#7cc46b",
+        "C": "#5ea54e",
+        "n": "#7cc46b",
+        "N": "#5ea54e",
+        "a": "#7cc46b"
+      },
+      "shop_yukata": {
+        "c": "#5b6dbf",
+        "C": "#46559e",
+        "n": "#5b6dbf",
+        "N": "#46559e",
+        "a": "#f3d9b1"
+      },
+      "shop_special": {
+        "c": "#8a6a4f",
+        "C": "#6e523a",
+        "n": "#5a4a3a",
+        "N": "#463828",
+        "a": "#c0566e"
+      },
+      "formal": {
+        "c": "#4a3a5e",
+        "C": "#3a2c4a",
+        "n": "#4a3a5e",
+        "N": "#3a2c4a",
+        "a": "#ffd34e"
+      }
+    }
+  },
+  "outputs": [
+    {
+      "path": "baby_a/frames/outfit_thumbs_boy.png",
+      "sha256": "379f8b91afafed412fb1018a982f05f3ec817efb31a85148f69362c1041a4a52",
+      "bytes": 221
+    },
+    {
+      "path": "baby_b/frames/outfit_thumbs_boy.png",
+      "sha256": "a2f7b186138c74aa34444bb2aa8c8e1f799cd71cda5ec6ebfd292b9de46d70d2",
+      "bytes": 217
+    },
+    {
+      "path": "age8/frames/outfit_thumbs_boy.png",
+      "sha256": "5d87ad56767c0f0735bf7c06563e965de41a2e9c3b00dee04891ab38a65d32d3",
+      "bytes": 239
+    },
+    {
+      "path": "age10/frames/outfit_thumbs_boy.png",
+      "sha256": "b523642a7349fd96ba1e68d90399b423a62eb9c181f2857b24ffb65832177a5b",
+      "bytes": 239
+    },
+    {
+      "path": "age12/frames/outfit_thumbs_boy.png",
+      "sha256": "9861c6cadd763d85cfb279b15003f0b008364b35ba175acf63051091a6a02e06",
+      "bytes": 242
+    },
+    {
+      "path": "age14/frames/outfit_thumbs_boy.png",
+      "sha256": "c760edf5980c508a4799d0cd812a37bea3ebb8e4089c52c8654090a06f56c7ea",
+      "bytes": 241
+    },
+    {
+      "path": "age16/frames/outfit_thumbs_boy.png",
+      "sha256": "f10c61b0cc291ed2577ce9520340d7a31fe487426793722cf179beeb8bca3bf9",
+      "bytes": 242
+    },
+    {
+      "path": "age18/frames/outfit_thumbs_boy.png",
+      "sha256": "76a20cb1c7526a345f0d2afdc8c31bb974cef63b93a63fc715b1ab1f6090b904",
+      "bytes": 241
+    },
+    {
+      "path": "age20/frames/outfit_thumbs_boy.png",
+      "sha256": "4632e96f729c98adf50e54cfcdfe124edac39c1a1618eae09610a6221fea751f",
+      "bytes": 210
+    },
+    {
+      "path": "shop_sailor/frames/outfit_thumbs_boy.png",
+      "sha256": "c16aace165345ccc689991dfec1f1f069539807f2ddb8074c29e32e9ba8ae33a",
+      "bytes": 239
+    },
+    {
+      "path": "shop_pajama/frames/outfit_thumbs_boy.png",
+      "sha256": "2c122bf3bda4c1b636f3498cc79dcef1562c220097df98ca49c801db4b763559",
+      "bytes": 226
+    },
+    {
+      "path": "shop_yukata/frames/outfit_thumbs_boy.png",
+      "sha256": "b3c8fcc87c7bc512442cfe04c66f5d4afedc384f96359c947d5049500ff16f72",
+      "bytes": 220
+    },
+    {
+      "path": "shop_special/frames/outfit_thumbs_boy.png",
+      "sha256": "ea978e8f77673eaeaa31725aaa9b957546ded7cd0c87441549f73fda6b331fd6",
+      "bytes": 232
+    },
+    {
+      "path": "formal/frames/outfit_thumbs_boy.png",
+      "sha256": "9f2bad0bb72e84af36152b37d149ebf6190ca238ec2cf13d07daf3f6a5d1589f",
+      "bytes": 216
+    },
+    {
+      "path": "preview-x4.png",
+      "sha256": "c4fd9e894d068d45be92928386bc62f93156cf0a7f24479ae86003c9636f63d4",
+      "bytes": 3038
+    }
+  ],
+  "qa": {
+    "status": "pass",
+    "method": "render_pixelspec.py: every published frame PNG is read back and measured with codeart_core.qa_pixels against the resolved palette of its variant (alpha census, exact palette lookup and, with an outline, 4-neighbour outline gaps and L-corners); each check is the worst frame against its gate in codeart_core.QA_PIXEL_GATES",
+    "notProven": [
+      "Readability, silhouette and appeal at game scale; check them on a review sheet (pixel_qa.py --review).",
+      "Motion, timing and spacing between frames; numbers do not judge animation quality.",
+      "That the art matches the brief and the intent of the spec."
+    ],
+    "checks": [
+      {
+        "id": "partial_alpha",
+        "status": "pass",
+        "value": 0,
+        "threshold": 0
+      },
+      {
+        "id": "off_palette",
+        "status": "pass",
+        "value": 0,
+        "threshold": 0
+      },
+      {
+        "id": "outline_gaps",
+        "status": "pass",
+        "value": 0,
+        "threshold": 0
+      },
+      {
+        "id": "l_corners",
+        "status": "pass",
+        "value": 0,
+        "threshold": 10
+      }
+    ],
+    "inputs": [
+      {
+        "path": "../../specs/outfit_thumbs_boy.pixelspec.json",
+        "sha256": "0e3915a8ea90078b4fdccc50cbdc86c074326b82fee4f8d1f65bb8152b6e332c",
+        "bytes": 2433
+      }
+    ],
+    "outputs": [
+      {
+        "path": "baby_a/frames/outfit_thumbs_boy.png",
+        "sha256": "379f8b91afafed412fb1018a982f05f3ec817efb31a85148f69362c1041a4a52",
+        "bytes": 221
+      },
+      {
+        "path": "baby_b/frames/outfit_thumbs_boy.png",
+        "sha256": "a2f7b186138c74aa34444bb2aa8c8e1f799cd71cda5ec6ebfd292b9de46d70d2",
+        "bytes": 217
+      },
+      {
+        "path": "age8/frames/outfit_thumbs_boy.png",
+        "sha256": "5d87ad56767c0f0735bf7c06563e965de41a2e9c3b00dee04891ab38a65d32d3",
+        "bytes": 239
+      },
+      {
+        "path": "age10/frames/outfit_thumbs_boy.png",
+        "sha256": "b523642a7349fd96ba1e68d90399b423a62eb9c181f2857b24ffb65832177a5b",
+        "bytes": 239
+      },
+      {
+        "path": "age12/frames/outfit_thumbs_boy.png",
+        "sha256": "9861c6cadd763d85cfb279b15003f0b008364b35ba175acf63051091a6a02e06",
+        "bytes": 242
+      },
+      {
+        "path": "age14/frames/outfit_thumbs_boy.png",
+        "sha256": "c760edf5980c508a4799d0cd812a37bea3ebb8e4089c52c8654090a06f56c7ea",
+        "bytes": 241
+      },
+      {
+        "path": "age16/frames/outfit_thumbs_boy.png",
+        "sha256": "f10c61b0cc291ed2577ce9520340d7a31fe487426793722cf179beeb8bca3bf9",
+        "bytes": 242
+      },
+      {
+        "path": "age18/frames/outfit_thumbs_boy.png",
+        "sha256": "76a20cb1c7526a345f0d2afdc8c31bb974cef63b93a63fc715b1ab1f6090b904",
+        "bytes": 241
+      },
+      {
+        "path": "age20/frames/outfit_thumbs_boy.png",
+        "sha256": "4632e96f729c98adf50e54cfcdfe124edac39c1a1618eae09610a6221fea751f",
+        "bytes": 210
+      },
+      {
+        "path": "shop_sailor/frames/outfit_thumbs_boy.png",
+        "sha256": "c16aace165345ccc689991dfec1f1f069539807f2ddb8074c29e32e9ba8ae33a",
+        "bytes": 239
+      },
+      {
+        "path": "shop_pajama/frames/outfit_thumbs_boy.png",
+        "sha256": "2c122bf3bda4c1b636f3498cc79dcef1562c220097df98ca49c801db4b763559",
+        "bytes": 226
+      },
+      {
+        "path": "shop_yukata/frames/outfit_thumbs_boy.png",
+        "sha256": "b3c8fcc87c7bc512442cfe04c66f5d4afedc384f96359c947d5049500ff16f72",
+        "bytes": 220
+      },
+      {
+        "path": "shop_special/frames/outfit_thumbs_boy.png",
+        "sha256": "ea978e8f77673eaeaa31725aaa9b957546ded7cd0c87441549f73fda6b331fd6",
+        "bytes": 232
+      },
+      {
+        "path": "formal/frames/outfit_thumbs_boy.png",
+        "sha256": "9f2bad0bb72e84af36152b37d149ebf6190ca238ec2cf13d07daf3f6a5d1589f",
+        "bytes": 216
+      }
+    ],
+    "tool": {
+      "name": "render_pixelspec.py",
+      "version": "0.6.0"
+    },
+    "frames": [
+      {
+        "file": "baby_a/frames/outfit_thumbs_boy.png",
+        "variant": "baby_a",
+        "frame": "outfit_thumbs_boy",
+        "visible": 148,
+        "partial_alpha": 0,
+        "off_palette": 0,
+        "colors": 3,
+        "orphans": 8,
+        "l_corners": 0,
+        "outline_gaps": 0,
+        "bbox": [
+          0,
+          1,
+          16,
+          15
+        ]
+      },
+      {
+        "file": "baby_b/frames/outfit_thumbs_boy.png",
+        "variant": "baby_b",
+        "frame": "outfit_thumbs_boy",
+        "visible": 148,
+        "partial_alpha": 0,
+        "off_palette": 0,
+        "colors": 3,
+        "orphans": 8,
+        "l_corners": 0,
+        "outline_gaps": 0,
+        "bbox": [
+          0,
+          1,
+          16,
+          15
+        ]
+      },
+      {
+        "file": "age8/frames/outfit_thumbs_boy.png",
+        "variant": "age8",
+        "frame": "outfit_thumbs_boy",
+        "visible": 148,
+        "partial_alpha": 0,
+        "off_palette": 0,
+        "colors": 6,
+        "orphans": 8,
+        "l_corners": 0,
+        "outline_gaps": 0,
+        "bbox": [
+          0,
+          1,
+          16,
+          15
+        ]
+      },
+      {
+        "file": "age10/frames/outfit_thumbs_boy.png",
+        "variant": "age10",
+        "frame": "outfit_thumbs_boy",
+        "visible": 148,
+        "partial_alpha": 0,
+        "off_palette": 0,
+        "colors": 5,
+        "orphans": 8,
+        "l_corners": 0,
+        "outline_gaps": 0,
+        "bbox": [
+          0,
+          1,
+          16,
+          15
+        ]
+      },
+      {
+        "file": "age12/frames/outfit_thumbs_boy.png",
+        "variant": "age12",
+        "frame": "outfit_thumbs_boy",
+        "visible": 148,
+        "partial_alpha": 0,
+        "off_palette": 0,
+        "colors": 5,
+        "orphans": 8,
+        "l_corners": 0,
+        "outline_gaps": 0,
+        "bbox": [
+          0,
+          1,
+          16,
+          15
+        ]
+      },
+      {
+        "file": "age14/frames/outfit_thumbs_boy.png",
+        "variant": "age14",
+        "frame": "outfit_thumbs_boy",
+        "visible": 148,
+        "partial_alpha": 0,
+        "off_palette": 0,
+        "colors": 5,
+        "orphans": 8,
+        "l_corners": 0,
+        "outline_gaps": 0,
+        "bbox": [
+          0,
+          1,
+          16,
+          15
+        ]
+      },
+      {
+        "file": "age16/frames/outfit_thumbs_boy.png",
+        "variant": "age16",
+        "frame": "outfit_thumbs_boy",
+        "visible": 148,
+        "partial_alpha": 0,
+        "off_palette": 0,
+        "colors": 6,
+        "orphans": 8,
+        "l_corners": 0,
+        "outline_gaps": 0,
+        "bbox": [
+          0,
+          1,
+          16,
+          15
+        ]
+      },
+      {
+        "file": "age18/frames/outfit_thumbs_boy.png",
+        "variant": "age18",
+        "frame": "outfit_thumbs_boy",
+        "visible": 148,
+        "partial_alpha": 0,
+        "off_palette": 0,
+        "colors": 6,
+        "orphans": 8,
+        "l_corners": 0,
+        "outline_gaps": 0,
+        "bbox": [
+          0,
+          1,
+          16,
+          15
+        ]
+      },
+      {
+        "file": "age20/frames/outfit_thumbs_boy.png",
+        "variant": "age20",
+        "frame": "outfit_thumbs_boy",
+        "visible": 148,
+        "partial_alpha": 0,
+        "off_palette": 0,
+        "colors": 4,
+        "orphans": 8,
+        "l_corners": 0,
+        "outline_gaps": 0,
+        "bbox": [
+          0,
+          1,
+          16,
+          15
+        ]
+      },
+      {
+        "file": "shop_sailor/frames/outfit_thumbs_boy.png",
+        "variant": "shop_sailor",
+        "frame": "outfit_thumbs_boy",
+        "visible": 148,
+        "partial_alpha": 0,
+        "off_palette": 0,
+        "colors": 5,
+        "orphans": 8,
+        "l_corners": 0,
+        "outline_gaps": 0,
+        "bbox": [
+          0,
+          1,
+          16,
+          15
+        ]
+      },
+      {
+        "file": "shop_pajama/frames/outfit_thumbs_boy.png",
+        "variant": "shop_pajama",
+        "frame": "outfit_thumbs_boy",
+        "visible": 148,
+        "partial_alpha": 0,
+        "off_palette": 0,
+        "colors": 3,
+        "orphans": 8,
+        "l_corners": 0,
+        "outline_gaps": 0,
+        "bbox": [
+          0,
+          1,
+          16,
+          15
+        ]
+      },
+      {
+        "file": "shop_yukata/frames/outfit_thumbs_boy.png",
+        "variant": "shop_yukata",
+        "frame": "outfit_thumbs_boy",
+        "visible": 148,
+        "partial_alpha": 0,
+        "off_palette": 0,
+        "colors": 4,
+        "orphans": 8,
+        "l_corners": 0,
+        "outline_gaps": 0,
+        "bbox": [
+          0,
+          1,
+          16,
+          15
+        ]
+      },
+      {
+        "file": "shop_special/frames/outfit_thumbs_boy.png",
+        "variant": "shop_special",
+        "frame": "outfit_thumbs_boy",
+        "visible": 148,
+        "partial_alpha": 0,
+        "off_palette": 0,
+        "colors": 6,
+        "orphans": 8,
+        "l_corners": 0,
+        "outline_gaps": 0,
+        "bbox": [
+          0,
+          1,
+          16,
+          15
+        ]
+      },
+      {
+        "file": "formal/frames/outfit_thumbs_boy.png",
+        "variant": "formal",
+        "frame": "outfit_thumbs_boy",
+        "visible": 148,
+        "partial_alpha": 0,
+        "off_palette": 0,
+        "colors": 4,
+        "orphans": 8,
+        "l_corners": 0,
+        "outline_gaps": 0,
+        "bbox": [
+          0,
+          1,
+          16,
+          15
+        ]
+      }
+    ]
+  },
+  "pixelspec": {
+    "name": "outfit_thumbs_boy",
+    "schema": "codeart2d.pixelspec.v1",
+    "canvas": [
+      16,
+      16
+    ],
+    "anchor_px": null,
+    "outline": "solid",
+    "variants": {
+      "baby_a": "baby_a",
+      "baby_b": "baby_b",
+      "age8": "age8",
+      "age10": "age10",
+      "age12": "age12",
+      "age14": "age14",
+      "age16": "age16",
+      "age18": "age18",
+      "age20": "age20",
+      "shop_sailor": "shop_sailor",
+      "shop_pajama": "shop_pajama",
+      "shop_yukata": "shop_yukata",
+      "shop_special": "shop_special",
+      "formal": "formal"
+    },
+    "frames": [
+      {
+        "index": null,
+        "name": null,
+        "file": "frames/outfit_thumbs_boy.png"
+      }
+    ],
+    "preview": {
+      "file": "preview-x4.png",
+      "scale": 4,
+      "layout": "rows are variants, columns are distinct frames"
+    }
+  }
+}

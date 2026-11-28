@@ -1,0 +1,448 @@
+{
+  "schema": "codeart2d.codeart_meta.v1",
+  "art_source": "code",
+  "placeholder": false,
+  "disclosure": "code-drawn, no image model",
+  "generator": "render_pixelspec.py",
+  "spec_sha256": "c409ba3cd77ebe451281ed16169911274dbbc9baf3564720008533bc1a55be83",
+  "renderer": {
+    "name": "codeart_core.render_pixelspec",
+    "version": "1.1"
+  },
+  "palette": {
+    "colors": {
+      "k": "#6a4a3a",
+      "w": "#ffffff",
+      "W": "#e6dccf",
+      "e": "#4a3226",
+      "r": "#c0566e",
+      "R": "#8e3a4e",
+      "p": "#f28fad",
+      "P": "#e0607e",
+      "y": "#ffd34e",
+      "Y": "#e2a86b",
+      "o": "#ffa630",
+      "O": "#e07f1a",
+      "g": "#8fbf7a",
+      "G": "#5ea54e",
+      "b": "#8ec5e8",
+      "B": "#5f9cc8",
+      "t": "#f3d9b1",
+      "T": "#e2a86b",
+      "c": "#a5805f",
+      "C": "#6f4630",
+      "s": "#b5a79a",
+      "S": "#8a7e74",
+      "a": "#e94b4b",
+      "A": "#b8333b"
+    },
+    "variants": {}
+  },
+  "outputs": [
+    {
+      "path": "base/frames/ic_bottle.png",
+      "sha256": "249136787e8dc5b639c89ce8050878fad8eaa76b4d0ba0fc126b96609dace60e",
+      "bytes": 206
+    },
+    {
+      "path": "base/frames/ic_sandwich.png",
+      "sha256": "d509def1bb2ae9e56d4d07e1d83086fff0d5c1e8863f4f9c4a5a482cf6891ade",
+      "bytes": 205
+    },
+    {
+      "path": "base/frames/ic_shirt.png",
+      "sha256": "3648b01291802356de75a437ed8a498992f90c6ba3f4b900c72798abf0770f43",
+      "bytes": 218
+    },
+    {
+      "path": "base/frames/ic_star.png",
+      "sha256": "b91444d12dc83955c9e34954ed441ad482bc0767e8eb97570839cd6feb8b9ddc",
+      "bytes": 258
+    },
+    {
+      "path": "base/frames/ic_diaper.png",
+      "sha256": "ac88f1ecd735120067e0870c4acaec36994f682cca8513082b28fc03201731fd",
+      "bytes": 185
+    },
+    {
+      "path": "base/frames/ic_coin.png",
+      "sha256": "f1fc63dc958e3c4e1e8669f3457bb6c487ed9ce156f818681782fd620ff97a6a",
+      "bytes": 236
+    },
+    {
+      "path": "base/frames/ic_heart.png",
+      "sha256": "248ed7409266c48e4913dbc092e466866537b5e45cdcc468e396b1059f378310",
+      "bytes": 240
+    },
+    {
+      "path": "base/frames/ic_lock.png",
+      "sha256": "be8da37dc05a2fd98ec5af9e5095118094dd30d863aa5adb923173d43b2c9048",
+      "bytes": 205
+    },
+    {
+      "path": "base/frames/ic_check.png",
+      "sha256": "8b1fe16d0051a6d14aff1deab8335c78467cbd27a00a0df4818f71adafb863bc",
+      "bytes": 180
+    },
+    {
+      "path": "base/frames/ic_home.png",
+      "sha256": "ad45ba26336e803ed364fbade143e9dcb4ba817a774f67a03965686438d78449",
+      "bytes": 223
+    },
+    {
+      "path": "preview-x4.png",
+      "sha256": "f222e48891a690bb12c5eb64885a9110a20523496b305aff698fb76b6040eded",
+      "bytes": 1728
+    }
+  ],
+  "qa": {
+    "status": "pass",
+    "method": "render_pixelspec.py: every published frame PNG is read back and measured with codeart_core.qa_pixels against the resolved palette of its variant (alpha census, exact palette lookup and, with an outline, 4-neighbour outline gaps and L-corners); each check is the worst frame against its gate in codeart_core.QA_PIXEL_GATES",
+    "notProven": [
+      "Readability, silhouette and appeal at game scale; check them on a review sheet (pixel_qa.py --review).",
+      "Motion, timing and spacing between frames; numbers do not judge animation quality.",
+      "That the art matches the brief and the intent of the spec."
+    ],
+    "checks": [
+      {
+        "id": "partial_alpha",
+        "status": "pass",
+        "value": 0,
+        "threshold": 0
+      },
+      {
+        "id": "off_palette",
+        "status": "pass",
+        "value": 0,
+        "threshold": 0
+      },
+      {
+        "id": "outline_gaps",
+        "status": "pass",
+        "value": 0,
+        "threshold": 0
+      },
+      {
+        "id": "l_corners",
+        "status": "pass",
+        "value": 2,
+        "threshold": 10
+      }
+    ],
+    "inputs": [
+      {
+        "path": "../../specs/icons.pixelspec.json",
+        "sha256": "c409ba3cd77ebe451281ed16169911274dbbc9baf3564720008533bc1a55be83",
+        "bytes": 5101
+      }
+    ],
+    "outputs": [
+      {
+        "path": "base/frames/ic_bottle.png",
+        "sha256": "249136787e8dc5b639c89ce8050878fad8eaa76b4d0ba0fc126b96609dace60e",
+        "bytes": 206
+      },
+      {
+        "path": "base/frames/ic_sandwich.png",
+        "sha256": "d509def1bb2ae9e56d4d07e1d83086fff0d5c1e8863f4f9c4a5a482cf6891ade",
+        "bytes": 205
+      },
+      {
+        "path": "base/frames/ic_shirt.png",
+        "sha256": "3648b01291802356de75a437ed8a498992f90c6ba3f4b900c72798abf0770f43",
+        "bytes": 218
+      },
+      {
+        "path": "base/frames/ic_star.png",
+        "sha256": "b91444d12dc83955c9e34954ed441ad482bc0767e8eb97570839cd6feb8b9ddc",
+        "bytes": 258
+      },
+      {
+        "path": "base/frames/ic_diaper.png",
+        "sha256": "ac88f1ecd735120067e0870c4acaec36994f682cca8513082b28fc03201731fd",
+        "bytes": 185
+      },
+      {
+        "path": "base/frames/ic_coin.png",
+        "sha256": "f1fc63dc958e3c4e1e8669f3457bb6c487ed9ce156f818681782fd620ff97a6a",
+        "bytes": 236
+      },
+      {
+        "path": "base/frames/ic_heart.png",
+        "sha256": "248ed7409266c48e4913dbc092e466866537b5e45cdcc468e396b1059f378310",
+        "bytes": 240
+      },
+      {
+        "path": "base/frames/ic_lock.png",
+        "sha256": "be8da37dc05a2fd98ec5af9e5095118094dd30d863aa5adb923173d43b2c9048",
+        "bytes": 205
+      },
+      {
+        "path": "base/frames/ic_check.png",
+        "sha256": "8b1fe16d0051a6d14aff1deab8335c78467cbd27a00a0df4818f71adafb863bc",
+        "bytes": 180
+      },
+      {
+        "path": "base/frames/ic_home.png",
+        "sha256": "ad45ba26336e803ed364fbade143e9dcb4ba817a774f67a03965686438d78449",
+        "bytes": 223
+      }
+    ],
+    "tool": {
+      "name": "render_pixelspec.py",
+      "version": "0.6.0"
+    },
+    "frames": [
+      {
+        "file": "base/frames/ic_bottle.png",
+        "variant": "base",
+        "frame": "ic_bottle",
+        "visible": 128,
+        "partial_alpha": 0,
+        "off_palette": 0,
+        "colors": 9,
+        "orphans": 5,
+        "l_corners": 0,
+        "outline_gaps": 0,
+        "bbox": [
+          3,
+          0,
+          13,
+          16
+        ]
+      },
+      {
+        "file": "base/frames/ic_sandwich.png",
+        "variant": "base",
+        "frame": "ic_sandwich",
+        "visible": 124,
+        "partial_alpha": 0,
+        "off_palette": 0,
+        "colors": 7,
+        "orphans": 10,
+        "l_corners": 0,
+        "outline_gaps": 0,
+        "bbox": [
+          1,
+          1,
+          15,
+          13
+        ]
+      },
+      {
+        "file": "base/frames/ic_shirt.png",
+        "variant": "base",
+        "frame": "ic_shirt",
+        "visible": 140,
+        "partial_alpha": 0,
+        "off_palette": 0,
+        "colors": 4,
+        "orphans": 6,
+        "l_corners": 0,
+        "outline_gaps": 0,
+        "bbox": [
+          0,
+          1,
+          16,
+          14
+        ]
+      },
+      {
+        "file": "base/frames/ic_star.png",
+        "variant": "base",
+        "frame": "ic_star",
+        "visible": 140,
+        "partial_alpha": 0,
+        "off_palette": 0,
+        "colors": 4,
+        "orphans": 12,
+        "l_corners": 2,
+        "outline_gaps": 0,
+        "bbox": [
+          0,
+          0,
+          16,
+          15
+        ]
+      },
+      {
+        "file": "base/frames/ic_diaper.png",
+        "variant": "base",
+        "frame": "ic_diaper",
+        "visible": 128,
+        "partial_alpha": 0,
+        "off_palette": 0,
+        "colors": 6,
+        "orphans": 13,
+        "l_corners": 0,
+        "outline_gaps": 0,
+        "bbox": [
+          0,
+          2,
+          16,
+          14
+        ]
+      },
+      {
+        "file": "base/frames/ic_coin.png",
+        "variant": "base",
+        "frame": "ic_coin",
+        "visible": 208,
+        "partial_alpha": 0,
+        "off_palette": 0,
+        "colors": 4,
+        "orphans": 12,
+        "l_corners": 0,
+        "outline_gaps": 0,
+        "bbox": [
+          0,
+          0,
+          16,
+          16
+        ]
+      },
+      {
+        "file": "base/frames/ic_heart.png",
+        "variant": "base",
+        "frame": "ic_heart",
+        "visible": 150,
+        "partial_alpha": 0,
+        "off_palette": 0,
+        "colors": 4,
+        "orphans": 21,
+        "l_corners": 0,
+        "outline_gaps": 0,
+        "bbox": [
+          0,
+          1,
+          16,
+          15
+        ]
+      },
+      {
+        "file": "base/frames/ic_lock.png",
+        "variant": "base",
+        "frame": "ic_lock",
+        "visible": 133,
+        "partial_alpha": 0,
+        "off_palette": 0,
+        "colors": 6,
+        "orphans": 4,
+        "l_corners": 2,
+        "outline_gaps": 0,
+        "bbox": [
+          2,
+          1,
+          14,
+          14
+        ]
+      },
+      {
+        "file": "base/frames/ic_check.png",
+        "variant": "base",
+        "frame": "ic_check",
+        "visible": 62,
+        "partial_alpha": 0,
+        "off_palette": 0,
+        "colors": 3,
+        "orphans": 24,
+        "l_corners": 0,
+        "outline_gaps": 0,
+        "bbox": [
+          1,
+          2,
+          15,
+          13
+        ]
+      },
+      {
+        "file": "base/frames/ic_home.png",
+        "variant": "base",
+        "frame": "ic_home",
+        "visible": 138,
+        "partial_alpha": 0,
+        "off_palette": 0,
+        "colors": 7,
+        "orphans": 17,
+        "l_corners": 0,
+        "outline_gaps": 0,
+        "bbox": [
+          1,
+          0,
+          15,
+          14
+        ]
+      }
+    ]
+  },
+  "pixelspec": {
+    "name": "icons",
+    "schema": "codeart2d.pixelspec.v1",
+    "canvas": [
+      16,
+      16
+    ],
+    "anchor_px": null,
+    "outline": "solid",
+    "variants": {
+      "base": "base"
+    },
+    "frames": [
+      {
+        "index": 0,
+        "name": "ic_bottle",
+        "file": "frames/ic_bottle.png"
+      },
+      {
+        "index": 1,
+        "name": "ic_sandwich",
+        "file": "frames/ic_sandwich.png"
+      },
+      {
+        "index": 2,
+        "name": "ic_shirt",
+        "file": "frames/ic_shirt.png"
+      },
+      {
+        "index": 3,
+        "name": "ic_star",
+        "file": "frames/ic_star.png"
+      },
+      {
+        "index": 4,
+        "name": "ic_diaper",
+        "file": "frames/ic_diaper.png"
+      },
+      {
+        "index": 5,
+        "name": "ic_coin",
+        "file": "frames/ic_coin.png"
+      },
+      {
+        "index": 6,
+        "name": "ic_heart",
+        "file": "frames/ic_heart.png"
+      },
+      {
+        "index": 7,
+        "name": "ic_lock",
+        "file": "frames/ic_lock.png"
+      },
+      {
+        "index": 8,
+        "name": "ic_check",
+        "file": "frames/ic_check.png"
+      },
+      {
+        "index": 9,
+        "name": "ic_home",
+        "file": "frames/ic_home.png"
+      }
+    ],
+    "preview": {
+      "file": "preview-x4.png",
+      "scale": 4,
+      "layout": "rows are variants, columns are distinct frames"
+    }
+  }
+}

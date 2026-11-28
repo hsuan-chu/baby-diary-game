@@ -1,0 +1,54 @@
+{
+ "schema": "codeart2d.pixelspec.v1",
+ "name": "marker",
+ "canvas": [
+  8,
+  7
+ ],
+ "palette": {
+  "k": "#6a4a3a",
+  "w": "#ffffff",
+  "W": "#e6dccf",
+  "e": "#4a3226",
+  "r": "#c0566e",
+  "R": "#8e3a4e",
+  "p": "#f28fad",
+  "P": "#e0607e",
+  "y": "#ffd34e",
+  "Y": "#e2a86b",
+  "o": "#ffa630",
+  "O": "#e07f1a",
+  "g": "#8fbf7a",
+  "G": "#5ea54e",
+  "b": "#8ec5e8",
+  "B": "#5f9cc8",
+  "t": "#f3d9b1",
+  "T": "#e2a86b",
+  "c": "#a5805f",
+  "C": "#6f4630",
+  "s": "#b5a79a",
+  "S": "#8a7e74",
+  "a": "#e94b4b",
+  "A": "#b8333b"
+ },
+ "outline": {
+  "mode": "solid",
+  "color": "k"
+ },
+ "layers": [
+  {
+   "name": "art",
+   "origin": [
+    1,
+    1
+   ],
+   "rows": [
+    ".pp.pp",
+    "pwpppP",
+    "ppppPP",
+    ".ppPP.",
+    "..PP.."
+   ]
+  }
+ ]
+}

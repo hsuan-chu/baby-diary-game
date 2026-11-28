@@ -1,0 +1,401 @@
+{
+  "project": "寶寶成長日記",
+  "artSource": "code-drawn, no image model",
+  "renderer": ".claude/skills/codeart2d/scripts/render_pixelspec.py --strict-qc",
+  "qa": ".claude/skills/codeart2d/scripts/pixel_qa.py",
+  "pixelScale": 3,
+  "palette": "ART_BIBLE.md §2（≤32 色，外框 #6a4a3a）",
+  "codeDrawnInGame": [
+    "UI 面板、按鈕外框（Phaser Graphics，色盤顏色）",
+    "心情條、計時條",
+    "特效見 STEP 09 config/vfx-generation.json"
+  ],
+  "assets": [
+    {
+      "id": "player_boy",
+      "category": "player",
+      "description": "男主角 5 年齡階段（嬰兒、幼兒、兒童、少年、成人）主畫面動作",
+      "generator": "codeart2d render_pixelspec（程式繪製，無圖片模型）",
+      "prompt": "art/specs/player.pixelspec.json 延伸：boy 5 階段；待機、哭鬧、吃東西",
+      "references": [
+        "references/player_master.png",
+        "ART_BIBLE.md"
+      ],
+      "sourceWidth": 32,
+      "sourceHeight": 48,
+      "displayWidth": 96,
+      "displayHeight": 144,
+      "transparent": true,
+      "direction": "front",
+      "output": "game/public/assets/sprites/player_boy_<outfit>.png",
+      "priority": "P0",
+      "status": "done",
+      "animations": {
+        "idle": "2 格 @2fps 呼吸起伏",
+        "cry": "2 格淚眼＋身體抖動",
+        "eat": "2 格張嘴"
+      }
+    },
+    {
+      "id": "player_boy_walk",
+      "category": "player",
+      "description": "男主角少年、成人走路（舞會、逛街；活動 15 歲才解鎖，嬰幼兒不需要）",
+      "generator": "codeart2d render_pixelspec（程式繪製，無圖片模型）",
+      "prompt": "同上 spec；boy 少年、成人；上下左右各 4 格，左＝右 flip_x",
+      "references": [
+        "references/player_master.png",
+        "ART_BIBLE.md"
+      ],
+      "sourceWidth": 32,
+      "sourceHeight": 48,
+      "displayWidth": 96,
+      "displayHeight": 144,
+      "transparent": true,
+      "direction": "4 方向",
+      "output": "game/public/assets/sprites/player_boy/",
+      "priority": "P1",
+      "status": "done",
+      "animations": {
+        "walk_down/up/left/right": "4 格 @8fps"
+      }
+    },
+    {
+      "id": "player_girl",
+      "category": "player",
+      "description": "女主角 5 年齡階段（嬰兒、幼兒、兒童、少年、成人）主畫面動作",
+      "generator": "codeart2d render_pixelspec（程式繪製，無圖片模型）",
+      "prompt": "art/specs/player.pixelspec.json 延伸：girl 5 階段；待機、哭鬧、吃東西",
+      "references": [
+        "references/player_master.png",
+        "ART_BIBLE.md"
+      ],
+      "sourceWidth": 32,
+      "sourceHeight": 48,
+      "displayWidth": 96,
+      "displayHeight": 144,
+      "transparent": true,
+      "direction": "front",
+      "output": "game/public/assets/sprites/player_girl_<outfit>.png",
+      "priority": "P0",
+      "status": "done",
+      "animations": {
+        "idle": "2 格 @2fps 呼吸起伏",
+        "cry": "2 格淚眼＋身體抖動",
+        "eat": "2 格張嘴"
+      }
+    },
+    {
+      "id": "player_girl_walk",
+      "category": "player",
+      "description": "女主角少年、成人走路（舞會、逛街；活動 15 歲才解鎖，嬰幼兒不需要）",
+      "generator": "codeart2d render_pixelspec（程式繪製，無圖片模型）",
+      "prompt": "同上 spec；girl 少年、成人；上下左右各 4 格，左＝右 flip_x",
+      "references": [
+        "references/player_master.png",
+        "ART_BIBLE.md"
+      ],
+      "sourceWidth": 32,
+      "sourceHeight": 48,
+      "displayWidth": 96,
+      "displayHeight": 144,
+      "transparent": true,
+      "direction": "4 方向",
+      "output": "game/public/assets/sprites/player_girl/",
+      "priority": "P1",
+      "status": "done",
+      "animations": {
+        "walk_down/up/left/right": "4 格 @8fps"
+      }
+    },
+    {
+      "id": "outfits",
+      "category": "player",
+      "description": "服裝：以 PixelSpec 調色盤 variants 換衣服顏色，必要時加小配件圖層",
+      "generator": "codeart2d render_pixelspec（程式繪製，無圖片模型）",
+      "prompt": "baby_a 淺藍連身衣、baby_b 粉黃連身衣；8 歲小學制服、10 歲運動服、12 歲休閒套裝、14 歲國中制服、16 歲街頭潮服、18 歲高中制服、20 歲成年禮西裝／洋裝；商店：水手服、睡衣、浴衣、特別裝（男偵探／女偶像）；舞會禮服（男西裝、女禮服）",
+      "references": [
+        "references/player_master.png",
+        "ART_BIBLE.md"
+      ],
+      "sourceWidth": 32,
+      "sourceHeight": 48,
+      "displayWidth": 96,
+      "displayHeight": 144,
+      "transparent": true,
+      "direction": "front＋4 方向",
+      "output": "game/public/assets/sprites/player_*/",
+      "priority": "P0（年齡服裝）／P1（商店、禮服）",
+      "status": "done"
+    },
+    {
+      "id": "npc_friends",
+      "category": "npc",
+      "description": "野餐朋友 3 人：少年體型，金／黑／紅棕髮，各自衣服顏色；待機、開心",
+      "generator": "codeart2d render_pixelspec（程式繪製，無圖片模型）",
+      "prompt": "art/specs/npc.pixelspec.json；沿用主角身體模板、不同髮型與髮色",
+      "references": [
+        "references/player_master.png",
+        "ART_BIBLE.md"
+      ],
+      "sourceWidth": 32,
+      "sourceHeight": 48,
+      "displayWidth": 96,
+      "displayHeight": 144,
+      "transparent": true,
+      "direction": "front",
+      "output": "game/public/assets/sprites/npc/",
+      "priority": "P1",
+      "status": "done",
+      "animations": {
+        "idle": "2 格",
+        "happy": "2 格（吃到想要的食物）"
+      }
+    },
+    {
+      "id": "npc_guests",
+      "category": "npc",
+      "description": "舞會賓客 4 人（莉莉、阿哲、小凱、小晴）：成人體型正式服裝，髮色各不相同",
+      "generator": "codeart2d render_pixelspec（程式繪製，無圖片模型）",
+      "prompt": "art/specs/npc.pixelspec.json；男西裝／女禮服，配色取玫瑰紅、金、葉綠、藍",
+      "references": [
+        "references/player_master.png",
+        "ART_BIBLE.md"
+      ],
+      "sourceWidth": 32,
+      "sourceHeight": 48,
+      "displayWidth": 96,
+      "displayHeight": 144,
+      "transparent": true,
+      "direction": "front",
+      "output": "game/public/assets/sprites/npc/",
+      "priority": "P1",
+      "status": "done",
+      "animations": {
+        "idle": "2 格"
+      }
+    },
+    {
+      "id": "bg_home",
+      "category": "background",
+      "description": "家：奶油色牆、窗戶、木地板、地毯、書櫃；中央留主角站位，左側留按鈕欄，右上留雲朵位置",
+      "generator": "codeart2d render_pixelspec（程式繪製，無圖片模型）",
+      "prompt": "art/specs/gen_bg.py 產生 segments 形式 PixelSpec（bg_home）",
+      "references": [
+        "references/player_master.png",
+        "ART_BIBLE.md"
+      ],
+      "sourceWidth": 320,
+      "sourceHeight": 180,
+      "displayWidth": 960,
+      "displayHeight": 540,
+      "transparent": false,
+      "direction": "正面略俯視",
+      "output": "game/public/assets/backgrounds/bg_home.png",
+      "priority": "P0",
+      "status": "done"
+    },
+    {
+      "id": "bg_picnic",
+      "category": "background",
+      "description": "野餐：草地、紅白格子野餐墊、外圍樹木；野餐墊上留食物與 3 位朋友站位",
+      "generator": "codeart2d render_pixelspec（程式繪製，無圖片模型）",
+      "prompt": "art/specs/gen_bg.py 產生 segments 形式 PixelSpec（bg_picnic）",
+      "references": [
+        "references/player_master.png",
+        "ART_BIBLE.md"
+      ],
+      "sourceWidth": 320,
+      "sourceHeight": 180,
+      "displayWidth": 960,
+      "displayHeight": 540,
+      "transparent": false,
+      "direction": "正面略俯視",
+      "output": "game/public/assets/backgrounds/bg_picnic.png",
+      "priority": "P1",
+      "status": "done"
+    },
+    {
+      "id": "bg_ball",
+      "category": "background",
+      "description": "舞會：深玫瑰紅牆、金色吊燈、拼花地板；可走動區域在地板範圍",
+      "generator": "codeart2d render_pixelspec（程式繪製，無圖片模型）",
+      "prompt": "art/specs/gen_bg.py 產生 segments 形式 PixelSpec（bg_ball）",
+      "references": [
+        "references/player_master.png",
+        "ART_BIBLE.md"
+      ],
+      "sourceWidth": 320,
+      "sourceHeight": 180,
+      "displayWidth": 960,
+      "displayHeight": 540,
+      "transparent": false,
+      "direction": "正面略俯視",
+      "output": "game/public/assets/backgrounds/bg_ball.png",
+      "priority": "P1",
+      "status": "done"
+    },
+    {
+      "id": "bg_shop",
+      "category": "background",
+      "description": "逛街：磚紅街道；左衣服店（粉色遮陽棚）、右食物店（黃色遮陽棚），店門口為互動點",
+      "generator": "codeart2d render_pixelspec（程式繪製，無圖片模型）",
+      "prompt": "art/specs/gen_bg.py 產生 segments 形式 PixelSpec（bg_shop）",
+      "references": [
+        "references/player_master.png",
+        "ART_BIBLE.md"
+      ],
+      "sourceWidth": 320,
+      "sourceHeight": 180,
+      "displayWidth": 960,
+      "displayHeight": 540,
+      "transparent": false,
+      "direction": "正面略俯視",
+      "output": "game/public/assets/backgrounds/bg_shop.png",
+      "priority": "P1",
+      "status": "done"
+    },
+    {
+      "id": "bg_title",
+      "category": "background",
+      "description": "標題：家的背景加窗外天空與花邊，留中央標題與選性別區",
+      "generator": "codeart2d render_pixelspec（程式繪製，無圖片模型）",
+      "prompt": "art/specs/gen_bg.py 產生 segments 形式 PixelSpec（bg_title）",
+      "references": [
+        "references/player_master.png",
+        "ART_BIBLE.md"
+      ],
+      "sourceWidth": 320,
+      "sourceHeight": 180,
+      "displayWidth": 960,
+      "displayHeight": 540,
+      "transparent": false,
+      "direction": "正面略俯視",
+      "output": "game/public/assets/backgrounds/bg_title.png",
+      "priority": "P2",
+      "status": "done"
+    },
+    {
+      "id": "ui_icons",
+      "category": "ui",
+      "description": "按鈕與狀態圖示：ic_bottle（奶瓶（5 歲前吃東西））、ic_sandwich（三明治（5 歲後吃東西））、ic_shirt（衣服按鈕）、ic_star（活動按鈕）、ic_diaper（尿布）、ic_coin（金幣）、ic_heart（心情愛心）、ic_lock（鎖頭）、ic_check（打勾）、ic_home（回家）",
+      "generator": "codeart2d render_pixelspec（程式繪製，無圖片模型）",
+      "prompt": "art/specs/icons.pixelspec.json；每個圖示一個 frame",
+      "references": [
+        "references/player_master.png",
+        "ART_BIBLE.md"
+      ],
+      "sourceWidth": 16,
+      "sourceHeight": 16,
+      "displayWidth": 48,
+      "displayHeight": 48,
+      "transparent": true,
+      "direction": "front",
+      "output": "game/public/assets/ui/icons.png",
+      "priority": "P0",
+      "status": "done"
+    },
+    {
+      "id": "food_items",
+      "category": "prop",
+      "description": "食物 6 種：蘋果、飯糰、蛋糕、甜甜圈、果汁、布丁（野餐、食物店、吃東西欄位共用）",
+      "generator": "codeart2d render_pixelspec（程式繪製，無圖片模型）",
+      "prompt": "art/specs/foods.pixelspec.json",
+      "references": [
+        "references/player_master.png",
+        "ART_BIBLE.md"
+      ],
+      "sourceWidth": 16,
+      "sourceHeight": 16,
+      "displayWidth": 48,
+      "displayHeight": 48,
+      "transparent": true,
+      "direction": "front",
+      "output": "game/public/assets/items/foods.png",
+      "priority": "P0",
+      "status": "done"
+    },
+    {
+      "id": "outfit_icons",
+      "category": "ui",
+      "description": "衣櫃與服裝店格子內的衣服縮圖（依服裝 variants 換色）",
+      "generator": "codeart2d render_pixelspec（程式繪製，無圖片模型）",
+      "prompt": "art/specs/icons.pixelspec.json shirt/dress 兩種外形",
+      "references": [
+        "references/player_master.png",
+        "ART_BIBLE.md"
+      ],
+      "sourceWidth": 16,
+      "sourceHeight": 16,
+      "displayWidth": 48,
+      "displayHeight": 48,
+      "transparent": true,
+      "direction": "front",
+      "output": "game/public/assets/ui/outfits.png",
+      "priority": "P1",
+      "status": "done"
+    },
+    {
+      "id": "cry_cloud",
+      "category": "ui",
+      "description": "哭鬧思考雲（白底深可可外框，內放奶瓶／尿布／三明治圖示）",
+      "generator": "codeart2d render_pixelspec（程式繪製，無圖片模型）",
+      "prompt": "art/specs/icons.pixelspec.json",
+      "references": [
+        "references/player_master.png",
+        "ART_BIBLE.md"
+      ],
+      "sourceWidth": 44,
+      "sourceHeight": 32,
+      "displayWidth": 132,
+      "displayHeight": 96,
+      "transparent": true,
+      "direction": "front",
+      "output": "game/public/assets/ui/cloud.png",
+      "priority": "P0",
+      "status": "done"
+    },
+    {
+      "id": "dance_arrows",
+      "category": "ui",
+      "description": "跳舞小遊戲：←↓↑→ 箭頭（4 色）與判定框",
+      "generator": "codeart2d render_pixelspec（程式繪製，無圖片模型）",
+      "prompt": "art/specs/icons.pixelspec.json",
+      "references": [
+        "references/player_master.png",
+        "ART_BIBLE.md"
+      ],
+      "sourceWidth": 16,
+      "sourceHeight": 16,
+      "displayWidth": 48,
+      "displayHeight": 48,
+      "transparent": true,
+      "direction": "4 方向",
+      "output": "game/public/assets/ui/arrows.png",
+      "priority": "P1",
+      "status": "done"
+    },
+    {
+      "id": "player_marker",
+      "category": "ui",
+      "description": "舞會、逛街時主角頭上的小愛心標記",
+      "generator": "codeart2d render_pixelspec（程式繪製，無圖片模型）",
+      "prompt": "art/specs/icons.pixelspec.json",
+      "references": [
+        "references/player_master.png",
+        "ART_BIBLE.md"
+      ],
+      "sourceWidth": 8,
+      "sourceHeight": 8,
+      "displayWidth": 24,
+      "displayHeight": 24,
+      "transparent": true,
+      "direction": "front",
+      "output": "game/public/assets/ui/marker.png",
+      "priority": "P1",
+      "status": "done"
+    }
+  ],
+  "changes": [
+    "2026-11-28：女生服裝改為每套獨立外形規格（art/specs/gen_girl.py → render_girl.py）；art/specs/gen_player.py 產生的女生換色版已不再使用"
+  ]
+}

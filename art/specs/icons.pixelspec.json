@@ -1,0 +1,292 @@
+{
+ "schema": "codeart2d.pixelspec.v1",
+ "name": "icons",
+ "canvas": [
+  16,
+  16
+ ],
+ "palette": {
+  "k": "#6a4a3a",
+  "w": "#ffffff",
+  "W": "#e6dccf",
+  "e": "#4a3226",
+  "r": "#c0566e",
+  "R": "#8e3a4e",
+  "p": "#f28fad",
+  "P": "#e0607e",
+  "y": "#ffd34e",
+  "Y": "#e2a86b",
+  "o": "#ffa630",
+  "O": "#e07f1a",
+  "g": "#8fbf7a",
+  "G": "#5ea54e",
+  "b": "#8ec5e8",
+  "B": "#5f9cc8",
+  "t": "#f3d9b1",
+  "T": "#e2a86b",
+  "c": "#a5805f",
+  "C": "#6f4630",
+  "s": "#b5a79a",
+  "S": "#8a7e74",
+  "a": "#e94b4b",
+  "A": "#b8333b"
+ },
+ "outline": {
+  "mode": "solid",
+  "color": "k"
+ },
+ "poses": {
+  "ic_bottle": [
+   "......pp......",
+   ".....pPPp.....",
+   ".....pPPp.....",
+   "....bbbbbB....",
+   "....bbbbbB....",
+   "...wwwwwwwW...",
+   "...wwwwwwwW...",
+   "...wWWWwwwW...",
+   "...wtttttTW...",
+   "...wtttttTW...",
+   "...wtttttTW...",
+   "...wtttttTW...",
+   "...WtttttTW...",
+   "....WWWWWW...."
+  ],
+  "ic_sandwich": [
+   "..............",
+   "......tt......",
+   ".....tttt.....",
+   "....tttttT....",
+   "...ttttttTT...",
+   "..tttttttTTT..",
+   ".gggggggggggg.",
+   ".aaaaaaaaaaAA.",
+   ".yyyyyyyyyyYY.",
+   ".tttttttttTTT.",
+   ".TTTTTTTTTTTT.",
+   "..............",
+   "..............",
+   ".............."
+  ],
+  "ic_shirt": [
+   "..............",
+   "...bbb..bbB...",
+   "..bbbbwwbbBB..",
+   ".bbbbbbbbbbBB.",
+   "bbbbbbbbbbbbBB",
+   "bbb.bbbbbbB.BB",
+   "....bbbbbbB...",
+   "....bbbbbbB...",
+   "....bbbbbbB...",
+   "....bbbbbbB...",
+   "....bbbbbbB...",
+   "....BBBBBBB...",
+   "..............",
+   ".............."
+  ],
+  "ic_star": [
+   "......yy......",
+   "......yy......",
+   ".....yyyY.....",
+   ".....ywyY.....",
+   "yyyyyywyyyyyYY",
+   ".yyyyyyyyyyYY.",
+   "..yyyyyyyyYY..",
+   "...yyyyyyYY...",
+   "...yyyyyyYY...",
+   "..yyyyYYyyYY..",
+   "..yyyY..YyYY..",
+   ".yyY......YYY.",
+   ".yY........YY.",
+   ".............."
+  ],
+  "ic_diaper": [
+   "..............",
+   "..............",
+   "pppwwwwwwwwppp",
+   "pPpwwwwwwwwpPp",
+   ".wwwwwwwwwwwW.",
+   ".wwwwbbbwwwwW.",
+   "..wwwwwwwwwW..",
+   "..wwwwwwwwwW..",
+   "...wwwwwwwW...",
+   "....wwwwwW....",
+   ".....wwwW.....",
+   "......WW......",
+   "..............",
+   ".............."
+  ],
+  "ic_coin": [
+   "....yyyyyY....",
+   "..yyyyyyyyyY..",
+   ".yyywwyyyyyYY.",
+   ".yywyYYYYyyYY.",
+   "yyyyYyyyyYyyYY",
+   "yyyYyyyyyyYyYY",
+   "yyyYyyyyyyYyYY",
+   "yyyYyyyyyyYyYY",
+   "yyyyYyyyyYyyYY",
+   "yyyyyYYYYyyyYY",
+   ".yyyyyyyyyyYY.",
+   ".YyyyyyyyyyYY.",
+   "..YYYYYYYYYY..",
+   "....YYYYYY...."
+  ],
+  "ic_heart": [
+   "..............",
+   "..ppp....ppP..",
+   ".pwwpp..ppppP.",
+   "pwwppppppppppP",
+   "pwpppppppppppP",
+   "ppppppppppppPP",
+   "pppppppppppPPP",
+   ".pppppppppPPP.",
+   "..ppppppppPP..",
+   "...ppppppPP...",
+   "....ppppPP....",
+   ".....ppPP.....",
+   "......PP......",
+   ".............."
+  ],
+  "ic_lock": [
+   "..............",
+   "....ssssS.....",
+   "...sS....sS...",
+   "...s......S...",
+   "...s......S...",
+   "..yyyyyyyyyY..",
+   "..yyyyyyyyyY..",
+   "..yyyyCCyyyY..",
+   "..yyyyCCyyyY..",
+   "..yyyyyCyyyY..",
+   "..yyyyyyyyyY..",
+   "..YYYYYYYYYY..",
+   "..............",
+   ".............."
+  ],
+  "ic_check": [
+   "..............",
+   "..............",
+   "...........gg.",
+   "..........ggG.",
+   ".........ggG..",
+   "........ggG...",
+   ".gg....ggG....",
+   ".ggg..ggG.....",
+   "..gggggG......",
+   "...gggG.......",
+   "....gG........",
+   "..............",
+   "..............",
+   ".............."
+  ],
+  "ic_home": [
+   "......rr......",
+   ".....rrrR.....",
+   "....rrrrrR....",
+   "...rrrrrrrR...",
+   "..rrrrrrrrrR..",
+   ".rrrrrrrrrrrR.",
+   "..ttttttttTT..",
+   "..ttbbttttTT..",
+   "..ttbbttccTT..",
+   "..ttttttccTT..",
+   "..ttttttccTT..",
+   "..TTTTTTTTTT..",
+   "..............",
+   ".............."
+  ]
+ },
+ "layers": [
+  {
+   "name": "art",
+   "origin": [
+    1,
+    1
+   ],
+   "rows": "ic_bottle"
+  }
+ ],
+ "frames": [
+  {
+   "name": "ic_bottle",
+   "layers": {
+    "art": {
+     "rows": "ic_bottle"
+    }
+   }
+  },
+  {
+   "name": "ic_sandwich",
+   "layers": {
+    "art": {
+     "rows": "ic_sandwich"
+    }
+   }
+  },
+  {
+   "name": "ic_shirt",
+   "layers": {
+    "art": {
+     "rows": "ic_shirt"
+    }
+   }
+  },
+  {
+   "name": "ic_star",
+   "layers": {
+    "art": {
+     "rows": "ic_star"
+    }
+   }
+  },
+  {
+   "name": "ic_diaper",
+   "layers": {
+    "art": {
+     "rows": "ic_diaper"
+    }
+   }
+  },
+  {
+   "name": "ic_coin",
+   "layers": {
+    "art": {
+     "rows": "ic_coin"
+    }
+   }
+  },
+  {
+   "name": "ic_heart",
+   "layers": {
+    "art": {
+     "rows": "ic_heart"
+    }
+   }
+  },
+  {
+   "name": "ic_lock",
+   "layers": {
+    "art": {
+     "rows": "ic_lock"
+    }
+   }
+  },
+  {
+   "name": "ic_check",
+   "layers": {
+    "art": {
+     "rows": "ic_check"
+    }
+   }
+  },
+  {
+   "name": "ic_home",
+   "layers": {
+    "art": {
+     "rows": "ic_home"
+    }
+   }
+  }
+ ]
+}

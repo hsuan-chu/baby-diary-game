@@ -1,0 +1,126 @@
+{
+  "schema": "codeart2d.codeart_meta.v1",
+  "art_source": "code",
+  "placeholder": false,
+  "disclosure": "code-drawn, no image model",
+  "generator": "render_pixelspec.py",
+  "spec_sha256": "ebed6a448cffc975d0201979423f02245e75443243a0f459d2fbc2d3fdb76c93",
+  "renderer": {
+    "name": "codeart_core.render_pixelspec",
+    "version": "1.1"
+  },
+  "palette": {
+    "colors": {
+      "k": "#6a4a3a",
+      "s": "#fbdcc0",
+      "S": "#eab58e",
+      "u": "#ffffff",
+      "c": "#8c3f5d",
+      "C": "#6e2e48",
+      "n": "#5a4a6e",
+      "N": "#463a58",
+      "a": "#e0607e"
+    },
+    "variants": {}
+  },
+  "outputs": [
+    {
+      "path": "base/frames/outfit_thumbs_girl.png",
+      "sha256": "15935ec61e83c3340ff94403c1a53fbeacec2453cc3bf22d8af1f63a7a12e412",
+      "bytes": 214
+    }
+  ],
+  "qa": {
+    "status": "pass",
+    "method": "render_pixelspec.py: every published frame PNG is read back and measured with codeart_core.qa_pixels against the resolved palette of its variant (alpha census, exact palette lookup and, with an outline, 4-neighbour outline gaps and L-corners); each check is the worst frame against its gate in codeart_core.QA_PIXEL_GATES",
+    "notProven": [
+      "Readability, silhouette and appeal at game scale; check them on a review sheet (pixel_qa.py --review).",
+      "Motion, timing and spacing between frames; numbers do not judge animation quality.",
+      "That the art matches the brief and the intent of the spec."
+    ],
+    "checks": [
+      {
+        "id": "partial_alpha",
+        "status": "pass",
+        "value": 0,
+        "threshold": 0
+      },
+      {
+        "id": "off_palette",
+        "status": "pass",
+        "value": 0,
+        "threshold": 0
+      },
+      {
+        "id": "outline_gaps",
+        "status": "pass",
+        "value": 0,
+        "threshold": 0
+      },
+      {
+        "id": "l_corners",
+        "status": "pass",
+        "value": 2,
+        "threshold": 10
+      }
+    ],
+    "inputs": [
+      {
+        "path": "../../specs/girl/thumb_girl__age18.pixelspec.json",
+        "sha256": "ebed6a448cffc975d0201979423f02245e75443243a0f459d2fbc2d3fdb76c93",
+        "bytes": 778
+      }
+    ],
+    "outputs": [
+      {
+        "path": "base/frames/outfit_thumbs_girl.png",
+        "sha256": "15935ec61e83c3340ff94403c1a53fbeacec2453cc3bf22d8af1f63a7a12e412",
+        "bytes": 214
+      }
+    ],
+    "tool": {
+      "name": "render_pixelspec.py",
+      "version": "0.6.0"
+    },
+    "frames": [
+      {
+        "file": "base/frames/outfit_thumbs_girl.png",
+        "variant": "base",
+        "frame": "outfit_thumbs_girl",
+        "visible": 138,
+        "partial_alpha": 0,
+        "off_palette": 0,
+        "colors": 7,
+        "orphans": 0,
+        "l_corners": 2,
+        "outline_gaps": 0,
+        "bbox": [
+          1,
+          1,
+          15,
+          14
+        ]
+      }
+    ]
+  },
+  "pixelspec": {
+    "name": "outfit_thumbs_girl",
+    "schema": "codeart2d.pixelspec.v1",
+    "canvas": [
+      16,
+      16
+    ],
+    "anchor_px": null,
+    "outline": "solid",
+    "variants": {
+      "base": "base"
+    },
+    "frames": [
+      {
+        "index": null,
+        "name": null,
+        "file": "frames/outfit_thumbs_girl.png"
+      }
+    ]
+  }
+}

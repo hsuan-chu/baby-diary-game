@@ -1,0 +1,354 @@
+{
+  "project": "寶寶成長日記",
+  "note": "欄位說明：tool.effect／tool.opts 為 pixelfx render.mjs 實際支援的參數（--sheet 輸出 Aseprite 格式 JSON，Phaser atlas 可直接讀）；其餘欄位為專案自訂。",
+  "pixelScale": 3,
+  "recolorRule": "pixelfx 原為暗背景設計，亮色背景需換深淺階色盤並把 light 降到 0.15（測試圖 references/vfx/pixelfx_recolor_test.png）",
+  "license": "pixelfx MIT（README 需附 NOTICE）",
+  "effects": [
+    {
+      "id": "fx_collect",
+      "category": "互動回饋",
+      "description": "閃光＋圓環＋小星星向外散開（玫瑰紅、金色）",
+      "generator": "pixelfx（tools/pixelfx，MIT）node tools/render.mjs <id> --sheet --opts",
+      "tool": {
+        "effect": "pickups/collect-burst",
+        "opts": {
+          "light": 0.15,
+          "palette": [
+            "#3a2018",
+            "#6a4a3a",
+            "#8e3a4e",
+            "#c0566e",
+            "#e0607e",
+            "#e0809e",
+            "#ffd34e",
+            "#fff4bc"
+          ]
+        }
+      },
+      "prompt": "沿用現成效果，換成色盤暖色",
+      "colors": [
+        "#c0566e",
+        "#e0607e",
+        "#ffd34e",
+        "#fff4bc"
+      ],
+      "frameWidth": 112,
+      "frameHeight": 108,
+      "frames": 42,
+      "fps": 30,
+      "loop": false,
+      "duration": "1.35 s",
+      "anchor": "中心",
+      "trigger": "購買成功、野餐餵對朋友、長大一個年齡階段、新衣服解鎖",
+      "blendMode": "NORMAL",
+      "output": "game/public/assets/vfx/collect.png (+.json)",
+      "transparent": true,
+      "status": "done"
+    },
+    {
+      "id": "fx_heart_beat",
+      "category": "心情回饋",
+      "description": "圓潤愛心撲通跳一下，旁邊飄出小愛心",
+      "generator": "pixelfx（tools/pixelfx，MIT）node tools/render.mjs <id> --sheet --opts",
+      "tool": {
+        "effect": "pickups/heart-pickup",
+        "opts": {
+          "light": 0.15,
+          "palette": [
+            "#3a2018",
+            "#6a4a3a",
+            "#8e3a4e",
+            "#c0566e",
+            "#e0607e",
+            "#f28fad",
+            "#f6b3c8",
+            "#ffffff"
+          ]
+        }
+      },
+      "prompt": "沿用現成效果，換成玫瑰紅色系；遊戲中播放一次後淡出",
+      "colors": [
+        "#c0566e",
+        "#e0607e",
+        "#f28fad"
+      ],
+      "frameWidth": 56,
+      "frameHeight": 60,
+      "frames": 36,
+      "fps": 30,
+      "loop": false,
+      "duration": "1.2 s（播一輪）",
+      "anchor": "主角頭頂",
+      "trigger": "哭鬧被安撫（餵食、換尿布解除哭鬧）",
+      "blendMode": "NORMAL",
+      "output": "game/public/assets/vfx/heart_beat.png (+.json)",
+      "transparent": true,
+      "status": "done"
+    },
+    {
+      "id": "fx_confetti",
+      "category": "結局",
+      "description": "兩個拉炮砰砰，彩紙與彩帶飄落",
+      "generator": "pixelfx（tools/pixelfx，MIT）node tools/render.mjs <id> --sheet --opts",
+      "tool": {
+        "effect": "ui/confetti",
+        "opts": {
+          "light": 0.15,
+          "palette": [
+            "#c0566e",
+            "#e2a86b",
+            "#ffd34e",
+            "#8fbf7a",
+            "#8ec5e8",
+            "#b08ad0",
+            "#f28fad"
+          ]
+        }
+      },
+      "prompt": "沿用現成效果，彩紙換成色盤顏色",
+      "colors": [
+        "#c0566e",
+        "#e2a86b",
+        "#ffd34e",
+        "#8fbf7a",
+        "#8ec5e8",
+        "#f28fad"
+      ],
+      "frameWidth": 200,
+      "frameHeight": 140,
+      "frames": 103,
+      "fps": 30,
+      "loop": false,
+      "duration": "3.4 s",
+      "anchor": "畫面上半中央",
+      "trigger": "20 歲「恭喜成年！」結局",
+      "blendMode": "NORMAL",
+      "output": "game/public/assets/vfx/confetti.png (+.json)",
+      "transparent": true,
+      "status": "done"
+    },
+    {
+      "id": "fx_hearts_float",
+      "category": "心情回饋",
+      "description": "3–5 顆 7×6 像素小愛心往上飄、左右輕晃後淡出",
+      "generator": "Phaser 3 粒子／Tween（程式即時產生，不輸出 spritesheet）",
+      "prompt": "3–5 顆 7×6 像素小愛心往上飄、左右輕晃後淡出",
+      "colors": [
+        "#e0607e",
+        "#f28fad"
+      ],
+      "frameWidth": null,
+      "frameHeight": null,
+      "frames": null,
+      "fps": 60,
+      "loop": false,
+      "duration": "0.9 s",
+      "anchor": "主角胸口",
+      "trigger": "餵食、換尿布、換衣服、野餐自己吃、舞會聊天（心情增加時）",
+      "blendMode": "NORMAL",
+      "output": "程式即時產生（小貼圖於 BootScene 由色盤產生）",
+      "transparent": true,
+      "status": "pending"
+    },
+    {
+      "id": "fx_tears",
+      "category": "哭鬧",
+      "description": "2×3 像素淺藍淚滴從眼角落下，每 0.4 秒一滴，左右交替",
+      "generator": "Phaser 3 粒子／Tween（程式即時產生，不輸出 spritesheet）",
+      "prompt": "2×3 像素淺藍淚滴從眼角落下，每 0.4 秒一滴，左右交替",
+      "colors": [
+        "#8ec5e8"
+      ],
+      "frameWidth": null,
+      "frameHeight": null,
+      "frames": null,
+      "fps": 60,
+      "loop": true,
+      "duration": "哭鬧期間循環",
+      "anchor": "主角眼角",
+      "trigger": "哭鬧開始到解除",
+      "blendMode": "NORMAL",
+      "output": "程式即時產生（小貼圖於 BootScene 由色盤產生）",
+      "transparent": true,
+      "status": "pending"
+    },
+    {
+      "id": "fx_cloud_pop",
+      "category": "哭鬧",
+      "description": "雲朵 scale 0→1（Back.Out）彈出；解除時縮小並冒 4 顆小星星",
+      "generator": "Phaser 3 粒子／Tween（程式即時產生，不輸出 spritesheet）",
+      "prompt": "雲朵 scale 0→1（Back.Out）彈出；解除時縮小並冒 4 顆小星星",
+      "colors": [
+        "#ffffff",
+        "#6a4a3a"
+      ],
+      "frameWidth": null,
+      "frameHeight": null,
+      "frames": null,
+      "fps": 60,
+      "loop": false,
+      "duration": "0.25 s 進／0.2 s 出",
+      "anchor": "右上雲朵",
+      "trigger": "哭鬧開始、解除",
+      "blendMode": "NORMAL",
+      "output": "程式即時產生（小貼圖於 BootScene 由色盤產生）",
+      "transparent": true,
+      "status": "pending"
+    },
+    {
+      "id": "fx_allowance",
+      "category": "零用錢",
+      "description": "金幣圖示彈跳（squash & stretch）＋3 顆金色星星；搭配現有「零用錢+XXX元」浮字與數字滾動",
+      "generator": "Phaser 3 粒子／Tween（程式即時產生，不輸出 spritesheet）",
+      "prompt": "金幣圖示彈跳（squash & stretch）＋3 顆金色星星；搭配現有「零用錢+XXX元」浮字與數字滾動",
+      "colors": [
+        "#ffd34e",
+        "#e2a86b"
+      ],
+      "frameWidth": null,
+      "frameHeight": null,
+      "frames": null,
+      "fps": 60,
+      "loop": false,
+      "duration": "0.6 s",
+      "anchor": "右下金錢",
+      "trigger": "每月發零用錢",
+      "blendMode": "NORMAL",
+      "output": "程式即時產生（小貼圖於 BootScene 由色盤產生）",
+      "transparent": true,
+      "status": "pending"
+    },
+    {
+      "id": "fx_grow",
+      "category": "成長",
+      "description": "主角白色閃 2 格（tint fill）＋上下 squash & stretch，接 fx_collect",
+      "generator": "Phaser 3 粒子／Tween（程式即時產生，不輸出 spritesheet）",
+      "prompt": "主角白色閃 2 格（tint fill）＋上下 squash & stretch，接 fx_collect",
+      "colors": [
+        "#ffffff"
+      ],
+      "frameWidth": null,
+      "frameHeight": null,
+      "frames": null,
+      "fps": 60,
+      "loop": false,
+      "duration": "0.4 s",
+      "anchor": "主角",
+      "trigger": "進入下一年齡階段",
+      "blendMode": "NORMAL",
+      "output": "程式即時產生（小貼圖於 BootScene 由色盤產生）",
+      "transparent": true,
+      "status": "pending"
+    },
+    {
+      "id": "fx_locked_shake",
+      "category": "按鈕",
+      "description": "鎖住的按鈕左右抖 3 次（±4 px）",
+      "generator": "Phaser 3 粒子／Tween（程式即時產生，不輸出 spritesheet）",
+      "prompt": "鎖住的按鈕左右抖 3 次（±4 px）",
+      "colors": [],
+      "frameWidth": null,
+      "frameHeight": null,
+      "frames": null,
+      "fps": 60,
+      "loop": false,
+      "duration": "0.25 s",
+      "anchor": "按鈕",
+      "trigger": "點擊鎖住的按鈕",
+      "blendMode": "NORMAL",
+      "output": "程式即時產生（小貼圖於 BootScene 由色盤產生）",
+      "transparent": true,
+      "status": "pending"
+    },
+    {
+      "id": "fx_wrong",
+      "category": "野餐",
+      "description": "朋友左右搖頭＋「嗯…不是這個」浮字（現有）",
+      "generator": "Phaser 3 粒子／Tween（程式即時產生，不輸出 spritesheet）",
+      "prompt": "朋友左右搖頭＋「嗯…不是這個」浮字（現有）",
+      "colors": [],
+      "frameWidth": null,
+      "frameHeight": null,
+      "frames": null,
+      "fps": 60,
+      "loop": false,
+      "duration": "0.3 s",
+      "anchor": "朋友",
+      "trigger": "野餐給錯食物",
+      "blendMode": "NORMAL",
+      "output": "程式即時產生（小貼圖於 BootScene 由色盤產生）",
+      "transparent": true,
+      "status": "pending"
+    },
+    {
+      "id": "fx_dance_judge",
+      "category": "跳舞",
+      "description": "判定框閃色（Perfect 金、Good 葉綠、Miss 灰）＋判定文字彈出（系統字型 UI 文字）",
+      "generator": "Phaser 3 粒子／Tween（程式即時產生，不輸出 spritesheet）",
+      "prompt": "判定框閃色（Perfect 金、Good 葉綠、Miss 灰）＋判定文字彈出（系統字型 UI 文字）",
+      "colors": [
+        "#ffd34e",
+        "#8fbf7a",
+        "#b5a79a"
+      ],
+      "frameWidth": null,
+      "frameHeight": null,
+      "frames": null,
+      "fps": 60,
+      "loop": false,
+      "duration": "0.2 s",
+      "anchor": "判定線",
+      "trigger": "每個箭頭判定",
+      "blendMode": "NORMAL",
+      "output": "程式即時產生（小貼圖於 BootScene 由色盤產生）",
+      "transparent": true,
+      "status": "pending"
+    },
+    {
+      "id": "fx_outfit_poof",
+      "category": "換衣服",
+      "description": "主角周圍 6 顆小星星向外散開",
+      "generator": "Phaser 3 粒子／Tween（程式即時產生，不輸出 spritesheet）",
+      "prompt": "主角周圍 6 顆小星星向外散開",
+      "colors": [
+        "#fff4bc",
+        "#f6b3c8"
+      ],
+      "frameWidth": null,
+      "frameHeight": null,
+      "frames": null,
+      "fps": 60,
+      "loop": false,
+      "duration": "0.4 s",
+      "anchor": "主角",
+      "trigger": "換上新衣服",
+      "blendMode": "NORMAL",
+      "output": "程式即時產生（小貼圖於 BootScene 由色盤產生）",
+      "transparent": true,
+      "status": "pending"
+    },
+    {
+      "id": "fx_scene_fade",
+      "category": "轉場",
+      "description": "鏡頭淡出／淡入（奶油色 #fdf0e2）",
+      "generator": "Phaser 3 粒子／Tween（程式即時產生，不輸出 spritesheet）",
+      "prompt": "鏡頭淡出／淡入（奶油色 #fdf0e2）",
+      "colors": [
+        "#fdf0e2"
+      ],
+      "frameWidth": null,
+      "frameHeight": null,
+      "frames": null,
+      "fps": 60,
+      "loop": false,
+      "duration": "0.25 s",
+      "anchor": "全畫面",
+      "trigger": "切換場景",
+      "blendMode": "NORMAL",
+      "output": "程式即時產生（小貼圖於 BootScene 由色盤產生）",
+      "transparent": true,
+      "status": "pending"
+    }
+  ]
+}

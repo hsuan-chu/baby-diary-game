@@ -1,0 +1,1096 @@
+{
+  "schema": "codeart2d.codeart_meta.v1",
+  "art_source": "code",
+  "placeholder": false,
+  "disclosure": "code-drawn, no image model",
+  "generator": "render_pixelspec.py",
+  "spec_sha256": "3d50c99f87ec0d1949f782a5d47ba752d75eefcf51df10797437109ad7f7c029",
+  "renderer": {
+    "name": "codeart_core.render_pixelspec",
+    "version": "1.1"
+  },
+  "palette": {
+    "colors": {
+      "k": "#6a4a3a",
+      "s": "#fbdcc0",
+      "S": "#eab58e",
+      "h": "#9a6440",
+      "H": "#6f4630",
+      "e": "#4a3226",
+      "w": "#ffffff",
+      "b": "#f4a0a0",
+      "m": "#c0566e",
+      "c": "#f28fad",
+      "C": "#d9708e",
+      "n": "#f28fad",
+      "N": "#d9708e",
+      "o": "#c0566e",
+      "O": "#8e3a4e",
+      "u": "#ffffff",
+      "U": "#e6dccf",
+      "a": "#fff1a8",
+      "t": "#8ec5e8"
+    },
+    "variants": {}
+  },
+  "outputs": [
+    {
+      "path": "base/frames/baby_idle0.png",
+      "sha256": "79fa8d59e5e508a54e4707577af7b866b2413bb74fbc1e23ec2448feeeb8abbb",
+      "bytes": 469
+    },
+    {
+      "path": "base/frames/baby_idle1.png",
+      "sha256": "3d636d5d6c7b31af4827138929810bc0be17fdef39a86cb18ae5a6198f3c5149",
+      "bytes": 469
+    },
+    {
+      "path": "base/frames/baby_cry0.png",
+      "sha256": "cea817ab3bda868287fc739b20c198d99965e7f35cc950c51f9ee33a22f8be0a",
+      "bytes": 489
+    },
+    {
+      "path": "base/frames/baby_cry1.png",
+      "sha256": "b162e0d627b7c35c4eba22f075f8c677e8124e5457aa1d00a33fc0b5c777860f",
+      "bytes": 488
+    },
+    {
+      "path": "base/frames/baby_eat0.png",
+      "sha256": "bb5a43d340755c03e58c5da7b6f0ae239a62454447e2e63d60ca17b80e0ef7f2",
+      "bytes": 474
+    },
+    {
+      "path": "base/frames/baby_eat1.png",
+      "sha256": "4ca3be5845b9e364efc6ede8ac3fb13e75f116adfc0fdd97dcb2672ff782066c",
+      "bytes": 472
+    },
+    {
+      "path": "base/frames/toddler_idle0.png",
+      "sha256": "8fb835bd038a7890ae26ed28b934d0455ffb808d63bf49f38491dd7acfcfe451",
+      "bytes": 547
+    },
+    {
+      "path": "base/frames/toddler_idle1.png",
+      "sha256": "2adce9b4b7bb49b94c744f54f61c848f56998de93407cff03ae9b678fd5675bc",
+      "bytes": 526
+    },
+    {
+      "path": "base/frames/toddler_cry0.png",
+      "sha256": "45b3efb2dfe70a8e61a4066748c7d0bb768c289d4f519ddd9c604626880fc3ad",
+      "bytes": 559
+    },
+    {
+      "path": "base/frames/toddler_cry1.png",
+      "sha256": "f4673c65e254e08728c8b84dc9ad8d7dc596313d5e784c208c5411b4b1886a33",
+      "bytes": 536
+    },
+    {
+      "path": "base/frames/toddler_eat0.png",
+      "sha256": "599e1350475537e04205293576139ec22992785efc0ec68b834c408713b8a7ec",
+      "bytes": 542
+    },
+    {
+      "path": "base/frames/toddler_eat1.png",
+      "sha256": "3a791fe4e9ef4d798bc5537554d6c8edc5b352d81164f0d53a471e7b53c9b766",
+      "bytes": 538
+    },
+    {
+      "path": "base/frames/child_idle0.png",
+      "sha256": "144a80e769bd53824f542dec6b92307fbdea4486ff8232969cd8352c5715a203",
+      "bytes": 595
+    },
+    {
+      "path": "base/frames/child_idle1.png",
+      "sha256": "9acc10a6a1ca07f65e6dd22fcb4a8d623c71f93195cfe82ea4cdea2e43e55fb9",
+      "bytes": 593
+    },
+    {
+      "path": "base/frames/child_cry0.png",
+      "sha256": "5a49df4b5d58b6950301410fb616b7579851af74b97c07cd7d63676c2c2a5f37",
+      "bytes": 614
+    },
+    {
+      "path": "base/frames/child_cry1.png",
+      "sha256": "d96830ffa82b401b26d91d3889d564b475aab6fcfa3570c64580a6d6c0628dcc",
+      "bytes": 600
+    },
+    {
+      "path": "base/frames/child_eat0.png",
+      "sha256": "472067ef0b2275acc2b265daa15af384f5c1a5675029280f02f027b0421bc918",
+      "bytes": 594
+    },
+    {
+      "path": "base/frames/child_eat1.png",
+      "sha256": "86079d6810b8d01dae8d60b8cc7a5989a27a9d29df099cbee7ffc127f297dd65",
+      "bytes": 596
+    },
+    {
+      "path": "base/frames/teen_idle0.png",
+      "sha256": "bf1d6b884c2c7e2a7fe5468d1eee67ccdc1038d1ef80d0d83fbf7d23c21e56dc",
+      "bytes": 625
+    },
+    {
+      "path": "base/frames/teen_idle1.png",
+      "sha256": "41a6dad2b99aae757c71c6563b7d1a0c8c2fa84bdc51d2ba14da61a2412e4b7e",
+      "bytes": 613
+    },
+    {
+      "path": "base/frames/teen_cry0.png",
+      "sha256": "bed69e6e1cf26bd4b7945de804ed370d8ef49be5a65f4636d06989da89046c35",
+      "bytes": 634
+    },
+    {
+      "path": "base/frames/teen_cry1.png",
+      "sha256": "14d1d76cdefe34b82cce91ed65a6956e06be9cf383adf2895887eb9e26e87459",
+      "bytes": 620
+    },
+    {
+      "path": "base/frames/teen_eat0.png",
+      "sha256": "da388c4cefb3a140f525fb229cf5c9c74cdca0fe5d57739540542181b2f47b88",
+      "bytes": 616
+    },
+    {
+      "path": "base/frames/teen_eat1.png",
+      "sha256": "d29936cac06085636199eca181673a674a04c3c19d79c31f8cc5d0166360984e",
+      "bytes": 625
+    },
+    {
+      "path": "base/frames/adult_idle0.png",
+      "sha256": "4fffdbf0b8bbbe4831fa4a72343928868e337a4ea964ebed3557b0666800fd6f",
+      "bytes": 585
+    },
+    {
+      "path": "base/frames/adult_idle1.png",
+      "sha256": "22947cc4ebf735ec4f2ca57df982ab46424ccf2ae6701dbdbeb41b81deb846b2",
+      "bytes": 567
+    },
+    {
+      "path": "base/frames/adult_cry0.png",
+      "sha256": "e598fad2426367e2068269b81ae5e74967d861ced1c4a4e0900ace447728053e",
+      "bytes": 608
+    },
+    {
+      "path": "base/frames/adult_cry1.png",
+      "sha256": "4d726db780c14ebda750a989b474c418030eabd8f9f14cb20ff544fa3cd34484",
+      "bytes": 592
+    },
+    {
+      "path": "base/frames/adult_eat0.png",
+      "sha256": "a441765dcad179166dd5b039006a6da15870d9a9b30b1cad2783a977a25f60a6",
+      "bytes": 589
+    },
+    {
+      "path": "base/frames/adult_eat1.png",
+      "sha256": "4ebffc09c8f988aa62b042972fde3fc91ed4488abf717960e029e0dbc14a3605",
+      "bytes": 587
+    }
+  ],
+  "qa": {
+    "status": "pass",
+    "method": "render_pixelspec.py: every published frame PNG is read back and measured with codeart_core.qa_pixels against the resolved palette of its variant (alpha census, exact palette lookup and, with an outline, 4-neighbour outline gaps and L-corners); each check is the worst frame against its gate in codeart_core.QA_PIXEL_GATES",
+    "notProven": [
+      "Readability, silhouette and appeal at game scale; check them on a review sheet (pixel_qa.py --review).",
+      "Motion, timing and spacing between frames; numbers do not judge animation quality.",
+      "That the art matches the brief and the intent of the spec."
+    ],
+    "checks": [
+      {
+        "id": "partial_alpha",
+        "status": "pass",
+        "value": 0,
+        "threshold": 0
+      },
+      {
+        "id": "off_palette",
+        "status": "pass",
+        "value": 0,
+        "threshold": 0
+      },
+      {
+        "id": "outline_gaps",
+        "status": "pass",
+        "value": 0,
+        "threshold": 0
+      },
+      {
+        "id": "l_corners",
+        "status": "pass",
+        "value": 6,
+        "threshold": 10
+      }
+    ],
+    "inputs": [
+      {
+        "path": "../../specs/girl/player_girl__shop_yukata.pixelspec.json",
+        "sha256": "3d50c99f87ec0d1949f782a5d47ba752d75eefcf51df10797437109ad7f7c029",
+        "bytes": 62275
+      }
+    ],
+    "outputs": [
+      {
+        "path": "base/frames/baby_idle0.png",
+        "sha256": "79fa8d59e5e508a54e4707577af7b866b2413bb74fbc1e23ec2448feeeb8abbb",
+        "bytes": 469
+      },
+      {
+        "path": "base/frames/baby_idle1.png",
+        "sha256": "3d636d5d6c7b31af4827138929810bc0be17fdef39a86cb18ae5a6198f3c5149",
+        "bytes": 469
+      },
+      {
+        "path": "base/frames/baby_cry0.png",
+        "sha256": "cea817ab3bda868287fc739b20c198d99965e7f35cc950c51f9ee33a22f8be0a",
+        "bytes": 489
+      },
+      {
+        "path": "base/frames/baby_cry1.png",
+        "sha256": "b162e0d627b7c35c4eba22f075f8c677e8124e5457aa1d00a33fc0b5c777860f",
+        "bytes": 488
+      },
+      {
+        "path": "base/frames/baby_eat0.png",
+        "sha256": "bb5a43d340755c03e58c5da7b6f0ae239a62454447e2e63d60ca17b80e0ef7f2",
+        "bytes": 474
+      },
+      {
+        "path": "base/frames/baby_eat1.png",
+        "sha256": "4ca3be5845b9e364efc6ede8ac3fb13e75f116adfc0fdd97dcb2672ff782066c",
+        "bytes": 472
+      },
+      {
+        "path": "base/frames/toddler_idle0.png",
+        "sha256": "8fb835bd038a7890ae26ed28b934d0455ffb808d63bf49f38491dd7acfcfe451",
+        "bytes": 547
+      },
+      {
+        "path": "base/frames/toddler_idle1.png",
+        "sha256": "2adce9b4b7bb49b94c744f54f61c848f56998de93407cff03ae9b678fd5675bc",
+        "bytes": 526
+      },
+      {
+        "path": "base/frames/toddler_cry0.png",
+        "sha256": "45b3efb2dfe70a8e61a4066748c7d0bb768c289d4f519ddd9c604626880fc3ad",
+        "bytes": 559
+      },
+      {
+        "path": "base/frames/toddler_cry1.png",
+        "sha256": "f4673c65e254e08728c8b84dc9ad8d7dc596313d5e784c208c5411b4b1886a33",
+        "bytes": 536
+      },
+      {
+        "path": "base/frames/toddler_eat0.png",
+        "sha256": "599e1350475537e04205293576139ec22992785efc0ec68b834c408713b8a7ec",
+        "bytes": 542
+      },
+      {
+        "path": "base/frames/toddler_eat1.png",
+        "sha256": "3a791fe4e9ef4d798bc5537554d6c8edc5b352d81164f0d53a471e7b53c9b766",
+        "bytes": 538
+      },
+      {
+        "path": "base/frames/child_idle0.png",
+        "sha256": "144a80e769bd53824f542dec6b92307fbdea4486ff8232969cd8352c5715a203",
+        "bytes": 595
+      },
+      {
+        "path": "base/frames/child_idle1.png",
+        "sha256": "9acc10a6a1ca07f65e6dd22fcb4a8d623c71f93195cfe82ea4cdea2e43e55fb9",
+        "bytes": 593
+      },
+      {
+        "path": "base/frames/child_cry0.png",
+        "sha256": "5a49df4b5d58b6950301410fb616b7579851af74b97c07cd7d63676c2c2a5f37",
+        "bytes": 614
+      },
+      {
+        "path": "base/frames/child_cry1.png",
+        "sha256": "d96830ffa82b401b26d91d3889d564b475aab6fcfa3570c64580a6d6c0628dcc",
+        "bytes": 600
+      },
+      {
+        "path": "base/frames/child_eat0.png",
+        "sha256": "472067ef0b2275acc2b265daa15af384f5c1a5675029280f02f027b0421bc918",
+        "bytes": 594
+      },
+      {
+        "path": "base/frames/child_eat1.png",
+        "sha256": "86079d6810b8d01dae8d60b8cc7a5989a27a9d29df099cbee7ffc127f297dd65",
+        "bytes": 596
+      },
+      {
+        "path": "base/frames/teen_idle0.png",
+        "sha256": "bf1d6b884c2c7e2a7fe5468d1eee67ccdc1038d1ef80d0d83fbf7d23c21e56dc",
+        "bytes": 625
+      },
+      {
+        "path": "base/frames/teen_idle1.png",
+        "sha256": "41a6dad2b99aae757c71c6563b7d1a0c8c2fa84bdc51d2ba14da61a2412e4b7e",
+        "bytes": 613
+      },
+      {
+        "path": "base/frames/teen_cry0.png",
+        "sha256": "bed69e6e1cf26bd4b7945de804ed370d8ef49be5a65f4636d06989da89046c35",
+        "bytes": 634
+      },
+      {
+        "path": "base/frames/teen_cry1.png",
+        "sha256": "14d1d76cdefe34b82cce91ed65a6956e06be9cf383adf2895887eb9e26e87459",
+        "bytes": 620
+      },
+      {
+        "path": "base/frames/teen_eat0.png",
+        "sha256": "da388c4cefb3a140f525fb229cf5c9c74cdca0fe5d57739540542181b2f47b88",
+        "bytes": 616
+      },
+      {
+        "path": "base/frames/teen_eat1.png",
+        "sha256": "d29936cac06085636199eca181673a674a04c3c19d79c31f8cc5d0166360984e",
+        "bytes": 625
+      },
+      {
+        "path": "base/frames/adult_idle0.png",
+        "sha256": "4fffdbf0b8bbbe4831fa4a72343928868e337a4ea964ebed3557b0666800fd6f",
+        "bytes": 585
+      },
+      {
+        "path": "base/frames/adult_idle1.png",
+        "sha256": "22947cc4ebf735ec4f2ca57df982ab46424ccf2ae6701dbdbeb41b81deb846b2",
+        "bytes": 567
+      },
+      {
+        "path": "base/frames/adult_cry0.png",
+        "sha256": "e598fad2426367e2068269b81ae5e74967d861ced1c4a4e0900ace447728053e",
+        "bytes": 608
+      },
+      {
+        "path": "base/frames/adult_cry1.png",
+        "sha256": "4d726db780c14ebda750a989b474c418030eabd8f9f14cb20ff544fa3cd34484",
+        "bytes": 592
+      },
+      {
+        "path": "base/frames/adult_eat0.png",
+        "sha256": "a441765dcad179166dd5b039006a6da15870d9a9b30b1cad2783a977a25f60a6",
+        "bytes": 589
+      },
+      {
+        "path": "base/frames/adult_eat1.png",
+        "sha256": "4ebffc09c8f988aa62b042972fde3fc91ed4488abf717960e029e0dbc14a3605",
+        "bytes": 587
+      }
+    ],
+    "tool": {
+      "name": "render_pixelspec.py",
+      "version": "0.6.0"
+    },
+    "frames": [
+      {
+        "file": "base/frames/baby_idle0.png",
+        "variant": "base",
+        "frame": "baby_idle0",
+        "visible": 347,
+        "partial_alpha": 0,
+        "off_palette": 0,
+        "colors": 12,
+        "orphans": 8,
+        "l_corners": 6,
+        "outline_gaps": 0,
+        "bbox": [
+          7,
+          25,
+          25,
+          47
+        ]
+      },
+      {
+        "file": "base/frames/baby_idle1.png",
+        "variant": "base",
+        "frame": "baby_idle1",
+        "visible": 329,
+        "partial_alpha": 0,
+        "off_palette": 0,
+        "colors": 12,
+        "orphans": 8,
+        "l_corners": 6,
+        "outline_gaps": 0,
+        "bbox": [
+          7,
+          26,
+          25,
+          47
+        ]
+      },
+      {
+        "file": "base/frames/baby_cry0.png",
+        "variant": "base",
+        "frame": "baby_cry0",
+        "visible": 347,
+        "partial_alpha": 0,
+        "off_palette": 0,
+        "colors": 13,
+        "orphans": 14,
+        "l_corners": 6,
+        "outline_gaps": 0,
+        "bbox": [
+          7,
+          25,
+          25,
+          47
+        ]
+      },
+      {
+        "file": "base/frames/baby_cry1.png",
+        "variant": "base",
+        "frame": "baby_cry1",
+        "visible": 329,
+        "partial_alpha": 0,
+        "off_palette": 0,
+        "colors": 13,
+        "orphans": 14,
+        "l_corners": 6,
+        "outline_gaps": 0,
+        "bbox": [
+          7,
+          26,
+          25,
+          47
+        ]
+      },
+      {
+        "file": "base/frames/baby_eat0.png",
+        "variant": "base",
+        "frame": "baby_eat0",
+        "visible": 347,
+        "partial_alpha": 0,
+        "off_palette": 0,
+        "colors": 12,
+        "orphans": 8,
+        "l_corners": 6,
+        "outline_gaps": 0,
+        "bbox": [
+          7,
+          25,
+          25,
+          47
+        ]
+      },
+      {
+        "file": "base/frames/baby_eat1.png",
+        "variant": "base",
+        "frame": "baby_eat1",
+        "visible": 347,
+        "partial_alpha": 0,
+        "off_palette": 0,
+        "colors": 12,
+        "orphans": 12,
+        "l_corners": 6,
+        "outline_gaps": 0,
+        "bbox": [
+          7,
+          25,
+          25,
+          47
+        ]
+      },
+      {
+        "file": "base/frames/toddler_idle0.png",
+        "variant": "base",
+        "frame": "toddler_idle0",
+        "visible": 415,
+        "partial_alpha": 0,
+        "off_palette": 0,
+        "colors": 13,
+        "orphans": 19,
+        "l_corners": 0,
+        "outline_gaps": 0,
+        "bbox": [
+          7,
+          20,
+          25,
+          47
+        ]
+      },
+      {
+        "file": "base/frames/toddler_idle1.png",
+        "variant": "base",
+        "frame": "toddler_idle1",
+        "visible": 397,
+        "partial_alpha": 0,
+        "off_palette": 0,
+        "colors": 13,
+        "orphans": 19,
+        "l_corners": 0,
+        "outline_gaps": 0,
+        "bbox": [
+          7,
+          21,
+          25,
+          47
+        ]
+      },
+      {
+        "file": "base/frames/toddler_cry0.png",
+        "variant": "base",
+        "frame": "toddler_cry0",
+        "visible": 415,
+        "partial_alpha": 0,
+        "off_palette": 0,
+        "colors": 14,
+        "orphans": 25,
+        "l_corners": 0,
+        "outline_gaps": 0,
+        "bbox": [
+          7,
+          20,
+          25,
+          47
+        ]
+      },
+      {
+        "file": "base/frames/toddler_cry1.png",
+        "variant": "base",
+        "frame": "toddler_cry1",
+        "visible": 397,
+        "partial_alpha": 0,
+        "off_palette": 0,
+        "colors": 14,
+        "orphans": 25,
+        "l_corners": 0,
+        "outline_gaps": 0,
+        "bbox": [
+          7,
+          21,
+          25,
+          47
+        ]
+      },
+      {
+        "file": "base/frames/toddler_eat0.png",
+        "variant": "base",
+        "frame": "toddler_eat0",
+        "visible": 415,
+        "partial_alpha": 0,
+        "off_palette": 0,
+        "colors": 13,
+        "orphans": 19,
+        "l_corners": 0,
+        "outline_gaps": 0,
+        "bbox": [
+          7,
+          20,
+          25,
+          47
+        ]
+      },
+      {
+        "file": "base/frames/toddler_eat1.png",
+        "variant": "base",
+        "frame": "toddler_eat1",
+        "visible": 415,
+        "partial_alpha": 0,
+        "off_palette": 0,
+        "colors": 13,
+        "orphans": 23,
+        "l_corners": 0,
+        "outline_gaps": 0,
+        "bbox": [
+          7,
+          20,
+          25,
+          47
+        ]
+      },
+      {
+        "file": "base/frames/child_idle0.png",
+        "variant": "base",
+        "frame": "child_idle0",
+        "visible": 479,
+        "partial_alpha": 0,
+        "off_palette": 0,
+        "colors": 13,
+        "orphans": 22,
+        "l_corners": 0,
+        "outline_gaps": 0,
+        "bbox": [
+          7,
+          14,
+          25,
+          47
+        ]
+      },
+      {
+        "file": "base/frames/child_idle1.png",
+        "variant": "base",
+        "frame": "child_idle1",
+        "visible": 463,
+        "partial_alpha": 0,
+        "off_palette": 0,
+        "colors": 13,
+        "orphans": 22,
+        "l_corners": 0,
+        "outline_gaps": 0,
+        "bbox": [
+          7,
+          15,
+          25,
+          47
+        ]
+      },
+      {
+        "file": "base/frames/child_cry0.png",
+        "variant": "base",
+        "frame": "child_cry0",
+        "visible": 479,
+        "partial_alpha": 0,
+        "off_palette": 0,
+        "colors": 14,
+        "orphans": 28,
+        "l_corners": 0,
+        "outline_gaps": 0,
+        "bbox": [
+          7,
+          14,
+          25,
+          47
+        ]
+      },
+      {
+        "file": "base/frames/child_cry1.png",
+        "variant": "base",
+        "frame": "child_cry1",
+        "visible": 463,
+        "partial_alpha": 0,
+        "off_palette": 0,
+        "colors": 14,
+        "orphans": 28,
+        "l_corners": 0,
+        "outline_gaps": 0,
+        "bbox": [
+          7,
+          15,
+          25,
+          47
+        ]
+      },
+      {
+        "file": "base/frames/child_eat0.png",
+        "variant": "base",
+        "frame": "child_eat0",
+        "visible": 479,
+        "partial_alpha": 0,
+        "off_palette": 0,
+        "colors": 13,
+        "orphans": 22,
+        "l_corners": 0,
+        "outline_gaps": 0,
+        "bbox": [
+          7,
+          14,
+          25,
+          47
+        ]
+      },
+      {
+        "file": "base/frames/child_eat1.png",
+        "variant": "base",
+        "frame": "child_eat1",
+        "visible": 479,
+        "partial_alpha": 0,
+        "off_palette": 0,
+        "colors": 13,
+        "orphans": 26,
+        "l_corners": 0,
+        "outline_gaps": 0,
+        "bbox": [
+          7,
+          14,
+          25,
+          47
+        ]
+      },
+      {
+        "file": "base/frames/teen_idle0.png",
+        "variant": "base",
+        "frame": "teen_idle0",
+        "visible": 561,
+        "partial_alpha": 0,
+        "off_palette": 0,
+        "colors": 13,
+        "orphans": 30,
+        "l_corners": 0,
+        "outline_gaps": 0,
+        "bbox": [
+          7,
+          8,
+          25,
+          47
+        ]
+      },
+      {
+        "file": "base/frames/teen_idle1.png",
+        "variant": "base",
+        "frame": "teen_idle1",
+        "visible": 545,
+        "partial_alpha": 0,
+        "off_palette": 0,
+        "colors": 13,
+        "orphans": 30,
+        "l_corners": 0,
+        "outline_gaps": 0,
+        "bbox": [
+          7,
+          9,
+          25,
+          47
+        ]
+      },
+      {
+        "file": "base/frames/teen_cry0.png",
+        "variant": "base",
+        "frame": "teen_cry0",
+        "visible": 561,
+        "partial_alpha": 0,
+        "off_palette": 0,
+        "colors": 14,
+        "orphans": 36,
+        "l_corners": 0,
+        "outline_gaps": 0,
+        "bbox": [
+          7,
+          8,
+          25,
+          47
+        ]
+      },
+      {
+        "file": "base/frames/teen_cry1.png",
+        "variant": "base",
+        "frame": "teen_cry1",
+        "visible": 545,
+        "partial_alpha": 0,
+        "off_palette": 0,
+        "colors": 14,
+        "orphans": 36,
+        "l_corners": 0,
+        "outline_gaps": 0,
+        "bbox": [
+          7,
+          9,
+          25,
+          47
+        ]
+      },
+      {
+        "file": "base/frames/teen_eat0.png",
+        "variant": "base",
+        "frame": "teen_eat0",
+        "visible": 561,
+        "partial_alpha": 0,
+        "off_palette": 0,
+        "colors": 13,
+        "orphans": 30,
+        "l_corners": 0,
+        "outline_gaps": 0,
+        "bbox": [
+          7,
+          8,
+          25,
+          47
+        ]
+      },
+      {
+        "file": "base/frames/teen_eat1.png",
+        "variant": "base",
+        "frame": "teen_eat1",
+        "visible": 561,
+        "partial_alpha": 0,
+        "off_palette": 0,
+        "colors": 13,
+        "orphans": 34,
+        "l_corners": 0,
+        "outline_gaps": 0,
+        "bbox": [
+          7,
+          8,
+          25,
+          47
+        ]
+      },
+      {
+        "file": "base/frames/adult_idle0.png",
+        "variant": "base",
+        "frame": "adult_idle0",
+        "visible": 701,
+        "partial_alpha": 0,
+        "off_palette": 0,
+        "colors": 13,
+        "orphans": 27,
+        "l_corners": 0,
+        "outline_gaps": 0,
+        "bbox": [
+          7,
+          2,
+          25,
+          47
+        ]
+      },
+      {
+        "file": "base/frames/adult_idle1.png",
+        "variant": "base",
+        "frame": "adult_idle1",
+        "visible": 683,
+        "partial_alpha": 0,
+        "off_palette": 0,
+        "colors": 13,
+        "orphans": 27,
+        "l_corners": 0,
+        "outline_gaps": 0,
+        "bbox": [
+          7,
+          3,
+          25,
+          47
+        ]
+      },
+      {
+        "file": "base/frames/adult_cry0.png",
+        "variant": "base",
+        "frame": "adult_cry0",
+        "visible": 701,
+        "partial_alpha": 0,
+        "off_palette": 0,
+        "colors": 14,
+        "orphans": 33,
+        "l_corners": 0,
+        "outline_gaps": 0,
+        "bbox": [
+          7,
+          2,
+          25,
+          47
+        ]
+      },
+      {
+        "file": "base/frames/adult_cry1.png",
+        "variant": "base",
+        "frame": "adult_cry1",
+        "visible": 683,
+        "partial_alpha": 0,
+        "off_palette": 0,
+        "colors": 14,
+        "orphans": 33,
+        "l_corners": 0,
+        "outline_gaps": 0,
+        "bbox": [
+          7,
+          3,
+          25,
+          47
+        ]
+      },
+      {
+        "file": "base/frames/adult_eat0.png",
+        "variant": "base",
+        "frame": "adult_eat0",
+        "visible": 701,
+        "partial_alpha": 0,
+        "off_palette": 0,
+        "colors": 13,
+        "orphans": 27,
+        "l_corners": 0,
+        "outline_gaps": 0,
+        "bbox": [
+          7,
+          2,
+          25,
+          47
+        ]
+      },
+      {
+        "file": "base/frames/adult_eat1.png",
+        "variant": "base",
+        "frame": "adult_eat1",
+        "visible": 701,
+        "partial_alpha": 0,
+        "off_palette": 0,
+        "colors": 13,
+        "orphans": 31,
+        "l_corners": 0,
+        "outline_gaps": 0,
+        "bbox": [
+          7,
+          2,
+          25,
+          47
+        ]
+      }
+    ]
+  },
+  "pixelspec": {
+    "name": "player_girl",
+    "schema": "codeart2d.pixelspec.v1",
+    "canvas": [
+      32,
+      48
+    ],
+    "anchor_px": [
+      16,
+      47
+    ],
+    "outline": "solid",
+    "variants": {
+      "base": "base"
+    },
+    "frames": [
+      {
+        "index": 0,
+        "name": "baby_idle0",
+        "file": "frames/baby_idle0.png"
+      },
+      {
+        "index": 1,
+        "name": "baby_idle1",
+        "file": "frames/baby_idle1.png"
+      },
+      {
+        "index": 2,
+        "name": "baby_cry0",
+        "file": "frames/baby_cry0.png"
+      },
+      {
+        "index": 3,
+        "name": "baby_cry1",
+        "file": "frames/baby_cry1.png"
+      },
+      {
+        "index": 4,
+        "name": "baby_eat0",
+        "file": "frames/baby_eat0.png"
+      },
+      {
+        "index": 5,
+        "name": "baby_eat1",
+        "file": "frames/baby_eat1.png"
+      },
+      {
+        "index": 6,
+        "name": "toddler_idle0",
+        "file": "frames/toddler_idle0.png"
+      },
+      {
+        "index": 7,
+        "name": "toddler_idle1",
+        "file": "frames/toddler_idle1.png"
+      },
+      {
+        "index": 8,
+        "name": "toddler_cry0",
+        "file": "frames/toddler_cry0.png"
+      },
+      {
+        "index": 9,
+        "name": "toddler_cry1",
+        "file": "frames/toddler_cry1.png"
+      },
+      {
+        "index": 10,
+        "name": "toddler_eat0",
+        "file": "frames/toddler_eat0.png"
+      },
+      {
+        "index": 11,
+        "name": "toddler_eat1",
+        "file": "frames/toddler_eat1.png"
+      },
+      {
+        "index": 12,
+        "name": "child_idle0",
+        "file": "frames/child_idle0.png"
+      },
+      {
+        "index": 13,
+        "name": "child_idle1",
+        "file": "frames/child_idle1.png"
+      },
+      {
+        "index": 14,
+        "name": "child_cry0",
+        "file": "frames/child_cry0.png"
+      },
+      {
+        "index": 15,
+        "name": "child_cry1",
+        "file": "frames/child_cry1.png"
+      },
+      {
+        "index": 16,
+        "name": "child_eat0",
+        "file": "frames/child_eat0.png"
+      },
+      {
+        "index": 17,
+        "name": "child_eat1",
+        "file": "frames/child_eat1.png"
+      },
+      {
+        "index": 18,
+        "name": "teen_idle0",
+        "file": "frames/teen_idle0.png"
+      },
+      {
+        "index": 19,
+        "name": "teen_idle1",
+        "file": "frames/teen_idle1.png"
+      },
+      {
+        "index": 20,
+        "name": "teen_cry0",
+        "file": "frames/teen_cry0.png"
+      },
+      {
+        "index": 21,
+        "name": "teen_cry1",
+        "file": "frames/teen_cry1.png"
+      },
+      {
+        "index": 22,
+        "name": "teen_eat0",
+        "file": "frames/teen_eat0.png"
+      },
+      {
+        "index": 23,
+        "name": "teen_eat1",
+        "file": "frames/teen_eat1.png"
+      },
+      {
+        "index": 24,
+        "name": "adult_idle0",
+        "file": "frames/adult_idle0.png"
+      },
+      {
+        "index": 25,
+        "name": "adult_idle1",
+        "file": "frames/adult_idle1.png"
+      },
+      {
+        "index": 26,
+        "name": "adult_cry0",
+        "file": "frames/adult_cry0.png"
+      },
+      {
+        "index": 27,
+        "name": "adult_cry1",
+        "file": "frames/adult_cry1.png"
+      },
+      {
+        "index": 28,
+        "name": "adult_eat0",
+        "file": "frames/adult_eat0.png"
+      },
+      {
+        "index": 29,
+        "name": "adult_eat1",
+        "file": "frames/adult_eat1.png"
+      }
+    ]
+  }
+}

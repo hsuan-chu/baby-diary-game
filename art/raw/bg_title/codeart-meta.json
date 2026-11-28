@@ -1,0 +1,142 @@
+{
+  "schema": "codeart2d.codeart_meta.v1",
+  "art_source": "code",
+  "placeholder": false,
+  "disclosure": "code-drawn, no image model",
+  "generator": "render_pixelspec.py",
+  "spec_sha256": "1abf69fb8ceb397d9cac38f67ac87cad87e6b673a7d8e95bf5994c3c80cdca54",
+  "renderer": {
+    "name": "codeart_core.render_pixelspec",
+    "version": "1.1"
+  },
+  "palette": {
+    "colors": {
+      "k": "#6a4a3a",
+      "q": "#fdf0e2",
+      "Q": "#f6e4cf",
+      "l": "#f3d9b1",
+      "L": "#e8c89a",
+      "m": "#e2a86b",
+      "M": "#c98f55",
+      "d": "#a5805f",
+      "r": "#c0566e",
+      "R": "#a8455c",
+      "p": "#e07d93",
+      "P": "#f2a3b4",
+      "s": "#bfe3f2",
+      "S": "#a6d3e8",
+      "w": "#ffffff",
+      "g": "#8fbf7a",
+      "G": "#6fa35c",
+      "b": "#8ec5e8",
+      "y": "#ffd34e",
+      "c": "#c69c6d",
+      "h": "#b5d99e",
+      "Y": "#e2a86b",
+      "x": "#d08566",
+      "X": "#a8604a"
+    },
+    "variants": {}
+  },
+  "outputs": [
+    {
+      "path": "base/frames/bg_title.png",
+      "sha256": "1e584bc169491732cbc62607cb129b981b4bb7d13483cc543e532cb9f7e7683c",
+      "bytes": 2615
+    }
+  ],
+  "qa": {
+    "status": "pass",
+    "method": "render_pixelspec.py: every published frame PNG is read back and measured with codeart_core.qa_pixels against the resolved palette of its variant (alpha census, exact palette lookup and, with an outline, 4-neighbour outline gaps and L-corners); each check is the worst frame against its gate in codeart_core.QA_PIXEL_GATES",
+    "notProven": [
+      "Readability, silhouette and appeal at game scale; check them on a review sheet (pixel_qa.py --review).",
+      "Motion, timing and spacing between frames; numbers do not judge animation quality.",
+      "That the art matches the brief and the intent of the spec.",
+      "Outline continuity and L-corners: the spec has no outline, so they were not measured."
+    ],
+    "checks": [
+      {
+        "id": "partial_alpha",
+        "status": "pass",
+        "value": 0,
+        "threshold": 0
+      },
+      {
+        "id": "off_palette",
+        "status": "pass",
+        "value": 0,
+        "threshold": 0
+      },
+      {
+        "id": "outline_gaps",
+        "status": "skipped",
+        "value": null,
+        "threshold": 0
+      },
+      {
+        "id": "l_corners",
+        "status": "skipped",
+        "value": null,
+        "threshold": 10
+      }
+    ],
+    "inputs": [
+      {
+        "path": "../../specs/bg_title.pixelspec.json",
+        "sha256": "1abf69fb8ceb397d9cac38f67ac87cad87e6b673a7d8e95bf5994c3c80cdca54",
+        "bytes": 8076
+      }
+    ],
+    "outputs": [
+      {
+        "path": "base/frames/bg_title.png",
+        "sha256": "1e584bc169491732cbc62607cb129b981b4bb7d13483cc543e532cb9f7e7683c",
+        "bytes": 2615
+      }
+    ],
+    "tool": {
+      "name": "render_pixelspec.py",
+      "version": "0.6.0"
+    },
+    "frames": [
+      {
+        "file": "base/frames/bg_title.png",
+        "variant": "base",
+        "frame": "bg_title",
+        "visible": 57600,
+        "partial_alpha": 0,
+        "off_palette": 0,
+        "colors": 12,
+        "orphans": 2777,
+        "l_corners": null,
+        "outline_gaps": null,
+        "bbox": [
+          0,
+          0,
+          320,
+          180
+        ]
+      }
+    ]
+  },
+  "pixelspec": {
+    "name": "bg_title",
+    "schema": "codeart2d.pixelspec.v1",
+    "canvas": [
+      320,
+      180
+    ],
+    "anchor_px": null,
+    "outline": "none",
+    "variants": {
+      "base": "base"
+    },
+    "frames": [
+      {
+        "index": null,
+        "name": null,
+        "file": "frames/bg_title.png"
+      }
+    ]
+  }
+}

@@ -1,0 +1,48 @@
+{
+ "schema": "codeart2d.pixelspec.v1",
+ "name": "outfit_thumbs_girl",
+ "canvas": [
+  16,
+  16
+ ],
+ "palette": {
+  "k": "#6a4a3a",
+  "s": "#fbdcc0",
+  "S": "#eab58e",
+  "u": "#ffffff",
+  "c": "#d64f72",
+  "C": "#b03a5a",
+  "n": "#d64f72",
+  "N": "#b03a5a",
+  "a": "#ffd34e"
+ },
+ "outline": {
+  "mode": "solid",
+  "color": "k"
+ },
+ "layers": [
+  {
+   "name": "art",
+   "origin": [
+    1,
+    1
+   ],
+   "rows": [
+    "..............",
+    "....cccccC....",
+    ".ccccccccCCCC.",
+    ".ccccccccCCCC.",
+    ".ccccccccCCCC.",
+    "....aaaaaa....",
+    "....nnnnnN....",
+    "....nnnnnN....",
+    "...nnnnnnnN...",
+    "...nnnnnnnN...",
+    "..nnnnnnnnnN..",
+    "..nnnnnnnnnN..",
+    ".nnnnnnnnnnnN.",
+    ".nnnnnnnnnnnN."
+   ]
+  }
+ ]
+}

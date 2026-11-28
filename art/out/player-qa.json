@@ -1,0 +1,403 @@
+{
+  "status": "pass",
+  "method": "pixel_qa.py: every input PNG is loaded as 8-bit RGBA and measured with codeart_core.qa_pixels (alpha census, exact palette lookup, 4-neighbour outline gaps and L-corners against codeart_core.QA_PIXEL_GATES); optional codeart_core.detect_grid, an anchor bounds check and forge_core.seam_report on the frame loop; each check is valued at the worst frame",
+  "notProven": [
+    "Readability, silhouette and appeal at game scale; look at the review sheet.",
+    "Motion quality, timing and spacing; the onion row and loop seam only flag symptoms.",
+    "That the frames share a registered root; the anchor is only checked to lie inside each canvas."
+  ],
+  "checks": [
+    {
+      "id": "partial_alpha",
+      "status": "pass",
+      "value": 0,
+      "threshold": 0
+    },
+    {
+      "id": "off_palette",
+      "status": "pass",
+      "value": 0,
+      "threshold": 0
+    },
+    {
+      "id": "outline_gaps",
+      "status": "pass",
+      "value": 0,
+      "threshold": 0
+    },
+    {
+      "id": "l_corners",
+      "status": "pass",
+      "value": 8,
+      "threshold": 10
+    },
+    {
+      "id": "anchor",
+      "status": "pass",
+      "value": [
+        16.0,
+        47.0
+      ],
+      "threshold": "inside [0, width] x [0, height]"
+    },
+    {
+      "id": "same_size",
+      "status": "pass",
+      "value": [
+        [
+          32,
+          48
+        ]
+      ],
+      "threshold": "one canvas size"
+    }
+  ],
+  "inputs": [
+    {
+      "path": "player-v1/base/frames/boy_adult.png",
+      "sha256": "c1d3a95bdead5a4f659a959452c2dd93e1edee9414c7f2d9490be8ba85ddbe95",
+      "bytes": 497
+    },
+    {
+      "path": "player-v1/base/frames/boy_baby.png",
+      "sha256": "3d5e243ad48bd78c0a303f1d68b98d1c44fbb45506d91dffcf563d61974ba978",
+      "bytes": 425
+    },
+    {
+      "path": "player-v1/base/frames/boy_baby_cry.png",
+      "sha256": "e183c48cfcb13b931b686eb7a3444af7dea3ba0e94cf0766309ceafd5656391a",
+      "bytes": 433
+    },
+    {
+      "path": "player-v1/base/frames/boy_child.png",
+      "sha256": "0cc6c5e33b11a817312a3c968a7153f14c4a5d3a0b75e2f66ca143b84de89c8b",
+      "bytes": 474
+    },
+    {
+      "path": "player-v1/base/frames/boy_teen.png",
+      "sha256": "3a2f0d637249bce1978be7e5816c7243ea07ad0938404c9a2ad6cdbdb8271a92",
+      "bytes": 477
+    },
+    {
+      "path": "player-v1/base/frames/boy_toddler.png",
+      "sha256": "e00faf87bb8c5d174fefd3acec9901262320a2e1f403bcffc220184d41039104",
+      "bytes": 488
+    },
+    {
+      "path": "player-v1/base/frames/girl_adult.png",
+      "sha256": "edd6659e340d594e9936671f33fc02f3fcd2c6c530b9eadbb001376059267748",
+      "bytes": 533
+    },
+    {
+      "path": "player-v1/base/frames/girl_baby.png",
+      "sha256": "27c44297ab206d6374e7557b6dec69a6f0542f35a30f4cf3891cabc4504adc91",
+      "bytes": 502
+    },
+    {
+      "path": "player-v1/base/frames/girl_baby_cry.png",
+      "sha256": "b3069c9c89a671f976acca494cb4c328f54a78a9b4752c89b236af1c7b1a7cac",
+      "bytes": 523
+    },
+    {
+      "path": "player-v1/base/frames/girl_child.png",
+      "sha256": "5764c555fcaab7895bfbbf17e02845573261b7a7c8afbc01c112d11d549bad94",
+      "bytes": 557
+    },
+    {
+      "path": "player-v1/base/frames/girl_teen.png",
+      "sha256": "8b3f44592ba87c432c739b0c709bb75d2d26c036822e13be77dc8c0c35518e9f",
+      "bytes": 564
+    },
+    {
+      "path": "player-v1/base/frames/girl_toddler.png",
+      "sha256": "4e2fe3d090bc5bf735c586633c80159e38efb7205ade99d3a181cdfd61d32161",
+      "bytes": 485
+    },
+    {
+      "path": "player-v1/codeart-meta.json",
+      "sha256": "a70250b2fdb43208c210df0ed9c70fee4c388b13ac5a863d1449f69465ec8358",
+      "bytes": 12646
+    }
+  ],
+  "outputs": [
+    {
+      "path": "player-qa-review.png",
+      "sha256": "55fcf174ac61ef9aa2266dd95fc6da751b70acc7021365b42634d9a67e77cb67",
+      "bytes": 88588
+    }
+  ],
+  "tool": {
+    "name": "pixel_qa.py",
+    "version": "0.6.0"
+  },
+  "frames": [
+    {
+      "file": "player-v1/base/frames/boy_adult.png",
+      "size": [
+        32,
+        48
+      ],
+      "source_mode": "RGBA",
+      "visible": 612,
+      "partial_alpha": 0,
+      "off_palette": 0,
+      "colors": 14,
+      "orphans": 15,
+      "l_corners": 0,
+      "outline_gaps": 0,
+      "bbox": [
+        7,
+        1,
+        25,
+        47
+      ],
+      "ground_gap_px": 0.0
+    },
+    {
+      "file": "player-v1/base/frames/boy_baby.png",
+      "size": [
+        32,
+        48
+      ],
+      "source_mode": "RGBA",
+      "visible": 308,
+      "partial_alpha": 0,
+      "off_palette": 0,
+      "colors": 11,
+      "orphans": 13,
+      "l_corners": 8,
+      "outline_gaps": 0,
+      "bbox": [
+        7,
+        24,
+        25,
+        47
+      ],
+      "ground_gap_px": 0.0
+    },
+    {
+      "file": "player-v1/base/frames/boy_baby_cry.png",
+      "size": [
+        32,
+        48
+      ],
+      "source_mode": "RGBA",
+      "visible": 308,
+      "partial_alpha": 0,
+      "off_palette": 0,
+      "colors": 11,
+      "orphans": 19,
+      "l_corners": 8,
+      "outline_gaps": 0,
+      "bbox": [
+        7,
+        24,
+        25,
+        47
+      ],
+      "ground_gap_px": 0.0
+    },
+    {
+      "file": "player-v1/base/frames/boy_child.png",
+      "size": [
+        32,
+        48
+      ],
+      "source_mode": "RGBA",
+      "visible": 432,
+      "partial_alpha": 0,
+      "off_palette": 0,
+      "colors": 14,
+      "orphans": 15,
+      "l_corners": 0,
+      "outline_gaps": 0,
+      "bbox": [
+        8,
+        13,
+        24,
+        47
+      ],
+      "ground_gap_px": 0.0
+    },
+    {
+      "file": "player-v1/base/frames/boy_teen.png",
+      "size": [
+        32,
+        48
+      ],
+      "source_mode": "RGBA",
+      "visible": 504,
+      "partial_alpha": 0,
+      "off_palette": 0,
+      "colors": 14,
+      "orphans": 15,
+      "l_corners": 0,
+      "outline_gaps": 0,
+      "bbox": [
+        8,
+        7,
+        24,
+        47
+      ],
+      "ground_gap_px": 0.0
+    },
+    {
+      "file": "player-v1/base/frames/boy_toddler.png",
+      "size": [
+        32,
+        48
+      ],
+      "source_mode": "RGBA",
+      "visible": 372,
+      "partial_alpha": 0,
+      "off_palette": 0,
+      "colors": 14,
+      "orphans": 15,
+      "l_corners": 0,
+      "outline_gaps": 0,
+      "bbox": [
+        7,
+        19,
+        25,
+        47
+      ],
+      "ground_gap_px": 0.0
+    },
+    {
+      "file": "player-v1/base/frames/girl_adult.png",
+      "size": [
+        32,
+        48
+      ],
+      "source_mode": "RGBA",
+      "visible": 667,
+      "partial_alpha": 0,
+      "off_palette": 0,
+      "colors": 12,
+      "orphans": 13,
+      "l_corners": 2,
+      "outline_gaps": 0,
+      "bbox": [
+        7,
+        2,
+        25,
+        47
+      ],
+      "ground_gap_px": 0.0
+    },
+    {
+      "file": "player-v1/base/frames/girl_baby.png",
+      "size": [
+        32,
+        48
+      ],
+      "source_mode": "RGBA",
+      "visible": 343,
+      "partial_alpha": 0,
+      "off_palette": 0,
+      "colors": 12,
+      "orphans": 8,
+      "l_corners": 6,
+      "outline_gaps": 0,
+      "bbox": [
+        7,
+        25,
+        25,
+        47
+      ],
+      "ground_gap_px": 0.0
+    },
+    {
+      "file": "player-v1/base/frames/girl_baby_cry.png",
+      "size": [
+        32,
+        48
+      ],
+      "source_mode": "RGBA",
+      "visible": 343,
+      "partial_alpha": 0,
+      "off_palette": 0,
+      "colors": 13,
+      "orphans": 14,
+      "l_corners": 6,
+      "outline_gaps": 0,
+      "bbox": [
+        7,
+        25,
+        25,
+        47
+      ],
+      "ground_gap_px": 0.0
+    },
+    {
+      "file": "player-v1/base/frames/girl_child.png",
+      "size": [
+        32,
+        48
+      ],
+      "source_mode": "RGBA",
+      "visible": 473,
+      "partial_alpha": 0,
+      "off_palette": 0,
+      "colors": 12,
+      "orphans": 13,
+      "l_corners": 0,
+      "outline_gaps": 0,
+      "bbox": [
+        7,
+        14,
+        25,
+        47
+      ],
+      "ground_gap_px": 0.0
+    },
+    {
+      "file": "player-v1/base/frames/girl_teen.png",
+      "size": [
+        32,
+        48
+      ],
+      "source_mode": "RGBA",
+      "visible": 547,
+      "partial_alpha": 0,
+      "off_palette": 0,
+      "colors": 12,
+      "orphans": 10,
+      "l_corners": 0,
+      "outline_gaps": 0,
+      "bbox": [
+        7,
+        8,
+        25,
+        47
+      ],
+      "ground_gap_px": 0.0
+    },
+    {
+      "file": "player-v1/base/frames/girl_toddler.png",
+      "size": [
+        32,
+        48
+      ],
+      "source_mode": "RGBA",
+      "visible": 403,
+      "partial_alpha": 0,
+      "off_palette": 0,
+      "colors": 12,
+      "orphans": 10,
+      "l_corners": 0,
+      "outline_gaps": 0,
+      "bbox": [
+        7,
+        20,
+        25,
+        47
+      ],
+      "ground_gap_px": 0.0
+    }
+  ],
+  "palette": {
+    "file": "player-v1/codeart-meta.json",
+    "variant": null
+  }
+}

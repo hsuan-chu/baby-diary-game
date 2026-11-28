@@ -1,0 +1,151 @@
+{
+  "schema": "codeart2d.codeart_meta.v1",
+  "art_source": "code",
+  "placeholder": false,
+  "disclosure": "code-drawn, no image model",
+  "generator": "render_pixelspec.py",
+  "spec_sha256": "b13210424a60b3982894544d24135fc2de89b3ba9ff6493f716ce57ee7461939",
+  "renderer": {
+    "name": "codeart_core.render_pixelspec",
+    "version": "1.1"
+  },
+  "palette": {
+    "colors": {
+      "k": "#6a4a3a",
+      "w": "#ffffff",
+      "W": "#e6dccf",
+      "e": "#4a3226",
+      "r": "#c0566e",
+      "R": "#8e3a4e",
+      "p": "#f28fad",
+      "P": "#e0607e",
+      "y": "#ffd34e",
+      "Y": "#e2a86b",
+      "o": "#ffa630",
+      "O": "#e07f1a",
+      "g": "#8fbf7a",
+      "G": "#5ea54e",
+      "b": "#8ec5e8",
+      "B": "#5f9cc8",
+      "t": "#f3d9b1",
+      "T": "#e2a86b",
+      "c": "#a5805f",
+      "C": "#6f4630",
+      "s": "#b5a79a",
+      "S": "#8a7e74",
+      "a": "#e94b4b",
+      "A": "#b8333b"
+    },
+    "variants": {}
+  },
+  "outputs": [
+    {
+      "path": "base/frames/marker.png",
+      "sha256": "58361a8f95ec392dd8bab775b106912cc30a8deb20a49b0a02c17d30ac380123",
+      "bytes": 157
+    },
+    {
+      "path": "preview-x4.png",
+      "sha256": "15a67401d19fd99e2b6f8518b074e40dc8b3895eaaf9ce4a56b8f84923308c65",
+      "bytes": 181
+    }
+  ],
+  "qa": {
+    "status": "pass",
+    "method": "render_pixelspec.py: every published frame PNG is read back and measured with codeart_core.qa_pixels against the resolved palette of its variant (alpha census, exact palette lookup and, with an outline, 4-neighbour outline gaps and L-corners); each check is the worst frame against its gate in codeart_core.QA_PIXEL_GATES",
+    "notProven": [
+      "Readability, silhouette and appeal at game scale; check them on a review sheet (pixel_qa.py --review).",
+      "Motion, timing and spacing between frames; numbers do not judge animation quality.",
+      "That the art matches the brief and the intent of the spec."
+    ],
+    "checks": [
+      {
+        "id": "partial_alpha",
+        "status": "pass",
+        "value": 0,
+        "threshold": 0
+      },
+      {
+        "id": "off_palette",
+        "status": "pass",
+        "value": 0,
+        "threshold": 0
+      },
+      {
+        "id": "outline_gaps",
+        "status": "pass",
+        "value": 0,
+        "threshold": 0
+      },
+      {
+        "id": "l_corners",
+        "status": "pass",
+        "value": 0,
+        "threshold": 10
+      }
+    ],
+    "inputs": [
+      {
+        "path": "../../specs/marker.pixelspec.json",
+        "sha256": "b13210424a60b3982894544d24135fc2de89b3ba9ff6493f716ce57ee7461939",
+        "bytes": 802
+      }
+    ],
+    "outputs": [
+      {
+        "path": "base/frames/marker.png",
+        "sha256": "58361a8f95ec392dd8bab775b106912cc30a8deb20a49b0a02c17d30ac380123",
+        "bytes": 157
+      }
+    ],
+    "tool": {
+      "name": "render_pixelspec.py",
+      "version": "0.6.0"
+    },
+    "frames": [
+      {
+        "file": "base/frames/marker.png",
+        "variant": "base",
+        "frame": "marker",
+        "visible": 39,
+        "partial_alpha": 0,
+        "off_palette": 0,
+        "colors": 4,
+        "orphans": 7,
+        "l_corners": 0,
+        "outline_gaps": 0,
+        "bbox": [
+          0,
+          0,
+          8,
+          7
+        ]
+      }
+    ]
+  },
+  "pixelspec": {
+    "name": "marker",
+    "schema": "codeart2d.pixelspec.v1",
+    "canvas": [
+      8,
+      7
+    ],
+    "anchor_px": null,
+    "outline": "solid",
+    "variants": {
+      "base": "base"
+    },
+    "frames": [
+      {
+        "index": null,
+        "name": null,
+        "file": "frames/marker.png"
+      }
+    ],
+    "preview": {
+      "file": "preview-x4.png",
+      "scale": 4,
+      "layout": "rows are variants, columns are distinct frames"
+    }
+  }
+}

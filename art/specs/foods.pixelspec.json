@@ -1,0 +1,196 @@
+{
+ "schema": "codeart2d.pixelspec.v1",
+ "name": "foods",
+ "canvas": [
+  16,
+  16
+ ],
+ "palette": {
+  "k": "#6a4a3a",
+  "w": "#ffffff",
+  "W": "#e6dccf",
+  "e": "#4a3226",
+  "r": "#c0566e",
+  "R": "#8e3a4e",
+  "p": "#f28fad",
+  "P": "#e0607e",
+  "y": "#ffd34e",
+  "Y": "#e2a86b",
+  "o": "#ffa630",
+  "O": "#e07f1a",
+  "g": "#8fbf7a",
+  "G": "#5ea54e",
+  "b": "#8ec5e8",
+  "B": "#5f9cc8",
+  "t": "#f3d9b1",
+  "T": "#e2a86b",
+  "c": "#a5805f",
+  "C": "#6f4630",
+  "s": "#b5a79a",
+  "S": "#8a7e74",
+  "a": "#e94b4b",
+  "A": "#b8333b"
+ },
+ "outline": {
+  "mode": "solid",
+  "color": "k"
+ },
+ "poses": {
+  "food_apple": [
+   "......C.......",
+   "......Cgg.....",
+   "...aaaCaaa....",
+   "..aawaaaaaA...",
+   ".aawaaaaaaAA..",
+   ".aaaaaaaaaAA..",
+   ".aaaaaaaaaAA..",
+   ".aaaaaaaaaAA..",
+   "..aaaaaaaAA...",
+   "..aaaaaaaAA...",
+   "...aaAaaAA....",
+   "....A..AA.....",
+   "..............",
+   ".............."
+  ],
+  "food_onigiri": [
+   "......ww......",
+   ".....wwwW.....",
+   "....wwwwwW....",
+   "....wwwwwW....",
+   "...wwwwwwwW...",
+   "...wwwwwwwW...",
+   "..wwwwwwwwwW..",
+   "..wwwwwwwwwW..",
+   ".wwweeeeeewWW.",
+   ".wwweeeeeewWW.",
+   ".wwweeeeeewWW.",
+   "..WWeeeeeeWW..",
+   "..............",
+   ".............."
+  ],
+  "food_cake": [
+   "......aa......",
+   "......aA......",
+   "..wwwwwwwwwW..",
+   ".wwwwwwwwwwWW.",
+   ".ppppppppppPP.",
+   ".ttttttttttTT.",
+   ".ttttttttttTT.",
+   ".wwwwwwwwwwWW.",
+   ".ppppppppppPP.",
+   ".ttttttttttTT.",
+   ".ttttttttttTT.",
+   "..TTTTTTTTTT..",
+   "..............",
+   ".............."
+  ],
+  "food_donut": [
+   "..............",
+   "....pppppP....",
+   "..pppbpppppP..",
+   ".ppypppppypPP.",
+   ".pppppTTpppPP.",
+   "ppppT....TpppP",
+   "pbppT....TppyP",
+   "ppppT....TpppP",
+   ".TppppTTppppP.",
+   ".TTppypppbpPT.",
+   "..TTTpppppTT..",
+   "....TTTTTT....",
+   "..............",
+   ".............."
+  ],
+  "food_juice": [
+   "........r.....",
+   "........r.....",
+   "...wwwwwrwW...",
+   "...woooorooW..",
+   "...wooooooOW..",
+   "...wooooooOW..",
+   "...wooooooOW..",
+   "...wyyyoooOW..",
+   "...wooooooOW..",
+   "...wooooooOW..",
+   "...wooooooOW..",
+   "....WWWWWWW...",
+   "..............",
+   ".............."
+  ],
+  "food_pudding": [
+   "..............",
+   "......aa......",
+   ".....CCCC.....",
+   "....CCCCCC....",
+   "....yyyyyY....",
+   "...yyyyyyyY...",
+   "...ywyyyyyY...",
+   "..yyyyyyyyyY..",
+   "..yyyyyyyyyY..",
+   ".yyyyyyyyyyYY.",
+   "wwwwwwwwwwwwwW",
+   ".WWWWWWWWWWWW.",
+   "..............",
+   ".............."
+  ]
+ },
+ "layers": [
+  {
+   "name": "art",
+   "origin": [
+    1,
+    1
+   ],
+   "rows": "food_apple"
+  }
+ ],
+ "frames": [
+  {
+   "name": "food_apple",
+   "layers": {
+    "art": {
+     "rows": "food_apple"
+    }
+   }
+  },
+  {
+   "name": "food_onigiri",
+   "layers": {
+    "art": {
+     "rows": "food_onigiri"
+    }
+   }
+  },
+  {
+   "name": "food_cake",
+   "layers": {
+    "art": {
+     "rows": "food_cake"
+    }
+   }
+  },
+  {
+   "name": "food_donut",
+   "layers": {
+    "art": {
+     "rows": "food_donut"
+    }
+   }
+  },
+  {
+   "name": "food_juice",
+   "layers": {
+    "art": {
+     "rows": "food_juice"
+    }
+   }
+  },
+  {
+   "name": "food_pudding",
+   "layers": {
+    "art": {
+     "rows": "food_pudding"
+    }
+   }
+  }
+ ]
+}

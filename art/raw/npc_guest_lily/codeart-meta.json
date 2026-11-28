@@ -1,0 +1,237 @@
+{
+  "schema": "codeart2d.codeart_meta.v1",
+  "art_source": "code",
+  "placeholder": false,
+  "disclosure": "code-drawn, no image model",
+  "generator": "render_pixelspec.py",
+  "spec_sha256": "560c25d3f87078f0f5c04d58dcf821b0d7e8f10d32ddac8ce012e636810e3bf3",
+  "renderer": {
+    "name": "codeart_core.render_pixelspec",
+    "version": "1.1"
+  },
+  "palette": {
+    "colors": {
+      "k": "#6a4a3a",
+      "s": "#fbdcc0",
+      "S": "#eab58e",
+      "h": "#f2d36b",
+      "H": "#d4b048",
+      "e": "#4a3226",
+      "w": "#ffffff",
+      "b": "#f4a0a0",
+      "m": "#c0566e",
+      "c": "#8fbf7a",
+      "C": "#6fa35c",
+      "n": "#8fbf7a",
+      "N": "#6fa35c",
+      "o": "#c0566e",
+      "O": "#8e3a4e",
+      "u": "#ffffff",
+      "U": "#e6dccf",
+      "a": "#ffd34e"
+    },
+    "variants": {}
+  },
+  "outputs": [
+    {
+      "path": "base/frames/teen_idle0.png",
+      "sha256": "fb67fe7fcbd808e28b9d855652831976642c5439c669605e2a571c0ceaf7b29b",
+      "bytes": 519
+    },
+    {
+      "path": "base/frames/teen_idle1.png",
+      "sha256": "d0c9ce4dc429dab4bc395bba867d79c1c69c9e5bafeef782fa1060484443d7f1",
+      "bytes": 495
+    },
+    {
+      "path": "base/frames/adult_idle0.png",
+      "sha256": "db0127f97c764b379492186c780ceca84b999a4e9f5dd85d298d7b7670b28835",
+      "bytes": 502
+    },
+    {
+      "path": "base/frames/adult_idle1.png",
+      "sha256": "86acd018aebf9caba6eea864a3458210256dee451eadc35bf7d44276d6a24be0",
+      "bytes": 474
+    }
+  ],
+  "qa": {
+    "status": "pass",
+    "method": "render_pixelspec.py: every published frame PNG is read back and measured with codeart_core.qa_pixels against the resolved palette of its variant (alpha census, exact palette lookup and, with an outline, 4-neighbour outline gaps and L-corners); each check is the worst frame against its gate in codeart_core.QA_PIXEL_GATES",
+    "notProven": [
+      "Readability, silhouette and appeal at game scale; check them on a review sheet (pixel_qa.py --review).",
+      "Motion, timing and spacing between frames; numbers do not judge animation quality.",
+      "That the art matches the brief and the intent of the spec."
+    ],
+    "checks": [
+      {
+        "id": "partial_alpha",
+        "status": "pass",
+        "value": 0,
+        "threshold": 0
+      },
+      {
+        "id": "off_palette",
+        "status": "pass",
+        "value": 0,
+        "threshold": 0
+      },
+      {
+        "id": "outline_gaps",
+        "status": "pass",
+        "value": 0,
+        "threshold": 0
+      },
+      {
+        "id": "l_corners",
+        "status": "pass",
+        "value": 2,
+        "threshold": 10
+      }
+    ],
+    "inputs": [
+      {
+        "path": "../../specs/npc_guest_lily.pixelspec.json",
+        "sha256": "560c25d3f87078f0f5c04d58dcf821b0d7e8f10d32ddac8ce012e636810e3bf3",
+        "bytes": 9175
+      }
+    ],
+    "outputs": [
+      {
+        "path": "base/frames/teen_idle0.png",
+        "sha256": "fb67fe7fcbd808e28b9d855652831976642c5439c669605e2a571c0ceaf7b29b",
+        "bytes": 519
+      },
+      {
+        "path": "base/frames/teen_idle1.png",
+        "sha256": "d0c9ce4dc429dab4bc395bba867d79c1c69c9e5bafeef782fa1060484443d7f1",
+        "bytes": 495
+      },
+      {
+        "path": "base/frames/adult_idle0.png",
+        "sha256": "db0127f97c764b379492186c780ceca84b999a4e9f5dd85d298d7b7670b28835",
+        "bytes": 502
+      },
+      {
+        "path": "base/frames/adult_idle1.png",
+        "sha256": "86acd018aebf9caba6eea864a3458210256dee451eadc35bf7d44276d6a24be0",
+        "bytes": 474
+      }
+    ],
+    "tool": {
+      "name": "render_pixelspec.py",
+      "version": "0.6.0"
+    },
+    "frames": [
+      {
+        "file": "base/frames/teen_idle0.png",
+        "variant": "base",
+        "frame": "teen_idle0",
+        "visible": 538,
+        "partial_alpha": 0,
+        "off_palette": 0,
+        "colors": 13,
+        "orphans": 9,
+        "l_corners": 0,
+        "outline_gaps": 0,
+        "bbox": [
+          7,
+          9,
+          25,
+          47
+        ]
+      },
+      {
+        "file": "base/frames/teen_idle1.png",
+        "variant": "base",
+        "frame": "teen_idle1",
+        "visible": 522,
+        "partial_alpha": 0,
+        "off_palette": 0,
+        "colors": 12,
+        "orphans": 9,
+        "l_corners": 0,
+        "outline_gaps": 0,
+        "bbox": [
+          7,
+          10,
+          25,
+          47
+        ]
+      },
+      {
+        "file": "base/frames/adult_idle0.png",
+        "variant": "base",
+        "frame": "adult_idle0",
+        "visible": 656,
+        "partial_alpha": 0,
+        "off_palette": 0,
+        "colors": 13,
+        "orphans": 12,
+        "l_corners": 2,
+        "outline_gaps": 0,
+        "bbox": [
+          7,
+          3,
+          25,
+          47
+        ]
+      },
+      {
+        "file": "base/frames/adult_idle1.png",
+        "variant": "base",
+        "frame": "adult_idle1",
+        "visible": 638,
+        "partial_alpha": 0,
+        "off_palette": 0,
+        "colors": 12,
+        "orphans": 12,
+        "l_corners": 2,
+        "outline_gaps": 0,
+        "bbox": [
+          7,
+          4,
+          25,
+          47
+        ]
+      }
+    ]
+  },
+  "pixelspec": {
+    "name": "guest_lily",
+    "schema": "codeart2d.pixelspec.v1",
+    "canvas": [
+      32,
+      48
+    ],
+    "anchor_px": [
+      16,
+      47
+    ],
+    "outline": "solid",
+    "variants": {
+      "base": "base"
+    },
+    "frames": [
+      {
+        "index": 0,
+        "name": "teen_idle0",
+        "file": "frames/teen_idle0.png"
+      },
+      {
+        "index": 1,
+        "name": "teen_idle1",
+        "file": "frames/teen_idle1.png"
+      },
+      {
+        "index": 2,
+        "name": "adult_idle0",
+        "file": "frames/adult_idle0.png"
+      },
+      {
+        "index": 3,
+        "name": "adult_idle1",
+        "file": "frames/adult_idle1.png"
+      }
+    ]
+  }
+}
