@@ -214,8 +214,20 @@ export function sparkle(scene, x, y, n = 6, radius = 60, scale = 1) {
 
 /** 左右抖動（鎖住按鈕、野餐給錯） */
 export function shake(scene, target, amount = 4) {
-  const x0 = target.x;
-  scene.tweens.add({ targets: target, x: x0 + amount, duration: 40, yoyo: true, repeat: 2, onComplete: () => (target.x = x0) });
+  // 記住第一次的原始位置；連點時先停掉上一次抖動並歸位，避免越點越偏（開發者 2026-11-28 回報）
+  if (target._shakeBaseX === undefined) target._shakeBaseX = target.x;
+  const x0 = target._shakeBaseX;
+  if (target._shakeTween) target._shakeTween.stop();
+  target.x = x0;
+  target._shakeTween = scene.tweens.add({
+    targets: target,
+    x: x0 + amount,
+    duration: 40,
+    yoyo: true,
+    repeat: 2,
+    onComplete: () => (target.x = x0),
+    onStop: () => (target.x = x0),
+  });
 }
 
 /** 場景轉場：奶油色淡出後切換 */
