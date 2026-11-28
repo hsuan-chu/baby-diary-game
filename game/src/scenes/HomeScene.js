@@ -189,7 +189,7 @@ export class HomeScene extends Phaser.Scene {
   }
 
   modal(w, h) {
-    const layer = this.add.container(0, 0).setDepth(100);
+    const layer = this.add.container(0, 0).setDepth(1000); // 高於「♪ 音量」按鈕
     this.panelOpen = true;
     const close = () => {
       layer.destroy();

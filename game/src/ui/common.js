@@ -105,7 +105,7 @@ export function openGridPanel(scene, { title, entries, onPick, cols = 5, minRows
   const gap = 10;
   const w = cols * slot + (cols - 1) * gap + 40;
   const h = rows * slot + (rows - 1) * gap + 112;
-  const layer = scene.add.container(0, 0).setDepth(100);
+  const layer = scene.add.container(0, 0).setDepth(1000); // 高於「♪ 音量」「回家」等按鈕（150），面板打開時它們會一起變暗
   const kb = scene.input.keyboard;
   const keyHandlers = [];
   const onKey = (name, fn) => {

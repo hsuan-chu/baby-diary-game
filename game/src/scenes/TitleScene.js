@@ -21,7 +21,9 @@ export class TitleScene extends Phaser.Scene {
       const s = Game.state;
       panelRect(this, W / 2, 300, 340, 250);
       txt(this, W / 2, 210, `${s.name} 正在等你回來！`, 22);
-      makePlayer(this, W / 2, 330, { gender: s.gender, outfit: s.outfit, ageMonths: s.ageMonths }).setScale(0.67);
+      // 預覽目前的樣子：嬰兒～兒童原尺寸（×3），少年、成人縮成 ×2，腳底站在按鈕上方
+      const preview = makePlayer(this, W / 2, 345, { gender: s.gender, outfit: s.outfit, ageMonths: s.ageMonths });
+      preview.setScale(preview.height_() <= 100 ? 1 : 2 / 3);
       button(this, W / 2 - 80, 380, 140, 52, '繼續遊戲', () => goTo(this, s.ended ? 'Ending' : 'Home'), { size: 20, fill: UI.roseLight });
       button(this, W / 2 + 80, 380, 140, 52, '重新開始', () => {
         Game.clear();
